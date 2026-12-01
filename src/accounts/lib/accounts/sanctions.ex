@@ -342,7 +342,7 @@ defmodule MlAccounts.Sanctions do
   defp notify(user, email) do
     broadcast(user.id)
 
-    with {:error, reason} <- Mailer.deliver(email) do
+    with {:error, reason} <- Mailer.send_email(email) do
       Logger.error("#{email.subject}: email not delivered to user #{user.id}: #{inspect(reason)}")
     end
 

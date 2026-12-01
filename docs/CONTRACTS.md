@@ -51,11 +51,17 @@ Architecture : macroservices Elixir/Phoenix dans `src/` (5 à l'origine, 9), une
 Utilisateur public (forme « user public ») : `{"id","username","display_name","bio"}`.
 Utilisateur courant (« user privé ») : public + `{"email","confirmed":bool,"role":"user|moderator|admin","inserted_at"}`.
 
+E-mails : un envoi qui échoue ne fait jamais échouer l'appel par une erreur interne. Sans fournisseur configuré
+(`MAIL_PROVIDER` vide en production), l'inscription, le renvoi de confirmation, le mot de passe oublié et le
+changement d'e-mail répondent `503 {"error":"mail_unavailable"}` sans rien modifier ; un changement d'e-mail dont le
+lien n'a pas pu partir répond `503 mail_failed`. L'e-mail demandé par notifications répond `409 mail_not_configured`
+(abandonné) ou `503 mailer_unavailable` (réessayé).
+
 | Méthode & chemin | Jeton | Entrée | Sortie |
 |---|---|---|---|
-| `POST /api/users` | service | `{email,password,username,display_name?}` (password ≥ 12 car., username `^[a-z0-9_]{3,24}$`) | `201 {"user": privé}` + e-mail de confirmation envoyé (Swoosh ; en dev visible sur `http://localhost:4001/dev/mailbox`) · 422 |
+| `POST /api/users` | service | `{email,password,username,display_name?}` (password ≥ 12 car., username `^[a-z0-9_]{3,24}$`) | `201 {"user": privé, "confirmation_email": "sent"\|"failed"}` (Swoosh ; en dev visible sur `http://localhost:4001/dev/mailbox` ; `failed` : le compte existe, le lien se redemande) · 422 · `503 mail_unavailable` (aucun envoi configuré : rien n'est créé) |
 | `POST /api/users/confirm` | service | `{token}` | `200 {"user": privé}` · `404 not_found` (jeton invalide/expiré, 7 jours) |
-| `POST /api/users/resend-confirmation` | service | `{email}` | `204` toujours (pas d'énumération) |
+| `POST /api/users/resend-confirmation` | service | `{email}` | `204` (pas d'énumération) · `503 mail_unavailable` (aucun envoi configuré, pour toute adresse) |
 | `POST /api/sessions` | service | `{email,password}` | `201 {"session_token": "...", "user": privé}` · `401 invalid_credentials` · `403 unconfirmed` (mot de passe correct mais e-mail non confirmé) · `429 locked` (5 échecs / 15 min par e-mail) |
 | `GET /api/sessions/current` | service | en-tête `x-session-token` | `200 {"user": privé}` · `401` (inconnu, révoqué, expiré : 30 jours glissants) |
 | `DELETE /api/sessions/current` | service | en-tête `x-session-token` | `204` (révoque) |

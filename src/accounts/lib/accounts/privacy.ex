@@ -512,7 +512,7 @@ defmodule MlAccounts.Privacy do
   end
 
   defp deliver(email, user) do
-    with {:error, reason} <- Mailer.deliver(email) do
+    with {:error, reason} <- Mailer.send_email(email) do
       Logger.error("#{email.subject}: email not delivered to user #{user.id}: #{inspect(reason)}")
     end
 

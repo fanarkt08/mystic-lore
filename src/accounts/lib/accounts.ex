@@ -34,10 +34,14 @@ defmodule MlAccounts do
 
   ## Inscription et confirmation d'e-mail
 
+  @doc """
+  Crée le compte et envoie le lien de confirmation : `{:ok, user, :sent | :failed}`.
+  Sans moyen d'envoi configuré, rien n'est créé (`{:error, :mail_unavailable}`) : le compte ne pourrait pas être confirmé.
+  """
   def register(attrs) do
-    with {:ok, user} <- attrs |> User.registration_changeset() |> Repo.insert() do
-      send_confirmation(user)
-      {:ok, user}
+    with :ok <- mail_ready(),
+         {:ok, user} <- attrs |> User.registration_changeset() |> Repo.insert() do
+      {:ok, user, send_confirmation(user)}
     end
   end
 
@@ -65,16 +69,18 @@ defmodule MlAccounts do
 
   @doc "Renvoie un lien de confirmation si le compte n'est pas confirmé, sans jamais révéler s'il existe."
   def resend_confirmation(email) when is_binary(email) do
-    with %User{confirmed_at: nil} = user <- Repo.get_by(User, email: User.normalize(email)),
-         recent =
-           from(t in ConfirmationToken,
-             where: t.user_id == ^user.id and t.inserted_at > ago(1, "hour")
-           ),
-         true <- Repo.aggregate(recent, :count) < @confirmation_emails_per_hour do
-      send_confirmation(user)
-    end
+    result =
+      with :ok <- mail_ready(),
+           %User{confirmed_at: nil} = user <- Repo.get_by(User, email: User.normalize(email)),
+           recent =
+             from(t in ConfirmationToken,
+               where: t.user_id == ^user.id and t.inserted_at > ago(1, "hour")
+             ),
+           true <- Repo.aggregate(recent, :count) < @confirmation_emails_per_hour do
+        send_confirmation(user)
+      end
 
-    :ok
+    mail_unavailable_or_ok(result)
   end
 
   def resend_confirmation(_), do: :ok
@@ -330,18 +336,20 @@ defmodule MlAccounts do
 
   @doc "Envoie un lien de réinitialisation si le compte existe, sans jamais révéler s'il existe."
   def request_password_reset(email) when is_binary(email) do
-    with %User{} = user <- Repo.get_by(User, email: User.normalize(email)),
-         recent =
-           from(t in UserToken,
-             where: t.user_id == ^user.id and t.context == "reset_password",
-             where: t.inserted_at > ago(1, "hour")
-           ),
-         true <- Repo.aggregate(recent, :count) < @reset_emails_per_hour do
-      token = insert_token(user, "reset_password", user.email)
-      deliver(UserEmail.password_reset(user, token), user)
-    end
+    result =
+      with :ok <- mail_ready(),
+           %User{} = user <- Repo.get_by(User, email: User.normalize(email)),
+           recent =
+             from(t in UserToken,
+               where: t.user_id == ^user.id and t.context == "reset_password",
+               where: t.inserted_at > ago(1, "hour")
+             ),
+           true <- Repo.aggregate(recent, :count) < @reset_emails_per_hour do
+        token = insert_token(user, "reset_password", user.email)
+        deliver(UserEmail.password_reset(user, token), user)
+      end
 
-    :ok
+    mail_unavailable_or_ok(result)
   end
 
   def request_password_reset(_), do: :ok
@@ -398,7 +406,8 @@ defmodule MlAccounts do
 
   @doc "Envoie un lien de confirmation à la nouvelle adresse et prévient l'ancienne ; le mot de passe est exigé."
   def request_email_change(%User{} = user, attrs) do
-    with :ok <- verify_password(user, attrs["password"]),
+    with :ok <- mail_ready(),
+         :ok <- verify_password(user, attrs["password"]),
          {:ok, %User{email: new_email}} <-
            user |> User.email_changeset(attrs) |> Ecto.Changeset.apply_action(:validate),
          :ok <- email_change_quota(user) do
@@ -407,8 +416,15 @@ defmodule MlAccounts do
       )
 
       token = insert_token(user, "change_email", new_email)
-      deliver(UserEmail.email_change_confirmation(user, new_email, token), user)
-      deliver(UserEmail.email_change_notice(user, new_email), user)
+
+      case deliver(UserEmail.email_change_confirmation(user, new_email, token), user) do
+        :sent ->
+          deliver(UserEmail.email_change_notice(user, new_email), user)
+          :ok
+
+        :failed ->
+          {:error, :mail_failed}
+      end
     end
   end
 
@@ -543,13 +559,26 @@ defmodule MlAccounts do
     token
   end
 
+  # `:sent` ou `:failed` ; l'échec est journalisé sans l'adresse.
   defp deliver(email, user) do
-    with {:error, reason} <- Mailer.deliver(email) do
-      Logger.error("#{email.subject}: email not delivered to user #{user.id}: #{inspect(reason)}")
-    end
+    case Mailer.send_email(email) do
+      {:ok, _} ->
+        :sent
 
-    :ok
+      {:error, reason} ->
+        Logger.error(
+          "#{email.subject}: email not delivered to user #{user.id}: #{inspect(reason)}"
+        )
+
+        :failed
+    end
   end
+
+  defp mail_ready, do: if(Mailer.configured?(), do: :ok, else: {:error, :mail_unavailable})
+
+  # Les demandes qui ne révèlent jamais si un compte existe répondent `:ok`, sauf si aucun envoi n'est possible.
+  defp mail_unavailable_or_ok({:error, :mail_unavailable} = error), do: error
+  defp mail_unavailable_or_ok(_result), do: :ok
 
   defp new_token do
     token = 32 |> :crypto.strong_rand_bytes() |> Base.url_encode64(padding: false)

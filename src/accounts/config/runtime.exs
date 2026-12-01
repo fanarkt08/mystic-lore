@@ -11,7 +11,13 @@ config :accounts, MlAccountsWeb.Endpoint,
 # Liens envoyés par e-mail : ils pointent vers le service web (seul exposé au navigateur).
 config :accounts,
   web_url: String.trim_trailing(System.get_env("WEB_URL", "http://localhost:4000"), "/"),
-  mail_from: {"MysticLore", System.get_env("MAIL_FROM", "no-reply@mysticlore.test")},
+  # une valeur vide (ligne « MAIL_FROM= » d'un .env) garde l'adresse de dev
+  mail_from:
+    {"MysticLore",
+     case String.trim(System.get_env("MAIL_FROM") || "") do
+       "" -> "no-reply@mysticlore.test"
+       from -> from
+     end},
   # clé dédiée au chiffrement des secrets TOTP (32 octets au moins), sinon dérivée de INTERNAL_SECRET
   totp_encryption_key: System.get_env("TOTP_ENCRYPTION_KEY"),
   # délai de grâce avant l'exécution d'une suppression de compte demandée (jours, ≥ 0)
@@ -74,5 +80,34 @@ if config_env() == :prod do
     http: [ip: {0, 0, 0, 0, 0, 0, 0, 0}],
     secret_key_base: secret_key_base
 
-  # E-mails : configurer ici un vrai adaptateur Swoosh (Mailgun, SMTP…).
+  # E-mails : fournisseur par API (clé dans le .env du serveur, jamais dans Git). Sans MAIL_PROVIDER, aucun envoi
+  # n'est possible : l'inscription et les liens par e-mail le disent au lieu de créer un compte inconfirmable.
+  case System.get_env("MAIL_PROVIDER", "") |> String.trim() |> String.downcase() do
+    "" ->
+      config :accounts, mail_configured: false
+
+    provider ->
+      adapter =
+        case provider do
+          "brevo" -> Swoosh.Adapters.Brevo
+          "resend" -> Swoosh.Adapters.Resend
+          "postmark" -> Swoosh.Adapters.Postmark
+          other -> raise "MAIL_PROVIDER=#{other} is not supported: use brevo, resend or postmark"
+        end
+
+      api_key =
+        System.get_env("MAIL_API_KEY") ||
+          raise "environment variable MAIL_API_KEY is missing for MAIL_PROVIDER=#{provider}"
+
+      from = System.get_env("MAIL_FROM", "")
+
+      unless String.contains?(from, "@") and not String.ends_with?(from, ".test"),
+        do:
+          raise(
+            "environment variable MAIL_FROM must be a sender address verified by #{provider} (got #{inspect(from)})"
+          )
+
+      config :accounts, MlAccounts.Mailer, adapter: adapter, api_key: api_key
+      config :accounts, mail_configured: true
+  end
 end

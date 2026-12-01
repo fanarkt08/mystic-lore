@@ -177,7 +177,7 @@ defmodule MlAccounts.Support do
   end
 
   defp deliver(email, request) do
-    case Mailer.deliver(email) do
+    case Mailer.send_email(email) do
       {:ok, _} ->
         :sent
 

@@ -5,8 +5,10 @@ defmodule MlAccountsWeb.UserController do
   @max_ids 100
 
   def create(conn, params) do
-    with {:ok, user} <- MlAccounts.register(params) do
-      conn |> put_status(201) |> json(%{user: UserJSON.private(user)})
+    with {:ok, user, mail} <- MlAccounts.register(params) do
+      conn
+      |> put_status(201)
+      |> json(%{user: UserJSON.private(user), confirmation_email: Atom.to_string(mail)})
     end
   end
 
@@ -35,8 +37,8 @@ defmodule MlAccountsWeb.UserController do
   end
 
   def resend_confirmation(conn, params) do
-    :ok = MlAccounts.resend_confirmation(params["email"])
-    send_resp(conn, 204, "")
+    with :ok <- MlAccounts.resend_confirmation(params["email"]),
+         do: send_resp(conn, 204, "")
   end
 
   def index(conn, params) do

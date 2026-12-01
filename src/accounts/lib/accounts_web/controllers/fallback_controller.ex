@@ -33,7 +33,10 @@ defmodule MlAccountsWeb.FallbackController do
     locked: 429,
     rate_limited: 429,
     vip_required: 403,
-    entitlements_unavailable: 503
+    entitlements_unavailable: 503,
+    # aucun moyen d'envoyer des e-mails sur ce serveur, ou envoi refusé par le fournisseur
+    mail_unavailable: 503,
+    mail_failed: 503
   }
 
   def init(result), do: result

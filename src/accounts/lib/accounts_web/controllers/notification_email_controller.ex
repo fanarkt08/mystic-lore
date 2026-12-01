@@ -13,9 +13,13 @@ defmodule MlAccountsWeb.NotificationEmailController do
     with %User{} = user <- MlAccounts.get_user(id) || :not_found,
          :ok <- deliverable(user),
          {:ok, email} <- NotificationEmail.build(user, params, names(params)) do
-      case Mailer.deliver(email) do
+      case Mailer.send_email(email) do
         {:ok, _} ->
           json(conn, %{status: "sent"})
+
+        # aucun envoi possible sur ce serveur : notifications abandonne cet e-mail au lieu de réessayer
+        {:error, :not_configured} ->
+          conn |> put_status(409) |> json(%{error: "mail_not_configured"})
 
         {:error, reason} ->
           Logger.error("notification email not delivered to user #{user.id}: #{inspect(reason)}")

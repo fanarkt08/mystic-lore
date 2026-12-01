@@ -3,8 +3,8 @@ defmodule MlAccountsWeb.PasswordResetController do
   use MlAccountsWeb, :controller
 
   def create(conn, params) do
-    :ok = MlAccounts.request_password_reset(params["email"])
-    send_resp(conn, 204, "")
+    with :ok <- MlAccounts.request_password_reset(params["email"]),
+         do: send_resp(conn, 204, "")
   end
 
   def show(conn, %{"token" => token}) do

@@ -11,7 +11,7 @@ defmodule MlAccountsWeb.OnboardingTest do
   end
 
   test "a new account starts pending; the private user carries the state" do
-    {:ok, user} =
+    {:ok, user, :sent} =
       MlAccounts.register(%{
         "email" => "new.mage@example.test",
         "username" => "new_mage",
