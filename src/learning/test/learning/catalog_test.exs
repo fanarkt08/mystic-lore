@@ -64,6 +64,18 @@ defmodule MlLearning.CatalogTest do
     assert length(titles(%{"q" => ""})) == 6
   end
 
+  test "search ignores accents and case on both sides" do
+    adventure_fixture(title: "La Forêt des murmures", summary: "Un bosquet qui murmure.")
+    adventure_fixture(title: "L'Atlas céleste", summary: "Repérez les constellations.")
+    adventure_fixture(title: "ÉTOILES", summary: "Majuscules accentuées.")
+
+    assert titles(%{"q" => "foret"}) == ["La Forêt des murmures"]
+    assert titles(%{"q" => "FORÊT"}) == ["La Forêt des murmures"]
+    assert titles(%{"q" => "celeste"}) == ["L'Atlas céleste"]
+    assert titles(%{"q" => "reperez"}) == ["L'Atlas céleste"]
+    assert titles(%{"q" => "étoiles"}) == ["ÉTOILES"]
+  end
+
   test "sorts by newest and by shortest" do
     now = DateTime.utc_now(:second)
 

@@ -533,14 +533,20 @@ defmodule MlAccounts do
     Repo.all(from u in User, where: u.id in ^ids, order_by: u.username)
   end
 
-  @doc "Préfixe (insensible à la casse) du pseudonyme ou du nom affiché ; comptes confirmés, hors appelant, 20 au plus."
+  @doc "Début (insensible à la casse) du pseudonyme, du nom affiché ou d'un de leurs mots ; comptes confirmés, hors appelant, 20 au plus."
   def search_users(query, %User{id: caller_id}) do
+    # « @ines_petit » comme affiché sur le site ; un mot du nom (« Petit ») ou de l'identifiant (« garnier ») suffit
+    query = String.trim_leading(query, "@")
     prefix = String.replace(query, ["\\", "%", "_"], &"\\#{&1}") <> "%"
+    word = "% " <> prefix
+    username_word = "%\\_" <> prefix
 
     Repo.all(
       from u in User,
         where: u.id != ^caller_id and not is_nil(u.confirmed_at) and is_nil(u.deleted_at),
-        where: ilike(u.username, ^prefix) or ilike(u.display_name, ^prefix),
+        where:
+          ilike(u.username, ^prefix) or ilike(u.display_name, ^prefix) or
+            ilike(u.display_name, ^word) or ilike(u.username, ^username_word),
         order_by: u.username,
         limit: 20
     )

@@ -44,9 +44,15 @@ defmodule MlAccountsWeb.UserControllerTest do
       user_fixture(username: "ines_petit", display_name: "Inès lea")
       user_fixture(username: "lea_pending", confirmed: false)
 
-      assert usernames(search(me, "LE")) == ["hugo_bernard", "lemon_fox"]
+      # « Inès lea » : le mot « lea » du nom affiché commence aussi par « le »
+      assert usernames(search(me, "LE")) == ["hugo_bernard", "ines_petit", "lemon_fox"]
       assert usernames(search(me, " lemo ")) == ["lemon_fox"]
       assert usernames(search(me, "lena p")) == ["hugo_bernard"]
+      # un nom de famille seul, un mot du pseudonyme, ou le pseudonyme écrit avec son @
+      assert usernames(search(me, "player")) == ["hugo_bernard"]
+      assert usernames(search(me, "petit")) == ["ines_petit"]
+      assert usernames(search(me, "@ines_p")) == ["ines_petit"]
+      assert usernames(search(me, "fox")) == ["lemon_fox"]
 
       assert search(me, "fox")
              |> users()

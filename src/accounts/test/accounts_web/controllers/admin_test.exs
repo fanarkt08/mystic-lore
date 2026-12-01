@@ -112,6 +112,23 @@ defmodule MlAccountsWeb.AdminTest do
       assert call(:get, "/api/admin/users/#{Ecto.UUID.generate()}", mod) |> json_response(404)
     end
 
+    test "search: a surname, a word of the username or the @username finds the member", ctx do
+      %{moderator: mod} = ctx
+      target = user_fixture(%{username: "hugo_bernard", display_name: "Hugo Bernard"})
+
+      ids = fn q ->
+        call(:get, "/api/admin/users?q=#{URI.encode_www_form(q)}", mod)
+        |> json_response(200)
+        |> Map.fetch!("entries")
+        |> Enum.map(& &1["id"])
+      end
+
+      for q <- ["hugo", "Bernard", "bern", "@hugo_bernard", "@hugo"],
+          do: assert(target.id in ids.(q), "« #{q} » should find Hugo Bernard")
+
+      refute target.id in ids.("ernard")
+    end
+
     test "role change: admin only, reason required, never oneself, audited and published", ctx do
       %{member: member, moderator: mod, admin: admin} = ctx
       MlShared.Events.subscribe("members")

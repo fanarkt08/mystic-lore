@@ -82,17 +82,23 @@ defmodule MlAccounts.Staff do
 
   defp search(query, "", _admin?), do: query
 
+  # début du pseudonyme (« @hugo_bernard » accepté), du nom affiché ou d'un de leurs mots (« Bernard »)
   defp search(query, q, admin?) do
+    q = String.trim_leading(q, "@")
     prefix = String.replace(q, ["\\", "%", "_"], &"\\#{&1}") <> "%"
+    word = "% " <> prefix
+    username_word = "%\\_" <> prefix
+
+    names =
+      dynamic(
+        [u],
+        ilike(u.username, ^prefix) or ilike(u.display_name, ^prefix) or
+          ilike(u.display_name, ^word) or ilike(u.username, ^username_word)
+      )
 
     if admin?,
-      do:
-        where(
-          query,
-          [u],
-          ilike(u.username, ^prefix) or ilike(u.display_name, ^prefix) or ilike(u.email, ^prefix)
-        ),
-      else: where(query, [u], ilike(u.username, ^prefix) or ilike(u.display_name, ^prefix))
+      do: where(query, [u], ^names or ilike(u.email, ^prefix)),
+      else: where(query, ^names)
   end
 
   defp by_role(query, role) when role in @roles, do: where(query, [u], u.role == ^role)

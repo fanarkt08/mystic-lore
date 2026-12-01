@@ -29,18 +29,36 @@ defmodule MlLearning.Catalog do
     }
   end
 
+  # minuscules et majuscules accentuées : lower() de PostgreSQL ne les convertit pas sous toutes les locales
+  @accented "àáâãäåçèéêëìíîïñòóôõöùúûüýÿÀÁÂÃÄÅÇÈÉÊËÌÍÎÏÑÒÓÔÕÖÙÚÛÜÝ"
+  @plain "aaaaaaceeeeiiiinooooouuuuyyaaaaaaceeeeiiiinooooouuuuy"
+
   defp search(query, q) when is_binary(q) do
     case q |> String.trim() |> String.slice(0, 100) do
       "" ->
         query
 
       q ->
-        pattern = "%" <> String.replace(q, ["\\", "%", "_"], &("\\" <> &1)) <> "%"
-        where(query, [a], ilike(a.title, ^pattern) or ilike(a.summary, ^pattern))
+        # sans accents ni majuscules des deux côtés : « foret » trouve « La Forêt des murmures »
+        pattern = "%" <> String.replace(fold(q), ["\\", "%", "_"], &("\\" <> &1)) <> "%"
+
+        where(
+          query,
+          [a],
+          fragment("lower(translate(?, ?, ?)) LIKE ?", a.title, ^@accented, ^@plain, ^pattern) or
+            fragment("lower(translate(?, ?, ?)) LIKE ?", a.summary, ^@accented, ^@plain, ^pattern)
+        )
     end
   end
 
   defp search(query, _), do: query
+
+  defp fold(text),
+    do:
+      text
+      |> String.downcase()
+      |> :unicode.characters_to_nfd_binary()
+      |> String.replace(~r/\p{Mn}/u, "")
 
   defp filter(query, field, value) when is_binary(value) and value != "",
     do: where(query, [a], field(a, ^field) == ^value)
