@@ -160,8 +160,10 @@ defmodule MysticWeb.Gamification.AchievementsLive do
             <div class="flex flex-wrap items-baseline justify-between gap-2">
               <h2 id="badges-title" class="text-2xl">{gettext("All badges")}</h2>
               <p class="text-sm text-muted">
-                {gettext("%{earned} of %{total} earned",
-                  earned: Enum.count(@badges, & &1["earned"]),
+                {ngettext(
+                  "%{count} of %{total} earned",
+                  "%{count} of %{total} earned",
+                  Enum.count(@badges, & &1["earned"]),
                   total: length(@badges)
                 )}
               </p>

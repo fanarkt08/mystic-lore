@@ -200,6 +200,27 @@ defmodule MysticWeb.Settings.SectionsTest do
       assert has_element?(view, "#avatar-error", "must be a PNG, JPEG or WebP image")
     end
 
+    test "avatar: sent before the file finished uploading, nothing crashes and nothing is sent",
+         %{
+           conn: conn
+         } do
+      view = open(conn, member(), ~p"/settings/profile", %{})
+
+      avatar =
+        file_input(view, "#avatar-form", :avatar, [
+          %{name: "me.png", content: @png, type: "image/png"}
+        ])
+
+      # la moitié du fichier seulement : c'est ce qui arrivait en ligne quand on cliquait trop tôt
+      render_upload(avatar, "me.png", 50)
+      view |> form("#avatar-form") |> render_submit()
+
+      assert has_element?(view, "#avatar-error", "still uploading")
+      refute_received {:api, %{method: "PUT", path: "/api/me/avatar"}}
+      # la page reste vivante : le choix du blason répond toujours
+      assert render(view) =~ "avatar-form"
+    end
+
     test "avatar: a crest, or back to the initials", %{conn: conn} do
       user = member(%{"avatar" => %{"kind" => "crest", "key" => "moon"}})
 

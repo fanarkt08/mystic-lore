@@ -402,10 +402,8 @@ defmodule MysticWeb.Studio.ProjectLive do
   def handle_event("validate_upload", _params, socket), do: {:noreply, socket}
 
   def handle_event("upload_image", %{"alt" => alt} = params, socket) do
-    case consume_uploaded_entries(socket, :image, fn %{path: path}, _entry ->
-           {:ok, File.read!(path)}
-         end) do
-      [bytes] ->
+    case MysticWeb.Uploads.read(socket, :image) do
+      {:ok, bytes} ->
         body = %{
           "data" => Base.encode64(bytes),
           "alt" => alt,
@@ -414,7 +412,15 @@ defmodule MysticWeb.Studio.ProjectLive do
 
         socket |> request(:post, "/images", body, gettext("Image added.")) |> noreply()
 
-      [] ->
+      :uploading ->
+        {:noreply,
+         put_flash(
+           socket,
+           :error,
+           gettext("The file is still uploading. Wait for it to finish, then try again.")
+         )}
+
+      :none ->
         {:noreply,
          put_flash(
            socket,
@@ -427,10 +433,8 @@ defmodule MysticWeb.Studio.ProjectLive do
   ## Video lessons: the video file and its WebVTT caption tracks
 
   def handle_event("upload_video", _params, %{assigns: %{lesson: %{"id" => lesson_id}}} = socket) do
-    case consume_uploaded_entries(socket, :video, fn %{path: path}, _entry ->
-           {:ok, File.read!(path)}
-         end) do
-      [bytes] ->
+    case MysticWeb.Uploads.read(socket, :video) do
+      {:ok, bytes} ->
         Api.post(socket, :studio, "/api/projects/:id/lessons/:lesson_id/video",
           path_params: [id: socket.assigns.id, lesson_id: lesson_id],
           body: bytes,
@@ -439,7 +443,15 @@ defmodule MysticWeb.Studio.ProjectLive do
         )
         |> media_result(socket, gettext("Video uploaded."))
 
-      [] ->
+      :uploading ->
+        {:noreply,
+         put_flash(
+           socket,
+           :error,
+           gettext("The file is still uploading. Wait for it to finish, then try again.")
+         )}
+
+      :none ->
         {:noreply,
          put_flash(socket, :error, gettext("Choose a video first (WebM or MP4, 50 MB at most)."))}
     end
@@ -450,10 +462,8 @@ defmodule MysticWeb.Studio.ProjectLive do
         params,
         %{assigns: %{lesson: %{"id" => lesson_id}}} = socket
       ) do
-    case consume_uploaded_entries(socket, :captions, fn %{path: path}, _entry ->
-           {:ok, File.read!(path)}
-         end) do
-      [text] ->
+    case MysticWeb.Uploads.read(socket, :captions) do
+      {:ok, text} ->
         lang = params["lang"]
 
         label =
@@ -467,7 +477,15 @@ defmodule MysticWeb.Studio.ProjectLive do
         )
         |> media_result(socket, gettext("Captions added."))
 
-      [] ->
+      :uploading ->
+        {:noreply,
+         put_flash(
+           socket,
+           :error,
+           gettext("The file is still uploading. Wait for it to finish, then try again.")
+         )}
+
+      :none ->
         {:noreply, put_flash(socket, :error, gettext("Choose a WebVTT file (.vtt) first."))}
     end
   end

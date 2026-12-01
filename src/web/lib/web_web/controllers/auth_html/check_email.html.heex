@@ -1,12 +1,26 @@
 <.auth_shell flash={@flash} eyebrow={gettext("One last step")} title={gettext("Check your email")}>
   <:lead>
-    {gettext(
-      "We sent a confirmation link to %{email}. Open it to activate your account, then log in.",
-      email: @email
-    )}
+    <%= if assigns[:mail_failed] do %>
+      {gettext("Your account is created. One step is left: confirm %{email}.", email: @email)}
+    <% else %>
+      {gettext(
+        "We sent a confirmation link to %{email}. Open it to activate your account, then log in.",
+        email: @email
+      )}
+    <% end %>
   </:lead>
 
   <div id="check-email" class="space-y-4">
+    <.notice
+      :if={assigns[:mail_failed]}
+      id="confirmation-not-sent"
+      kind="warning"
+      title={gettext("The confirmation e-mail couldn't be sent")}
+    >
+      {gettext(
+        "Your account is created, but the e-mail didn't leave. Ask for a new link below in a few minutes."
+      )}
+    </.notice>
     <.notice :if={@dev_hints} id="dev-mailbox" kind="info" title={gettext("Development only")}>
       {gettext("E-mails are not really sent here: read them in the accounts dev mailbox.")}
       <:actions>

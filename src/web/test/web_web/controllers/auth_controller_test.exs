@@ -114,6 +114,33 @@ defmodule MysticWeb.AuthControllerTest do
       assert html =~ "http://localhost:4001/dev/mailbox"
     end
 
+    test "no e-mail provider on the server: the form says so instead of a vague error", %{
+      conn: conn
+    } do
+      stub_api(%{{"POST", "/api/users"} => {503, %{"error" => "mail_unavailable"}}})
+
+      html = conn |> post(~p"/register", user: @params) |> html_response(503)
+      assert html =~ "E-mails can&#39;t be sent from this site yet"
+      refute html =~ "Check your email"
+    end
+
+    test "the account exists but the link didn't leave: no false « we sent », a new link is offered",
+         %{conn: conn} do
+      stub_api(%{
+        {"POST", "/api/users"} =>
+          {201,
+           %{
+             "user" => user_fixture(%{"email" => "new@mysticlore.test"}),
+             "confirmation_email" => "failed"
+           }}
+      })
+
+      html = conn |> post(~p"/register", user: @params) |> html_response(200)
+      assert html =~ "The confirmation e-mail couldn&#39;t be sent"
+      refute html =~ "We sent a confirmation link"
+      assert html =~ "resend-confirmation"
+    end
+
     test "shows the validation errors of accounts", %{conn: conn} do
       errors = %{
         "username" => ["has already been taken"],

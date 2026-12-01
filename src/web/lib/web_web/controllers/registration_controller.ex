@@ -21,10 +21,13 @@ defmodule MysticWeb.RegistrationController do
       |> Map.reject(fn {k, v} -> k == "display_name" and v == "" end)
 
     with :ok <- RateLimit.check(conn, :register),
-         {:ok, %{"user" => user}} <- MlShared.Client.post(:accounts, "/api/users", json: attrs) do
+         {:ok, %{"user" => user} = body} <-
+           MlShared.Client.post(:accounts, "/api/users", json: attrs) do
       render(conn, :check_email,
         page_title: gettext("Check your email"),
         email: user["email"],
+        # le compte existe mais le lien n'est pas parti : la page le dit et propose un nouvel envoi
+        mail_failed: body["confirmation_email"] == "failed",
         dev_hints: Application.get_env(:web, :dev_hints, false)
       )
     else

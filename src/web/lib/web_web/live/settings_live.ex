@@ -276,10 +276,8 @@ defmodule MysticWeb.SettingsLive do
   def handle_event("validate_avatar", _params, socket), do: {:noreply, socket}
 
   def handle_event("upload_avatar", _params, socket) do
-    case consume_uploaded_entries(socket, :avatar, fn %{path: path}, _entry ->
-           {:ok, File.read!(path)}
-         end) do
-      [bytes] ->
+    case MysticWeb.Uploads.read(socket, :avatar) do
+      {:ok, bytes} ->
         Api.put(socket, :accounts, "/api/me/avatar",
           body: bytes,
           headers: [{"content-type", "application/octet-stream"}],
@@ -287,7 +285,14 @@ defmodule MysticWeb.SettingsLive do
         )
         |> avatar_result(socket, gettext("Avatar saved."))
 
-      [] ->
+      :uploading ->
+        {:noreply,
+         refused(socket, :avatar,
+           avatar:
+             {gettext("The file is still uploading. Wait for it to finish, then try again."), []}
+         )}
+
+      :none ->
         message = gettext("Choose an image first (PNG, JPEG or WebP, 2 MB at most).")
         {:noreply, refused(socket, :avatar, avatar: {message, []})}
     end

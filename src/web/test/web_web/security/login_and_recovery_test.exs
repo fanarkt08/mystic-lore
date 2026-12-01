@@ -161,6 +161,19 @@ defmodule MysticWeb.Security.LoginAndRecoveryTest do
                        %{path: "/api/password-resets", body: %{"email" => "who@mysticlore.test"}}}
     end
 
+    test "no e-mail provider on the server: said plainly, without the neutral « if an account exists »",
+         %{conn: conn} do
+      stub_api(%{{"POST", "/api/password-resets"} => {503, %{"error" => "mail_unavailable"}}})
+
+      html =
+        conn
+        |> post(~p"/forgot-password", reset: %{email: "who@mysticlore.test"})
+        |> html_response(503)
+
+      assert html =~ "E-mails can&#39;t be sent from this site yet"
+      refute html =~ "If an account exists"
+    end
+
     test "is rate limited per IP", %{conn: conn} do
       stub_api(%{{"POST", "/api/password-resets"} => {204, nil}})
       for _ <- 1..5, do: post(conn, ~p"/forgot-password", reset: %{email: "a@b.test"})

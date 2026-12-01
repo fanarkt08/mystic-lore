@@ -279,8 +279,10 @@ defmodule MysticWeb.DashboardLive do
               <%= case @dashboard do %>
                 <% %{"equipped_badges" => equipped, "badges_earned" => earned} -> %>
                   <p class="text-sm text-muted">
-                    {gettext("%{earned} of %{total} badges earned",
-                      earned: earned,
+                    {ngettext(
+                      "%{count} of %{total} badges earned",
+                      "%{count} of %{total} badges earned",
+                      earned,
                       total: @dashboard["badges_total"] || earned
                     )}
                   </p>

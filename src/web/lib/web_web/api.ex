@@ -147,6 +147,15 @@ defmodule MysticWeb.Api do
         "The antivirus can't check files right now, so nothing was sent. Please try again in a moment."
       )
 
+  defp status_message(503, "mail_unavailable"),
+    do:
+      gettext(
+        "E-mails can't be sent from this site yet, so this step isn't available for now. Nothing was changed."
+      )
+
+  defp status_message(503, "mail_failed"),
+    do: gettext("The e-mail couldn't be sent. Please try again in a few minutes.")
+
   defp status_message(503, "audit_unavailable"),
     do:
       gettext("The audit log can't be written right now, so nothing was done. Please try again.")
