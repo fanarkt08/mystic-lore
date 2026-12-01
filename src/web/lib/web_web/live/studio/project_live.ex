@@ -36,6 +36,7 @@ defmodule MysticWeb.Studio.ProjectLive do
          |> load_ai()
          |> load_generations()
          |> load_credits()
+         |> load_friends()
          |> allow_upload(:image,
            accept: ~w(.png .jpg .jpeg .webp),
            max_entries: 1,
@@ -123,6 +124,27 @@ defmodule MysticWeb.Studio.ProjectLive do
       _ -> socket
     end
   end
+
+  # « @hugo_bernard », « HUGO_BERNARD » ou le nom affiché d'un ami (« Hugo Bernard ») donnent le nom d'utilisateur.
+  defp collaborator_username(typed, friends) do
+    typed = typed |> String.trim() |> String.trim_leading("@")
+
+    by_name =
+      Enum.find(friends, &(String.downcase(&1["display_name"] || "") == String.downcase(typed)))
+
+    username = if by_name, do: by_name["username"], else: String.downcase(typed)
+    if username =~ ~r/^[a-z0-9_]{3,24}$/, do: {:ok, username}, else: :error
+  end
+
+  # amis de la propriétaire : proposés pendant la frappe dans le champ « inviter un collaborateur »
+  defp load_friends(%{assigns: %{owner: true}} = socket) do
+    case Api.get(socket, :social, "/api/me/friends") do
+      {:ok, %{"friends" => friends}} when is_list(friends) -> assign(socket, friends: friends)
+      _ -> assign(socket, friends: [])
+    end
+  end
+
+  defp load_friends(socket), do: assign(socket, friends: [])
 
   defp load_credits(socket) do
     case Api.get(socket, :billing, "/api/me/credits") do
@@ -516,15 +538,26 @@ defmodule MysticWeb.Studio.ProjectLive do
 
   ## Collaborators
 
-  def handle_event("invite", %{"username" => username, "role" => role}, socket) do
-    socket
-    |> request(
-      :post,
-      "/collaborators",
-      %{"username" => username, "role" => role},
-      gettext("Collaborator added.")
-    )
-    |> noreply()
+  def handle_event("invite", %{"username" => typed, "role" => role}, socket) do
+    case collaborator_username(typed, socket.assigns.friends) do
+      {:ok, username} ->
+        socket
+        |> request(
+          :post,
+          "/collaborators",
+          %{"username" => username, "role" => role},
+          gettext("Collaborator added.")
+        )
+        |> noreply()
+
+      :error ->
+        message =
+          gettext(
+            "Type the member's username (for example hugo_bernard), or the full name of a friend from the list."
+          )
+
+        {:noreply, put_flash(socket, :error, message)}
+    end
   end
 
   def handle_event("set_role", %{"user_id" => user_id, "role" => role}, socket) do
@@ -1143,7 +1176,7 @@ defmodule MysticWeb.Studio.ProjectLive do
         <MysticWeb.Studio.Brief.brief_fields form={@brief_form} disabled={!@editable} />
       </.form>
     </section>
-    <.collaborators project={@project} owner={@owner} current_user={@current_user} />
+    <.collaborators project={@project} owner={@owner} current_user={@current_user} friends={@friends} />
     """
   end
 
@@ -1632,6 +1665,7 @@ defmodule MysticWeb.Studio.ProjectLive do
   attr :project, :map, required: true
   attr :owner, :boolean, required: true
   attr :current_user, :map, required: true
+  attr :friends, :list, default: []
 
   defp collaborators(assigns) do
     ~H"""
@@ -1674,7 +1708,24 @@ defmodule MysticWeb.Studio.ProjectLive do
         {gettext("Nobody else yet.")}
       </p>
       <.form :if={@owner} for={%{}} id="invite-form" phx-submit="invite" class="studio-inline-form">
-        <.input id="invite-username" name="username" value="" label={gettext("Username")} required />
+        <.input
+          id="invite-username"
+          name="username"
+          value=""
+          label={gettext("Username or friend's name")}
+          list="invite-friends"
+          autocomplete="off"
+          required
+        />
+        <datalist id="invite-friends">
+          <option
+            :for={f <- @friends}
+            :if={!Enum.any?(@project["collaborators"], &(&1["user_id"] == f["id"]))}
+            value={f["username"]}
+          >
+            {f["display_name"]}
+          </option>
+        </datalist>
         <.input
           id="invite-role"
           name="role"

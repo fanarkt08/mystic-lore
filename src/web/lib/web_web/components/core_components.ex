@@ -80,7 +80,7 @@ defmodule MysticWeb.CoreComponents do
   attr :class, :any, default: nil
 
   attr :rest, :global,
-    include: ~w(autocomplete disabled form maxlength minlength pattern placeholder readonly
+    include: ~w(autocomplete disabled form list maxlength minlength pattern placeholder readonly
                 required rows spellcheck inputmode autocapitalize autofocus min max step)
 
   def input(%{field: %Phoenix.HTML.FormField{} = field} = assigns) do

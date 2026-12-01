@@ -471,4 +471,33 @@ defmodule MysticWeb.Studio.ProjectLiveTest do
 
     refute has_element?(view, "#delete-project")
   end
+
+  test "inviting a collaborator: a friend's display name or @username gives the username; nonsense is explained",
+       %{conn: conn, routes: routes} do
+    hugo = %{"id" => "u-hugo", "username" => "hugo_bernard", "display_name" => "Hugo Bernard"}
+
+    routes =
+      Map.merge(routes, %{
+        {"GET", "/api/me/friends"} => %{"friends" => [hugo]},
+        {"POST", "/api/projects/p1/collaborators"} => {201, %{"collaborator" => %{}}}
+      })
+
+    view = open(conn, routes)
+    assert has_element?(view, "#invite-friends option[value='hugo_bernard']", "Hugo Bernard")
+
+    for typed <- ["Hugo Bernard", "@hugo_bernard", "  HUGO_BERNARD "] do
+      view |> form("#invite-form", %{username: typed, role: "editor"}) |> render_submit()
+
+      assert_received {:api,
+                       %{
+                         method: "POST",
+                         path: "/api/projects/p1/collaborators",
+                         body: %{"username" => "hugo_bernard"}
+                       }}
+    end
+
+    view |> form("#invite-form", %{username: "Hugo B.", role: "editor"}) |> render_submit()
+    refute_received {:api, %{method: "POST", path: "/api/projects/p1/collaborators"}}
+    assert render(view) =~ "for example hugo_bernard"
+  end
 end
