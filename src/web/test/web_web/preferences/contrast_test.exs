@@ -10,8 +10,8 @@ defmodule MysticWeb.Preferences.ContrastTest do
   @backgrounds ~w(canvas surface raised sunken)
   # textes posés sur une couleur pleine : boutons, bulles, pastilles, initiales des avatars
   @solid [
-    {"white", "action"},
-    {"white", "action-hover"},
+    {"on-action", "action"},
+    {"on-action", "action-hover"},
     {"canvas", "reward"},
     {"canvas", "reward-hover"},
     {"canvas", "magic"},
@@ -63,7 +63,8 @@ defmodule MysticWeb.Preferences.ContrastTest do
 
     required =
       MapSet.new(
-        @texts ++ @backgrounds ++ ~w(white action action-hover reward-hover line line-strong)
+        @texts ++
+          @backgrounds ++ ~w(white on-action action action-hover reward-hover line line-strong)
       )
 
     failures =

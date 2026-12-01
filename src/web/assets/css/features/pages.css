@@ -403,7 +403,7 @@
   .welcome-step.is-current .welcome-step-number {
     border-color: var(--color-magic);
     background: var(--color-action);
-    color: var(--color-white);
+    color: var(--color-on-action);
   }
   .welcome-step-label {
     overflow-wrap: anywhere;
@@ -432,23 +432,20 @@
     padding: 20px;
     border: 1px solid var(--color-line);
     border-radius: var(--radius-panel);
-    background:
-      radial-gradient(500px 240px at 0% 0%, color-mix(in srgb, var(--color-action) 16%, transparent), transparent 60%),
-      var(--color-surface);
+    background: var(--color-surface);
   }
   .landing-studio-tag {
     display: inline-flex;
     width: fit-content;
     align-items: center;
     gap: 6px;
-    padding: 4px 12px;
-    border-radius: 999px;
-    background: var(--color-reward);
-    color: var(--color-canvas);
-    font-size: 0.75rem;
-    font-weight: 700;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
+    padding: 4px 8px;
+    border: 1px solid var(--color-line);
+    border-radius: 6px;
+    background: var(--color-raised);
+    color: var(--color-muted);
+    font-size: 0.8125rem;
+    font-weight: 500;
   }
   .landing-studio-steps {
     display: flex;
@@ -458,7 +455,7 @@
   .landing-studio-steps li {
     padding: 4px 10px;
     border: 1px solid var(--color-line);
-    border-radius: 999px;
+    border-radius: 6px;
     color: var(--color-muted);
     font-size: 0.8125rem;
   }

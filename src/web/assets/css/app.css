@@ -36,25 +36,27 @@
 
 @theme {
   --color-*: initial;
-  --color-canvas: #090e20;
-  --color-surface: #111a32;
-  --color-raised: #192440;
-  --color-line: #2c3858;
-  --color-action: #7954e8;
-  --color-magic: #ad8bff;
-  --color-info: #74e6e2;
-  --color-reward: #edca85;
-  --color-success: #8fe0b5;
-  --color-danger: #ffabac;
-  --color-ink: #f3f1ff;
-  --color-muted: #adb7d1;
+  /* nuit d'observatoire : fonds neutres teintés d'encre, un seul accent laiton */
+  --color-canvas: #0b0d14;
+  --color-surface: #11141c;
+  --color-raised: #1a1e28;
+  --color-line: #272c39;
+  --color-action: #d1a85c;
+  --color-on-action: #16120a;
+  --color-magic: #dcb978;
+  --color-info: #9cc3ec;
+  --color-reward: #dcb978;
+  --color-success: #8fd0a6;
+  --color-danger: #f0a3a3;
+  --color-ink: #eef0f5;
+  --color-muted: #a3a9b8;
   --color-white: #ffffff;
   /* nuances dérivées (redéfinies par chaque thème de features/preferences.css) */
-  --color-sunken: #060a18;
-  --color-line-strong: #40507a;
-  --color-prose: #dedcf2;
-  --color-action-hover: #6a46db;
-  --color-reward-hover: #f4d9a2;
+  --color-sunken: #07080d;
+  --color-line-strong: #4b5468;
+  --color-prose: #d2d6df;
+  --color-action-hover: #e0bc76;
+  --color-reward-hover: #e8cb92;
 
   --font-*: initial;
   --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
@@ -93,9 +95,7 @@
 
   body {
     min-height: 100dvh;
-    background:
-      radial-gradient(1100px 520px at 90% -10%, color-mix(in srgb, var(--color-action) 12%, transparent), transparent 60%),
-      var(--color-canvas);
+    background: var(--color-canvas);
     color: var(--color-ink);
     font-family: var(--font-sans);
     line-height: 1.6;
@@ -108,9 +108,16 @@
   .font-display {
     font-family: var(--font-display);
     font-weight: 600;
+    font-variant-numeric: lining-nums;
     line-height: 1.1;
     color: var(--color-ink);
     text-wrap: balance;
+  }
+  /* le Cormorant reste aux grands titres ; les titres de carte et de liste sont en Inter */
+  h3 {
+    font-family: var(--font-sans);
+    font-weight: 600;
+    letter-spacing: 0;
   }
 
   p {
@@ -118,7 +125,7 @@
   }
 
   :focus-visible {
-    outline: 2px solid var(--color-info);
+    outline: 2px solid var(--color-magic);
     outline-offset: 2px;
   }
 
@@ -141,7 +148,7 @@
     padding: 12px 16px;
     border-radius: var(--radius-control);
     background: var(--color-action);
-    color: var(--color-white);
+    color: var(--color-on-action);
     font-weight: 600;
   }
   .skip-link:focus {
@@ -212,7 +219,7 @@
   }
   .btn-primary {
     background: var(--color-action);
-    color: var(--color-white);
+    color: var(--color-on-action);
   }
   .btn-primary:hover:not(:disabled) {
     background: var(--color-action-hover);
@@ -351,7 +358,7 @@
     padding: 24px;
     border: 1px solid var(--color-line);
     border-radius: var(--radius-panel);
-    background: linear-gradient(160deg, var(--color-raised), var(--color-surface) 55%);
+    background: var(--color-surface);
   }
   @media (min-width: 768px) {
     .panel {
@@ -360,11 +367,9 @@
   }
 
   .eyebrow {
-    font-size: 0.75rem;
-    font-weight: 600;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: var(--color-magic);
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--color-muted);
   }
   .meta {
     display: inline-flex;
@@ -443,9 +448,6 @@
   .notice-reward > [class*="hero-"] {
     color: var(--color-reward);
   }
-  .notice-reward {
-    background: linear-gradient(135deg, color-mix(in srgb, var(--color-reward) 12%, transparent), var(--color-raised) 60%);
-  }
 
   .toast-stack {
     position: fixed;
@@ -518,12 +520,12 @@
     height: 46px;
     align-items: center;
     justify-content: center;
+    border: 1px solid var(--color-line);
     border-radius: var(--radius-card);
-    background: color-mix(in srgb, var(--color-action) 16%, transparent);
-    color: var(--color-magic);
+    background: var(--color-raised);
+    color: var(--color-muted);
   }
   .feature-icon-reward {
-    background: color-mix(in srgb, var(--color-reward) 12%, transparent);
     color: var(--color-reward);
   }
 
@@ -866,10 +868,8 @@
     align-items: center;
     justify-content: center;
     border-radius: 999px;
-    /* couleurs fixes : l'or et l'encre sombre restent lisibles dans tous les thèmes, clairs compris */
-    background: radial-gradient(circle at 30% 30%, #f8e6bf, #edca85 60%, #c9a35a);
-    box-shadow: 0 0 0 4px color-mix(in srgb, var(--color-reward) 15%, transparent);
-    color: #090e20;
+    background: var(--color-reward);
+    color: var(--color-canvas);
     font-family: var(--font-display);
     font-size: 2rem;
     font-weight: 600;
@@ -885,8 +885,7 @@
     background: var(--color-surface);
   }
   .plan-card-featured {
-    border-color: color-mix(in srgb, var(--color-reward) 50%, transparent);
-    background: linear-gradient(180deg, color-mix(in srgb, var(--color-reward) 8%, transparent), var(--color-surface) 45%);
+    border-color: color-mix(in srgb, var(--color-action) 55%, var(--color-line));
   }
 
   .summary-list {
@@ -1158,11 +1157,9 @@
   .footer-title {
     margin-bottom: 8px;
     font-family: var(--font-sans);
-    font-size: 0.75rem;
+    font-size: 0.875rem;
     font-weight: 600;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: var(--color-muted);
+    color: var(--color-ink);
   }
   .footer-link {
     display: inline-flex;
@@ -1177,33 +1174,87 @@
   /* ---------- landing ---------- */
   .landing-hero {
     border-bottom: 1px solid var(--color-line);
-    background:
-      radial-gradient(900px 420px at 10% 0%, color-mix(in srgb, var(--color-action) 18%, transparent), transparent 60%),
-      radial-gradient(700px 400px at 90% 30%, color-mix(in srgb, var(--color-info) 8%, transparent), transparent 60%);
   }
   .hero-visual {
     position: relative;
   }
-  .hero-journal {
-    position: absolute;
-    bottom: 16px;
-    left: 16px;
+  /* Signature : le chemin d'un chapitre tracé comme une constellation, étoiles reliées par un trait fin. */
+  .constellation {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 0;
+    padding-top: 8px;
+    color: var(--color-prose);
+    font-size: 0.875rem;
+  }
+  .constellation li {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .constellation li::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    flex-shrink: 0;
+    border-radius: 999px;
+    background: var(--color-magic);
+  }
+  .constellation li + li::before {
+    /* le trait qui relie à l'étoile précédente, puis l'étoile */
+    width: 48px;
+    height: 8px;
+    border-radius: 0;
+    background:
+      radial-gradient(circle at calc(100% - 4px) 50%, var(--color-magic) 3.5px, transparent 4px),
+      linear-gradient(var(--color-line-strong), var(--color-line-strong)) left 50% / calc(100% - 16px) 1px no-repeat;
+    margin-left: 8px;
+  }
+  /* téléphone : les étoiles se suivent verticalement, reliées par un trait continu */
+  @media (max-width: 639.98px) {
+    .constellation {
+      position: relative;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 8px;
+    }
+    .constellation::before {
+      content: "";
+      position: absolute;
+      top: 20px;
+      bottom: 12px;
+      left: 3.5px;
+      width: 1px;
+      background: var(--color-line-strong);
+    }
+    .constellation li {
+      position: relative;
+    }
+    .constellation li + li::before {
+      width: 8px;
+      margin-left: 0;
+      border-radius: 999px;
+      background: var(--color-magic);
+    }
+  }
+  /* trois colonnes posées sur un filet : sans cartes, sans pastilles d'icône */
+  .feature-row {
+    display: grid;
+    gap: 24px;
+  }
+  @media (min-width: 768px) {
+    .feature-row {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 32px;
+    }
+  }
+  .feature-row > * {
     display: flex;
     flex-direction: column;
     gap: 8px;
-  }
-  .hero-journal li {
-    display: inline-flex;
-    width: fit-content;
-    align-items: center;
-    gap: 8px;
-    padding: 8px 16px;
-    border: 1px solid var(--color-line);
-    border-radius: 999px;
-    background: rgb(9 14 32 / 0.8);
-    color: #f3f1ff;
-    font-size: 0.8125rem;
-    backdrop-filter: blur(6px);
+    padding-top: 16px;
+    border-top: 1px solid var(--color-line);
   }
   .section {
     padding-block: 32px;
@@ -1269,9 +1320,7 @@
     padding: 32px 24px;
     border: 1px solid var(--color-line);
     border-radius: var(--radius-panel);
-    background:
-      radial-gradient(600px 300px at 100% 0%, color-mix(in srgb, var(--color-reward) 14%, transparent), transparent 60%),
-      linear-gradient(135deg, color-mix(in srgb, var(--color-action) 22%, var(--color-surface)), var(--color-surface));
+    background: var(--color-surface);
   }
   @media (min-width: 768px) {
     .cta-band {
@@ -1538,7 +1587,7 @@
     margin-left: auto;
     border-bottom-right-radius: 4px;
     background: var(--color-action);
-    color: var(--color-white);
+    color: var(--color-on-action);
   }
   .bubble-theirs {
     margin-right: auto;

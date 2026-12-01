@@ -40,7 +40,7 @@ defmodule MysticWeb.HomeLive do
           <div class="container-wide grid items-center gap-10 py-12 md:py-20 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)]">
             <div class="space-y-6">
               <h1 id="hero-title" class="text-5xl leading-[1.02] md:text-6xl xl:text-7xl">
-                {gettext("Every lesson is a chapter of your adventure.")}
+                {gettext("Every lesson is a chapter of your adventure")}
               </h1>
               <p class="max-w-xl text-lg text-muted">
                 {gettext(
@@ -57,33 +57,27 @@ defmodule MysticWeb.HomeLive do
                   {gettext("Browse adventures")}
                 </.button>
               </div>
+              <ol class="constellation" aria-label={gettext("How a chapter unfolds")}>
+                <li>{gettext("Read the tale")}</li>
+                <li>{gettext("Solve the riddle")}</li>
+                <li>{gettext("Write the spell")}</li>
+              </ol>
             </div>
             <div class="hero-visual">
               <.art cover="hero" class="aspect-[5/4] rounded-panel" loading="eager" />
-              <ol class="hero-journal" aria-label={gettext("How a chapter unfolds")}>
-                <li><.icon name="hero-book-open" class="size-4" /> {gettext("Read the tale")}</li>
-                <li>
-                  <.icon name="hero-puzzle-piece" class="size-4" /> {gettext("Solve the riddle")}
-                </li>
-                <li>
-                  <.icon name="hero-code-bracket" class="size-4" /> {gettext("Write the spell")}
-                </li>
-              </ol>
             </div>
           </div>
         </section>
 
         <section class="container-wide section" aria-labelledby="academy-title">
           <div class="section-head">
-            <p class="eyebrow">{gettext("The academy")}</p>
             <h2 id="academy-title" class="text-4xl md:text-5xl">
               {gettext("A school where knowledge is a quest")}
             </h2>
           </div>
-          <div class="grid gap-6 md:grid-cols-3">
-            <article :for={{icon, title, text} <- pillars()} class="card space-y-3">
-              <span class="feature-icon"><.icon name={icon} /></span>
-              <h3 class="text-2xl">{title}</h3>
+          <div class="feature-row">
+            <article :for={{title, text} <- pillars()}>
+              <h3 class="text-lg">{title}</h3>
               <p class="text-muted">{text}</p>
             </article>
           </div>
@@ -96,7 +90,6 @@ defmodule MysticWeb.HomeLive do
         >
           <div class="section-head md:flex md:items-end md:justify-between">
             <div class="space-y-2">
-              <p class="eyebrow">{gettext("From the catalogue")}</p>
               <h2 id="adventures-title" class="text-4xl md:text-5xl">
                 {gettext("Your first adventures")}
               </h2>
@@ -123,13 +116,13 @@ defmodule MysticWeb.HomeLive do
 
         <section class="container-wide section" aria-labelledby="formats-title">
           <div class="section-head">
-            <p class="eyebrow">{gettext("Lesson formats")}</p>
             <h2 id="formats-title" class="text-4xl md:text-5xl">{gettext("Three ways to learn")}</h2>
           </div>
-          <div class="grid gap-6 md:grid-cols-3">
-            <article :for={{kind, text} <- formats()} class="card space-y-3">
-              <span class="feature-icon"><.icon name={kind_icon(kind)} /></span>
-              <h3 class="text-2xl">{kind_label(kind)}</h3>
+          <div class="feature-row">
+            <article :for={{kind, text} <- formats()}>
+              <h3 class="flex items-center gap-2 text-lg">
+                <.icon name={kind_icon(kind)} class="size-4 text-muted" /> {kind_label(kind)}
+              </h3>
               <p class="text-muted">{text}</p>
             </article>
           </div>
@@ -137,15 +130,14 @@ defmodule MysticWeb.HomeLive do
 
         <section class="container-wide section" aria-labelledby="path-title">
           <div class="section-head">
-            <p class="eyebrow">{gettext("Your path")}</p>
             <h2 id="path-title" class="text-4xl md:text-5xl">
               {gettext("Three steps to your first chapter")}
             </h2>
           </div>
-          <ol class="grid gap-6 md:grid-cols-3">
-            <li :for={{{title, text}, i} <- Enum.with_index(steps(), 1)} class="card step">
+          <ol class="feature-row">
+            <li :for={{{title, text}, i} <- Enum.with_index(steps(), 1)} class="step">
               <span class="step-number" aria-hidden="true">{i}</span>
-              <h3 class="text-2xl">
+              <h3 class="text-lg">
                 <span class="sr-only">{gettext("Step %{n}:", n: i)}</span> {title}
               </h3>
               <p class="text-muted">{text}</p>
@@ -157,7 +149,6 @@ defmodule MysticWeb.HomeLive do
           <div class="panel grid items-center gap-8 lg:grid-cols-2">
             <.art cover="observatory" class="aspect-[16/10] rounded-card" />
             <div class="space-y-4">
-              <p class="eyebrow">{gettext("Better together")}</p>
               <h2 id="friends-title" class="text-4xl md:text-5xl">{gettext("Learn with friends")}</h2>
               <p class="text-muted">
                 {gettext(
@@ -166,17 +157,17 @@ defmodule MysticWeb.HomeLive do
               </p>
               <ul class="space-y-2">
                 <li class="flex gap-2">
-                  <.icon name="hero-user-plus" class="mt-0.5 text-magic" /> {gettext(
+                  <.icon name="hero-user-plus" class="mt-0.5 text-muted" /> {gettext(
                     "Friend requests you accept or decline"
                   )}
                 </li>
                 <li class="flex gap-2">
-                  <.icon name="hero-chat-bubble-left-right" class="mt-0.5 text-magic" /> {gettext(
+                  <.icon name="hero-chat-bubble-left-right" class="mt-0.5 text-muted" /> {gettext(
                     "Real-time messages between friends"
                   )}
                 </li>
                 <li class="flex gap-2">
-                  <.icon name="hero-shield-check" class="mt-0.5 text-magic" /> {gettext(
+                  <.icon name="hero-shield-check" class="mt-0.5 text-muted" /> {gettext(
                     "Blocking and reporting built in"
                   )}
                 </li>
@@ -187,15 +178,13 @@ defmodule MysticWeb.HomeLive do
 
         <section class="container-wide section" aria-labelledby="xp-title">
           <div class="section-head">
-            <p class="eyebrow">{gettext("Progress")}</p>
             <h2 id="xp-title" class="text-4xl md:text-5xl">
               {gettext("XP, level badges and streaks")}
             </h2>
           </div>
-          <div class="grid gap-6 md:grid-cols-3">
-            <article :for={{icon, title, text} <- progress_features()} class="card space-y-3">
-              <span class="feature-icon feature-icon-reward"><.icon name={icon} /></span>
-              <h3 class="text-2xl">{title}</h3>
+          <div class="feature-row">
+            <article :for={{title, text} <- progress_features()}>
+              <h3 class="text-lg">{title}</h3>
               <p class="text-muted">{text}</p>
             </article>
           </div>
@@ -204,7 +193,6 @@ defmodule MysticWeb.HomeLive do
         <section id="studio-preview" class="container-wide section" aria-labelledby="studio-title">
           <div class="grid items-center gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)]">
             <div class="space-y-4">
-              <p class="eyebrow">{gettext("The studio")}</p>
               <h2 id="studio-title" class="text-4xl md:text-5xl">
                 {gettext("Write your own adventure")}
               </h2>
@@ -229,7 +217,7 @@ defmodule MysticWeb.HomeLive do
                 <li>{gettext("Publish")}</li>
               </ol>
               <div class="landing-studio-body" aria-hidden="true">
-                <p class="text-xs uppercase tracking-widest text-muted">{gettext("Module 1")}</p>
+                <p class="text-sm text-muted">{gettext("Module 1")}</p>
                 <p class="font-display text-2xl text-ink">{gettext("The Lantern of Orbits")}</p>
                 <ul class="space-y-2 text-sm">
                   <li class="landing-studio-lesson">
@@ -258,7 +246,6 @@ defmodule MysticWeb.HomeLive do
 
         <section id="offers" class="container-wide section" aria-labelledby="offers-title">
           <div class="section-head">
-            <p class="eyebrow">{gettext("Membership")}</p>
             <h2 id="offers-title" class="text-4xl md:text-5xl">
               {gettext("Start free, upgrade when you want")}
             </h2>
@@ -277,7 +264,7 @@ defmodule MysticWeb.HomeLive do
                       <.button
                         :if={@current_user}
                         navigate={~p"/membership"}
-                        variant={if plan["key"] == "premium", do: "reward", else: "secondary"}
+                        variant={if plan["key"] == "premium", do: "primary", else: "secondary"}
                         class="w-full"
                       >
                         {gettext("See my membership")}
@@ -285,7 +272,7 @@ defmodule MysticWeb.HomeLive do
                       <.button
                         :if={!@current_user}
                         href={~p"/register"}
-                        variant={if plan["key"] == "premium", do: "reward", else: "secondary"}
+                        variant={if plan["key"] == "premium", do: "primary", else: "secondary"}
                         class="w-full"
                       >
                         {gettext("Get started")}
@@ -300,7 +287,6 @@ defmodule MysticWeb.HomeLive do
         <section id="faq" class="container-wide section" aria-labelledby="faq-title">
           <div class="grid gap-8 lg:grid-cols-[1fr_2fr]">
             <div class="space-y-2">
-              <p class="eyebrow">{gettext("FAQ")}</p>
               <h2 id="faq-title" class="text-4xl md:text-5xl">{gettext("Questions, answered")}</h2>
             </div>
             <div class="space-y-3">
@@ -318,18 +304,18 @@ defmodule MysticWeb.HomeLive do
         </section>
 
         <section id="help-links" class="container-wide section" aria-labelledby="help-links-title">
-          <div class="grid gap-6 md:grid-cols-3">
-            <article class="card space-y-3">
-              <span class="feature-icon"><.icon name="hero-lifebuoy" /></span>
-              <h2 id="help-links-title" class="text-2xl">{gettext("Help center")}</h2>
+          <div class="feature-row">
+            <article>
+              <h2 id="help-links-title" class="font-sans text-lg font-semibold">
+                {gettext("Help center")}
+              </h2>
               <p class="text-muted">
                 {gettext("Account, lessons, membership, messages, personal data: searchable answers.")}
               </p>
               <.link navigate={~p"/help"} class="help-link" id="home-help">{gettext("Find an answer")} →</.link>
             </article>
-            <article class="card space-y-3">
-              <span class="feature-icon"><.icon name="hero-envelope" /></span>
-              <h2 class="text-2xl">{gettext("Contact the team")}</h2>
+            <article>
+              <h2 class="font-sans text-lg font-semibold">{gettext("Contact the team")}</h2>
               <p class="text-muted">
                 {gettext("A question or a problem? Write to us; we can't promise a response time.")}
               </p>
@@ -337,9 +323,8 @@ defmodule MysticWeb.HomeLive do
                 "Contact us"
               )} →</.link>
             </article>
-            <article class="card space-y-3">
-              <span class="feature-icon"><.icon name="hero-document-text" /></span>
-              <h2 class="text-2xl">{gettext("Legal information")}</h2>
+            <article>
+              <h2 class="font-sans text-lg font-semibold">{gettext("Legal information")}</h2>
               <p class="text-muted">
                 {gettext("Privacy, terms, cookies and accessibility (provisional texts).")}
               </p>
@@ -353,7 +338,7 @@ defmodule MysticWeb.HomeLive do
         <section class="container-wide section pb-20" aria-labelledby="cta-title">
           <div class="cta-band">
             <h2 id="cta-title" class="text-4xl md:text-5xl">
-              {gettext("Your first chapter is waiting.")}
+              {gettext("Your first chapter is waiting")}
             </h2>
             <p class="max-w-xl text-muted">
               {gettext("Free adventures are open to every member. No card needed.")}
@@ -369,11 +354,11 @@ defmodule MysticWeb.HomeLive do
 
   defp pillars do
     [
-      {"hero-book-open", gettext("Story-first lessons"),
+      {gettext("Story-first lessons"),
        gettext("Each idea arrives inside a scene, so you remember why it matters.")},
-      {"hero-chat-bubble-bottom-center-text", gettext("Practice that answers back"),
+      {gettext("Practice that answers back"),
        gettext("Quizzes and coding spells give immediate, specific feedback.")},
-      {"hero-trophy", gettext("Progress that feels earned"),
+      {gettext("Progress that feels earned"),
        gettext("XP, levels and streaks reflect lessons you actually completed.")}
     ]
   end
@@ -401,16 +386,15 @@ defmodule MysticWeb.HomeLive do
 
   defp progress_features do
     [
-      {"hero-bolt", gettext("XP for real progress"),
+      {gettext("XP for real progress"),
        gettext(
          "Each lesson grants its XP once. Replaying is welcome, it just never inflates your total."
        )},
-      {"hero-star", gettext("Level badges"),
+      {gettext("Level badges"),
        gettext(
          "Your level badge grows as your XP adds up — it's the first thing on your dashboard."
        )},
-      {"hero-fire", gettext("Streaks"),
-       gettext("Learn on consecutive days to keep your streak burning.")}
+      {gettext("Streaks"), gettext("Learn on consecutive days to keep your streak burning.")}
     ]
   end
 

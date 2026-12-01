@@ -35,7 +35,7 @@
   }
   .studio-step[aria-current="step"] .studio-step-number {
     background: var(--color-action);
-    color: var(--color-white);
+    color: var(--color-on-action);
   }
 
   .studio-saved {

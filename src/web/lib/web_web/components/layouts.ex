@@ -589,7 +589,6 @@ defmodule MysticWeb.Layouts do
     <svg viewBox="0 0 32 32" class="size-8 shrink-0" aria-hidden="true">
       <circle cx="16" cy="16" r="15" class="fill-raised stroke-line" stroke-width="1" />
       <path d="M16 5l2.6 7.9H27l-6.8 4.9 2.6 8L16 21l-6.8 4.8 2.6-8L5 12.9h8.4z" class="fill-magic" />
-      <circle cx="16" cy="16" r="2.2" class="fill-reward" />
     </svg>
     """
   end

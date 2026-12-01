@@ -109,7 +109,7 @@ msgstr ""
 msgid "A friend request is already pending between you."
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:80
+#: lib/web_web/live/home_live.ex:75
 #, elixir-autogen, elixir-format
 msgid "A school where knowledge is a quest"
 msgstr ""
@@ -164,7 +164,7 @@ msgstr ""
 msgid "Active"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:163
+#: lib/web_web/live/home_live.ex:154
 #, elixir-autogen, elixir-format
 msgid "Add classmates as friends, talk in private conversations and keep each other going. You stay in control: only friends can message you, and you can block or report anyone at any time."
 msgstr ""
@@ -199,7 +199,7 @@ msgstr ""
 msgid "Adventures"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:109
+#: lib/web_web/live/home_live.ex:102
 #, elixir-autogen, elixir-format
 msgid "Adventures can't be loaded right now."
 msgstr ""
@@ -261,7 +261,7 @@ msgstr ""
 msgid "An enchanted academy where every lesson is a chapter of your own adventure."
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:384
+#: lib/web_web/live/home_live.ex:369
 #, elixir-autogen, elixir-format
 msgid "Answer a riddle: the feedback explains why, right or wrong."
 msgstr ""
@@ -278,7 +278,7 @@ msgstr ""
 msgid "At least 12 characters."
 msgstr ""
 
-#: lib/web_web/components/layouts.ex:646
+#: lib/web_web/components/layouts.ex:645
 #, elixir-autogen, elixir-format
 msgid "Attempting to reconnect…"
 msgstr ""
@@ -315,11 +315,6 @@ msgstr ""
 msgid "Beginner"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:160
-#, elixir-autogen, elixir-format
-msgid "Better together"
-msgstr ""
-
 #: lib/web_web/components/settings_components.ex:193
 #, elixir-autogen, elixir-format
 msgid "Bio"
@@ -346,7 +341,7 @@ msgstr ""
 msgid "Blocked members"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:179
+#: lib/web_web/live/home_live.ex:170
 #, elixir-autogen, elixir-format
 msgid "Blocking and reporting built in"
 msgstr ""
@@ -366,7 +361,7 @@ msgstr ""
 msgid "Browse adventures"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:433
+#: lib/web_web/live/home_live.ex:417
 #, elixir-autogen, elixir-format
 msgid "Can I cancel my membership?"
 msgstr ""
@@ -501,7 +496,7 @@ msgstr ""
 msgid "Choose a conversation"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:395
+#: lib/web_web/live/home_live.ex:380
 #, elixir-autogen, elixir-format
 msgid "Choose an adventure"
 msgstr ""
@@ -560,7 +555,7 @@ msgstr ""
 msgid "Complete a lesson today to keep it going."
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:398
+#: lib/web_web/live/home_live.ex:383
 #, elixir-autogen, elixir-format
 msgid "Complete lessons to earn XP, grow your level and keep your streak alive."
 msgstr ""
@@ -612,14 +607,14 @@ msgid "Create an account"
 msgstr ""
 
 #: lib/web_web/controllers/auth_html/register.html.heex:44
-#: lib/web_web/live/home_live.ex:361
+#: lib/web_web/live/home_live.ex:346
 #, elixir-autogen, elixir-format
 msgid "Create my account"
 msgstr ""
 
 #: lib/web_web/controllers/auth_html/register.html.heex:4
 #: lib/web_web/controllers/registration_controller.ex:54
-#: lib/web_web/live/home_live.ex:394
+#: lib/web_web/live/home_live.ex:379
 #, elixir-autogen, elixir-format
 msgid "Create your account"
 msgstr ""
@@ -734,7 +729,7 @@ msgid "Display name (optional)"
 msgstr ""
 
 #: lib/web_web/help.ex:143
-#: lib/web_web/live/home_live.ex:421
+#: lib/web_web/live/home_live.ex:405
 #, elixir-autogen, elixir-format
 msgid "Do I have to pay?"
 msgstr ""
@@ -750,17 +745,17 @@ msgstr ""
 msgid "E-mails are not really sent here: read them in the accounts dev mailbox."
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:373
+#: lib/web_web/live/home_live.ex:358
 #, elixir-autogen, elixir-format
 msgid "Each idea arrives inside a scene, so you remember why it matters."
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:426
+#: lib/web_web/live/home_live.ex:410
 #, elixir-autogen, elixir-format
 msgid "Each lesson awards its XP once, the first time you complete it. Your dashboard shows your level, your streak and your last 7 days."
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:405
+#: lib/web_web/live/home_live.ex:390
 #, elixir-autogen, elixir-format
 msgid "Each lesson grants its XP once. Replaying is welcome, it just never inflates your total."
 msgstr ""
@@ -813,7 +808,7 @@ msgstr ""
 
 #: lib/web_web/live/home_live.ex:43
 #, elixir-autogen, elixir-format
-msgid "Every lesson is a chapter of your adventure."
+msgid "Every lesson is a chapter of your adventure"
 msgstr ""
 
 #: lib/web_web/components/layouts.ex:504
@@ -826,13 +821,12 @@ msgstr ""
 msgid "Explore adventures"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:104
+#: lib/web_web/live/home_live.ex:97
 #, elixir-autogen, elixir-format
 msgid "Explore all adventures"
 msgstr ""
 
 #: lib/web_web/components/layouts.ex:513
-#: lib/web_web/live/home_live.ex:303
 #, elixir-autogen, elixir-format
 msgid "FAQ"
 msgstr ""
@@ -842,7 +836,7 @@ msgstr ""
 msgid "Fictional members such as lyra@mysticlore.test or orion@mysticlore.test use the demo password from SEED_DEMO_PASSWORD (default: mystic-demo-pass-1)."
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:396
+#: lib/web_web/live/home_live.ex:381
 #, elixir-autogen, elixir-format
 msgid "Filter by subject, difficulty or length. Free adventures are open to everyone."
 msgstr ""
@@ -885,7 +879,7 @@ msgstr ""
 msgid "Free adventures are always open. Premium unlocks every chapter of the academy."
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:359
+#: lib/web_web/live/home_live.ex:344
 #, elixir-autogen, elixir-format
 msgid "Free adventures are open to every member. No card needed."
 msgstr ""
@@ -930,7 +924,7 @@ msgstr ""
 msgid "Friend requests can't be loaded right now."
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:169
+#: lib/web_web/live/home_live.ex:160
 #, elixir-autogen, elixir-format
 msgid "Friend requests you accept or decline"
 msgstr ""
@@ -950,12 +944,7 @@ msgstr ""
 msgid "Friendship actions are unavailable right now."
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:99
-#, elixir-autogen, elixir-format
-msgid "From the catalogue"
-msgstr ""
-
-#: lib/web_web/live/home_live.ex:291
+#: lib/web_web/live/home_live.ex:278
 #, elixir-autogen, elixir-format
 msgid "Get started"
 msgstr ""
@@ -989,13 +978,13 @@ msgstr ""
 msgid "Hints"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:63
+#: lib/web_web/live/home_live.ex:60
 #, elixir-autogen, elixir-format
 msgid "How a chapter unfolds"
 msgstr ""
 
 #: lib/web_web/help.ex:91
-#: lib/web_web/live/home_live.ex:425
+#: lib/web_web/live/home_live.ex:409
 #, elixir-autogen, elixir-format
 msgid "How is XP counted?"
 msgstr ""
@@ -1047,12 +1036,12 @@ msgstr ""
 msgid "Invoices can't be loaded right now."
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:419
+#: lib/web_web/live/home_live.ex:403
 #, elixir-autogen, elixir-format
 msgid "Is MysticLore real?"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:420
+#: lib/web_web/live/home_live.ex:404
 #, elixir-autogen, elixir-format
 msgid "It's a demonstration project: adventures, members and payments are fictional."
 msgstr ""
@@ -1074,12 +1063,12 @@ msgstr ""
 msgid "Last 7 days"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:397
+#: lib/web_web/live/home_live.ex:382
 #, elixir-autogen, elixir-format
 msgid "Learn and level up"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:413
+#: lib/web_web/live/home_live.ex:397
 #, elixir-autogen, elixir-format
 msgid "Learn on consecutive days to keep your streak burning."
 msgstr ""
@@ -1089,7 +1078,7 @@ msgstr ""
 msgid "Learn through adventure"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:161
+#: lib/web_web/live/home_live.ex:152
 #, elixir-autogen, elixir-format
 msgid "Learn with friends"
 msgstr ""
@@ -1097,11 +1086,6 @@ msgstr ""
 #: lib/web_web/live/learn_live.ex:15
 #, elixir-autogen, elixir-format
 msgid "Lesson"
-msgstr ""
-
-#: lib/web_web/live/home_live.ex:126
-#, elixir-autogen, elixir-format
-msgid "Lesson formats"
 msgstr ""
 
 #: lib/web_web/live/learn_live.ex:546
@@ -1119,7 +1103,7 @@ msgstr ""
 msgid "Level & XP"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:408
+#: lib/web_web/live/home_live.ex:393
 #, elixir-autogen, elixir-format
 msgid "Level badges"
 msgstr ""
@@ -1224,7 +1208,6 @@ msgstr ""
 #: lib/web_web/help.ex:147
 #: lib/web_web/help.ex:156
 #: lib/web_web/live/dashboard_live.ex:338
-#: lib/web_web/live/home_live.ex:261
 #: lib/web_web/live/legal_live.ex:389
 #: lib/web_web/live/membership_live.ex:17
 #: lib/web_web/live/membership_live.ex:143
@@ -1418,7 +1401,7 @@ msgstr ""
 msgid "No subscription"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:422
+#: lib/web_web/live/home_live.ex:406
 #, elixir-autogen, elixir-format
 msgid "No. Free adventures are open to every member. Premium adventures need a paid plan; in demo payment mode the payment is simulated and no money moves."
 msgstr ""
@@ -1454,7 +1437,7 @@ msgstr ""
 msgid "One last step"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:430
+#: lib/web_web/live/home_live.ex:414
 #, elixir-autogen, elixir-format
 msgid "Only your friends. Conversations are private between you two, but they are not end-to-end encrypted. You can block or report a member at any time."
 msgstr ""
@@ -1561,7 +1544,7 @@ msgstr ""
 msgid "Period"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:362
+#: lib/web_web/live/home_live.ex:347
 #, elixir-autogen, elixir-format
 msgid "Pick an adventure"
 msgstr ""
@@ -1583,7 +1566,7 @@ msgstr ""
 msgid "Plan"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:269
+#: lib/web_web/live/home_live.ex:256
 #: lib/web_web/live/membership_live.ex:245
 #, elixir-autogen, elixir-format
 msgid "Plans can't be loaded right now."
@@ -1612,7 +1595,7 @@ msgstr ""
 msgid "Please try again in a moment."
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:374
+#: lib/web_web/live/home_live.ex:359
 #, elixir-autogen, elixir-format
 msgid "Practice that answers back"
 msgstr ""
@@ -1681,7 +1664,6 @@ msgid "Profile saved."
 msgstr ""
 
 #: lib/web_web/live/dashboard_live.ex:178
-#: lib/web_web/live/home_live.ex:190
 #, elixir-autogen, elixir-format
 msgid "Progress"
 msgstr ""
@@ -1691,7 +1673,7 @@ msgstr ""
 msgid "Progress in %{title}"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:376
+#: lib/web_web/live/home_live.ex:361
 #, elixir-autogen, elixir-format
 msgid "Progress that feels earned"
 msgstr ""
@@ -1701,7 +1683,7 @@ msgstr ""
 msgid "Public profile"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:304
+#: lib/web_web/live/home_live.ex:290
 #, elixir-autogen, elixir-format
 msgid "Questions, answered"
 msgstr ""
@@ -1712,22 +1694,22 @@ msgstr ""
 msgid "Quiz"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:375
+#: lib/web_web/live/home_live.ex:360
 #, elixir-autogen, elixir-format
 msgid "Quizzes and coding spells give immediate, specific feedback."
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:383
+#: lib/web_web/live/home_live.ex:368
 #, elixir-autogen, elixir-format
 msgid "Read a short scene that introduces the idea, then mark it complete."
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:64
+#: lib/web_web/live/home_live.ex:61
 #, elixir-autogen, elixir-format
 msgid "Read the tale"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:174
+#: lib/web_web/live/home_live.ex:165
 #, elixir-autogen, elixir-format
 msgid "Real-time messages between friends"
 msgstr ""
@@ -1899,7 +1881,7 @@ msgstr ""
 msgid "See membership"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:283
+#: lib/web_web/live/home_live.ex:270
 #, elixir-autogen, elixir-format
 msgid "See my membership"
 msgstr ""
@@ -1949,7 +1931,7 @@ msgstr ""
 msgid "Shortest"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:394
+#: lib/web_web/live/home_live.ex:379
 #, elixir-autogen, elixir-format
 msgid "Sign up, then confirm your email address."
 msgstr ""
@@ -1978,7 +1960,7 @@ msgstr ""
 msgid "Skip to content"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:66
+#: lib/web_web/live/home_live.ex:62
 #, elixir-autogen, elixir-format
 msgid "Solve the riddle"
 msgstr ""
@@ -1994,7 +1976,7 @@ msgstr ""
 msgid "Something broke on our side. Please try again in a moment."
 msgstr ""
 
-#: lib/web_web/components/layouts.ex:641
+#: lib/web_web/components/layouts.ex:640
 #, elixir-autogen, elixir-format
 msgid "Something went wrong"
 msgstr ""
@@ -2018,7 +2000,7 @@ msgstr ""
 msgid "Spam"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:263
+#: lib/web_web/live/home_live.ex:250
 #, elixir-autogen, elixir-format
 msgid "Start free, upgrade when you want"
 msgstr ""
@@ -2054,7 +2036,7 @@ msgstr ""
 msgid "Status"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:149
+#: lib/web_web/live/home_live.ex:141
 #, elixir-autogen, elixir-format
 msgid "Step %{n}:"
 msgstr ""
@@ -2065,7 +2047,7 @@ msgstr ""
 msgid "Story"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:372
+#: lib/web_web/live/home_live.ex:357
 #, elixir-autogen, elixir-format
 msgid "Story-first lessons"
 msgstr ""
@@ -2075,7 +2057,7 @@ msgstr ""
 msgid "Streak"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:412
+#: lib/web_web/live/home_live.ex:397
 #, elixir-autogen, elixir-format
 msgid "Streaks"
 msgstr ""
@@ -2107,11 +2089,6 @@ msgstr ""
 msgid "Temporarily unavailable"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:78
-#, elixir-autogen, elixir-format
-msgid "The academy"
-msgstr ""
-
 #: lib/web_web/live/membership_live.ex:100
 #, elixir-autogen, elixir-format
 msgid "The billing portal isn't available in demo payment mode."
@@ -2122,7 +2099,7 @@ msgstr ""
 msgid "The catalogue can't be loaded right now."
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:112
+#: lib/web_web/live/home_live.ex:105
 #, elixir-autogen, elixir-format
 msgid "The first adventures are being written"
 msgstr ""
@@ -2255,12 +2232,12 @@ msgstr ""
 msgid "This service is temporarily unavailable. Please try again in a moment."
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:142
+#: lib/web_web/live/home_live.ex:134
 #, elixir-autogen, elixir-format
 msgid "Three steps to your first chapter"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:127
+#: lib/web_web/live/home_live.ex:119
 #, elixir-autogen, elixir-format
 msgid "Three ways to learn"
 msgstr ""
@@ -2429,7 +2406,7 @@ msgstr ""
 msgid "What you'll learn"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:429
+#: lib/web_web/live/home_live.ex:413
 #, elixir-autogen, elixir-format
 msgid "Who can message me?"
 msgstr ""
@@ -2444,12 +2421,12 @@ msgstr ""
 msgid "Write a message to %{name}"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:386
+#: lib/web_web/live/home_live.ex:371
 #, elixir-autogen, elixir-format
 msgid "Write a tiny, safely bounded spell — like a loop that waters the grove — and run it."
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:69
+#: lib/web_web/live/home_live.ex:63
 #, elixir-autogen, elixir-format
 msgid "Write the spell"
 msgstr ""
@@ -2470,7 +2447,7 @@ msgstr ""
 msgid "XP earned per day"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:404
+#: lib/web_web/live/home_live.ex:389
 #, elixir-autogen, elixir-format
 msgid "XP for real progress"
 msgstr ""
@@ -2480,17 +2457,17 @@ msgstr ""
 msgid "XP towards the next level"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:192
+#: lib/web_web/live/home_live.ex:182
 #, elixir-autogen, elixir-format
 msgid "XP, level badges and streaks"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:377
+#: lib/web_web/live/home_live.ex:362
 #, elixir-autogen, elixir-format
 msgid "XP, levels and streaks reflect lessons you actually completed."
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:434
+#: lib/web_web/live/home_live.ex:418
 #, elixir-autogen, elixir-format
 msgid "Yes, at any time: your plan stays active until the end of the current period."
 msgstr ""
@@ -2587,14 +2564,14 @@ msgstr ""
 msgid "Your answer"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:101
+#: lib/web_web/live/home_live.ex:94
 #, elixir-autogen, elixir-format
 msgid "Your first adventures"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:356
+#: lib/web_web/live/home_live.ex:341
 #, elixir-autogen, elixir-format
-msgid "Your first chapter is waiting."
+msgid "Your first chapter is waiting"
 msgstr ""
 
 #: lib/web_web/components/messages_components.ex:449
@@ -2609,7 +2586,7 @@ msgstr ""
 msgid "Your journal"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:409
+#: lib/web_web/live/home_live.ex:394
 #, elixir-autogen, elixir-format
 msgid "Your level badge grows as your XP adds up — it's the first thing on your dashboard."
 msgstr ""
@@ -2617,11 +2594,6 @@ msgstr ""
 #: lib/web_web/controllers/auth_html/login.html.heex:23
 #, elixir-autogen, elixir-format
 msgid "Your password is correct, but your email address isn't confirmed yet. Open the link we sent you, or ask for a new one."
-msgstr ""
-
-#: lib/web_web/live/home_live.ex:140
-#, elixir-autogen, elixir-format
-msgid "Your path"
 msgstr ""
 
 #: lib/web_web/live/checkout_result_live.ex:106
@@ -4369,7 +4341,7 @@ msgstr ""
 
 #: lib/web_web/components/studio_components.ex:18
 #: lib/web_web/live/community/form_live.ex:167
-#: lib/web_web/live/home_live.ex:229
+#: lib/web_web/live/home_live.ex:217
 #: lib/web_web/live/studio/project_live.ex:1539
 #, elixir-autogen, elixir-format
 msgid "Publish"
@@ -5971,7 +5943,7 @@ msgid "Billing & credits"
 msgstr ""
 
 #: lib/web_web/components/studio_components.ex:14
-#: lib/web_web/live/home_live.ex:225
+#: lib/web_web/live/home_live.ex:213
 #: lib/web_web/live/studio/project_live.ex:1128
 #, elixir-autogen, elixir-format
 msgid "Brief"
@@ -5983,7 +5955,7 @@ msgid "Brief for this generation"
 msgstr ""
 
 #: lib/web_web/components/studio_components.ex:16
-#: lib/web_web/live/home_live.ex:227
+#: lib/web_web/live/home_live.ex:215
 #: lib/web_web/live/studio/project_live.ex:1321
 #, elixir-autogen, elixir-format
 msgid "Build"
@@ -7142,7 +7114,7 @@ msgstr ""
 
 #: lib/web_web/components/studio_components.ex:15
 #: lib/web_web/components/studio_components.ex:31
-#: lib/web_web/live/home_live.ex:226
+#: lib/web_web/live/home_live.ex:214
 #: lib/web_web/live/studio/project_live.ex:1142
 #, elixir-autogen, elixir-format
 msgid "Outline"
@@ -7491,7 +7463,7 @@ msgid "Revenue this month (paid invoices)"
 msgstr ""
 
 #: lib/web_web/components/studio_components.ex:17
-#: lib/web_web/live/home_live.ex:228
+#: lib/web_web/live/home_live.ex:216
 #, elixir-autogen, elixir-format
 msgid "Review"
 msgstr ""
@@ -11232,7 +11204,7 @@ msgstr ""
 msgid "A plan changes only once the payment provider's signed confirmation is received. A cancellation takes effect at the end of the current period; AI credits are granted each month and don't carry over."
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:334
+#: lib/web_web/live/home_live.ex:320
 #, elixir-autogen, elixir-format
 msgid "A question or a problem? Write to us; we can't promise a response time."
 msgstr ""
@@ -11283,7 +11255,7 @@ msgstr ""
 msgid "Account settings"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:326
+#: lib/web_web/live/home_live.ex:313
 #, elixir-autogen, elixir-format
 msgid "Account, lessons, membership, messages, personal data: searchable answers."
 msgstr ""
@@ -11324,7 +11296,7 @@ msgstr ""
 msgid "An acknowledgement was sent to %{address}. For your security it doesn't repeat your message. The answer will come to the same address."
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:251
+#: lib/web_web/live/home_live.ex:239
 #, elixir-autogen, elixir-format
 msgid "An example of a project in the studio. It is a static picture: nothing here was generated, and no AI is called on this page."
 msgstr ""
@@ -11454,12 +11426,12 @@ msgstr ""
 msgid "Chosen by the academy from your interests (free adventures first). Pick one to start, or finish the tour."
 msgstr ""
 
-#: lib/web_web/components/layouts.ex:610
+#: lib/web_web/components/layouts.ex:609
 #, elixir-autogen, elixir-format
 msgid "Connection lost. Reconnecting…"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:332
+#: lib/web_web/live/home_live.ex:318
 #, elixir-autogen, elixir-format
 msgid "Contact the team"
 msgstr ""
@@ -11472,7 +11444,7 @@ msgstr ""
 #: lib/web_web/live/contact_live.ex:153
 #: lib/web_web/live/help_live.ex:96
 #: lib/web_web/live/help_live.ex:148
-#: lib/web_web/live/home_live.ex:336
+#: lib/web_web/live/home_live.ex:322
 #: lib/web_web/live/legal_live.ex:120
 #: lib/web_web/live/legal_live.ex:586
 #: lib/web_web/live/legal_live.ex:684
@@ -11605,7 +11577,7 @@ msgstr ""
 msgid "Every seat is taken right now: you can still try, if one frees up you'll get in."
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:222
+#: lib/web_web/live/home_live.ex:210
 #, elixir-autogen, elixir-format
 msgid "Example — static illustration"
 msgstr ""
@@ -11621,7 +11593,7 @@ msgstr ""
 msgid "Export or delete my data"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:328
+#: lib/web_web/live/home_live.ex:315
 #, elixir-autogen, elixir-format
 msgid "Find an answer"
 msgstr ""
@@ -11719,7 +11691,7 @@ msgstr ""
 #: lib/web_web/live/contact_live.ex:271
 #: lib/web_web/live/help_live.ex:11
 #: lib/web_web/live/help_live.ex:37
-#: lib/web_web/live/home_live.ex:324
+#: lib/web_web/live/home_live.ex:310
 #, elixir-autogen, elixir-format
 msgid "Help center"
 msgstr ""
@@ -11937,7 +11909,7 @@ msgstr ""
 
 #: lib/web_web/live/contact_live.ex:284
 #: lib/web_web/live/help_live.ex:149
-#: lib/web_web/live/home_live.ex:342
+#: lib/web_web/live/home_live.ex:327
 #: lib/web_web/live/legal_live.ex:21
 #: lib/web_web/live/legal_live.ex:61
 #: lib/web_web/live/legal_live.ex:62
@@ -11991,12 +11963,12 @@ msgstr ""
 msgid "Moderation: reports, sanctions and appeals; every staff action is written in an audit log."
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:232
+#: lib/web_web/live/home_live.ex:220
 #, elixir-autogen, elixir-format
 msgid "Module 1"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:313
+#: lib/web_web/live/home_live.ex:299
 #, elixir-autogen, elixir-format
 msgid "More answers in the help center"
 msgstr ""
@@ -12112,7 +12084,7 @@ msgstr ""
 msgid "Only your friends, in private conversations or groups of up to 20 members. You decide who may send you a friend request, add you to a group or invite you to an activity."
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:217
+#: lib/web_web/live/home_live.ex:205
 #, elixir-autogen, elixir-format
 msgid "Open the studio"
 msgstr ""
@@ -12197,7 +12169,7 @@ msgstr ""
 msgid "Privacy notice"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:344
+#: lib/web_web/live/home_live.ex:329
 #, elixir-autogen, elixir-format
 msgid "Privacy, terms, cookies and accessibility (provisional texts)."
 msgstr ""
@@ -12228,12 +12200,12 @@ msgstr ""
 msgid "Questions"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:241
+#: lib/web_web/live/home_live.ex:229
 #, elixir-autogen, elixir-format
 msgid "Quiz · Which force pulls the moon?"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:346
+#: lib/web_web/live/home_live.ex:331
 #, elixir-autogen, elixir-format
 msgid "Read the documents"
 msgstr ""
@@ -12349,7 +12321,7 @@ msgstr ""
 msgid "Results"
 msgstr ""
 
-#: lib/web_web/components/layouts.ex:631
+#: lib/web_web/components/layouts.ex:630
 #, elixir-autogen, elixir-format
 msgid "Retry now"
 msgstr ""
@@ -12457,7 +12429,7 @@ msgstr ""
 msgid "Shown to signed-in members (with their own « share my drafts » choice)."
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:246
+#: lib/web_web/live/home_live.ex:234
 #, elixir-autogen, elixir-format
 msgid "Simulation · Launch a moon"
 msgstr ""
@@ -12523,7 +12495,7 @@ msgstr ""
 msgid "Stories, quizzes, small coding spells (a safe mini-language, nothing runs on your computer), videos with captions and a transcript, simulations and keyboard mini-games. Answers are checked by the server."
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:236
+#: lib/web_web/live/home_live.ex:224
 #, elixir-autogen, elixir-format
 msgid "Story · Why do planets wander?"
 msgstr ""
@@ -12583,7 +12555,7 @@ msgstr ""
 msgid "The IP address of a session is stored truncated (the last part removed) and the device description is shortened."
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:233
+#: lib/web_web/live/home_live.ex:221
 #, elixir-autogen, elixir-format
 msgid "The Lantern of Orbits"
 msgstr ""
@@ -12656,11 +12628,6 @@ msgstr ""
 #: lib/web_web/live/legal_live.ex:271
 #, elixir-autogen, elixir-format
 msgid "The servers and databases are run by:"
-msgstr ""
-
-#: lib/web_web/live/home_live.ex:207
-#, elixir-autogen, elixir-format
-msgid "The studio"
 msgstr ""
 
 #: lib/web_web/notifications.ex:286
@@ -13009,7 +12976,7 @@ msgstr ""
 msgid "Write to the team with the contact form. You'll get an acknowledgement by e-mail, then the answer at the same address; we can't promise a response time."
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:209
+#: lib/web_web/live/home_live.ex:197
 #, elixir-autogen, elixir-format
 msgid "Write your own adventure"
 msgstr ""
@@ -13044,7 +13011,7 @@ msgstr ""
 msgid "You may also complain to a data protection authority:"
 msgstr ""
 
-#: lib/web_web/components/layouts.ex:612
+#: lib/web_web/components/layouts.ex:611
 #, elixir-autogen, elixir-format
 msgid "You seem to be offline. Nothing can be saved until the connection is back."
 msgstr ""
@@ -13332,7 +13299,7 @@ msgstr ""
 msgid "Deleted member"
 msgstr ""
 
-#: lib/web_web/live/home_live.ex:212
+#: lib/web_web/live/home_live.ex:200
 #, elixir-autogen, elixir-format
 msgid "Brief, outline, lessons, review, publication: the studio guides members through five steps. AI suggestions are proposals you edit; without an AI key, AI generation is unavailable in production, and a demo generator labelled as such is used elsewhere. Every adventure is reviewed by the staff before it joins the catalogue."
 msgstr ""
@@ -13613,7 +13580,7 @@ msgstr ""
 msgid "Offline lesson copies are kept by your browser on your device as they are: they are not encrypted there and not protected against copying."
 msgstr ""
 
-#: lib/web_web/components/layouts.ex:628
+#: lib/web_web/components/layouts.ex:627
 #: lib/web_web/components/offline_components.ex:99
 #: lib/web_web/components/settings_components.ex:19
 #: lib/web_web/controllers/offline_html/shell.html.heex:8
@@ -13832,7 +13799,7 @@ msgstr ""
 msgid "Waiting for synchronization"
 msgstr ""
 
-#: lib/web_web/components/layouts.ex:619
+#: lib/web_web/components/layouts.ex:618
 #: lib/web_web/offline.ex:325
 #, elixir-autogen, elixir-format
 msgid "Waiting for synchronization: %{count}"
@@ -13848,7 +13815,7 @@ msgstr ""
 msgid "With a Premium or VIP membership, the stories and quizzes of Premium adventures can be kept on this device from their lesson page (« Make available offline »), for %{days} days at most and never after the end of your paid period."
 msgstr ""
 
-#: lib/web_web/components/layouts.ex:615
+#: lib/web_web/components/layouts.ex:614
 #, elixir-autogen, elixir-format
 msgid "You seem to be offline. Live pages can't save anything until the connection is back, but your offline lessons still work."
 msgstr ""
