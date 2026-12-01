@@ -611,6 +611,17 @@ defmodule MysticWeb.Studio.ProjectLive do
     end
   end
 
+  def handle_event("delete_project", _params, socket) do
+    case Api.delete(socket, :studio, "/api/projects/:id", path_params: [id: socket.assigns.id]) do
+      {:ok, _} ->
+        {:noreply,
+         socket |> put_flash(:info, gettext("Project deleted.")) |> push_navigate(to: ~p"/studio")}
+
+      error ->
+        {:noreply, put_flash(socket, :error, Api.error_message(error))}
+    end
+  end
+
   def handle_event(action, _params, socket) when action in ["submit", "withdraw"] do
     case Api.post(socket, :studio, "/api/projects/:id/#{action}",
            path_params: [id: socket.assigns.id]
@@ -1596,6 +1607,24 @@ defmodule MysticWeb.Studio.ProjectLive do
       >
         {gettext("Withdraw from review")}
       </.button>
+      <%!-- la propriétaire peut supprimer son projet, sauf pendant l'examen ; une aventure publiée reste au catalogue --%>
+      <div :if={@owner and @editable} class="border-t border-line pt-4">
+        <.button
+          phx-click="delete_project"
+          variant="danger"
+          id="delete-project"
+          data-confirm={
+            gettext(
+              "Delete this project, its modules, lessons and images? Collaborators lose access. This can't be undone."
+            )
+          }
+        >
+          <.icon name="hero-trash" /> {gettext("Delete the project")}
+        </.button>
+        <p :if={@project["publication"]} class="mt-2 text-sm text-muted">
+          {gettext("The adventure already published stays in the catalogue.")}
+        </p>
+      </div>
     </section>
     """
   end

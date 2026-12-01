@@ -375,7 +375,7 @@ msgstr "Puis-je résilier mon abonnement ?"
 #: lib/web_web/live/community/form_live.ex:177
 #: lib/web_web/live/community/show_live.ex:590
 #: lib/web_web/live/local_checkout_live.ex:193
-#: lib/web_web/live/studio/project_live.ex:2031
+#: lib/web_web/live/studio/project_live.ex:2060
 #: lib/web_web/social.ex:252
 #, elixir-autogen, elixir-format
 msgid "Cancel"
@@ -973,7 +973,7 @@ msgid "Harassment"
 msgstr "Harcèlement"
 
 #: lib/web_web/live/learn_live.ex:649
-#: lib/web_web/live/studio/project_live.ex:1450
+#: lib/web_web/live/studio/project_live.ex:1461
 #, elixir-autogen, elixir-format
 msgid "Hints"
 msgstr "Indices"
@@ -1689,7 +1689,7 @@ msgid "Questions, answered"
 msgstr "Questions fréquentes"
 
 #: lib/web_web/format.ex:253
-#: lib/web_web/live/studio/project_live.ex:1283
+#: lib/web_web/live/studio/project_live.ex:1294
 #, elixir-autogen, elixir-format
 msgid "Quiz"
 msgstr "Quiz"
@@ -2042,7 +2042,7 @@ msgid "Step %{n}:"
 msgstr "Étape %{n} :"
 
 #: lib/web_web/format.ex:252
-#: lib/web_web/live/studio/project_live.ex:1282
+#: lib/web_web/live/studio/project_live.ex:1293
 #, elixir-autogen, elixir-format
 msgid "Story"
 msgstr "Récit"
@@ -2084,7 +2084,7 @@ msgstr "Passer à %{plan}"
 #: lib/web_web/live/community/index_live.ex:174
 #: lib/web_web/live/community/show_live.ex:417
 #: lib/web_web/live/learn_live.ex:435
-#: lib/web_web/live/studio/project_live.ex:1017
+#: lib/web_web/live/studio/project_live.ex:1028
 #, elixir-autogen, elixir-format
 msgid "Temporarily unavailable"
 msgstr "Temporairement indisponible"
@@ -2324,7 +2324,7 @@ msgstr "Passez à un abonnement supérieur pour débloquer tous les chapitres."
 
 #: lib/web_web/components/settings_components.ex:430
 #: lib/web_web/controllers/auth_html/register.html.heex:22
-#: lib/web_web/live/studio/project_live.ex:1648
+#: lib/web_web/live/studio/project_live.ex:1677
 #, elixir-autogen, elixir-format
 msgid "Username"
 msgstr "Nom d'utilisateur"
@@ -3480,7 +3480,7 @@ msgstr "Défaite : plus aucune tentative. La séquence était %{sequence}."
 
 #: lib/web_web/live/community/show_live.ex:479
 #: lib/web_web/live/community/show_live.ex:633
-#: lib/web_web/live/studio/project_live.ex:1706
+#: lib/web_web/live/studio/project_live.ex:1735
 #, elixir-autogen, elixir-format
 msgid "Delete"
 msgstr "Supprimer"
@@ -3795,7 +3795,7 @@ msgid "Invitations can't be loaded right now."
 msgstr "Les invitations ne peuvent pas être chargées pour le moment."
 
 #: lib/web_web/live/multiplayer/lobby_live.ex:1037
-#: lib/web_web/live/studio/project_live.ex:1657
+#: lib/web_web/live/studio/project_live.ex:1686
 #, elixir-autogen, elixir-format
 msgid "Invite"
 msgstr "Inviter"
@@ -4337,7 +4337,7 @@ msgstr "Proposition…"
 #: lib/web_web/components/studio_components.ex:18
 #: lib/web_web/live/community/form_live.ex:167
 #: lib/web_web/live/home_live.ex:217
-#: lib/web_web/live/studio/project_live.ex:1539
+#: lib/web_web/live/studio/project_live.ex:1550
 #, elixir-autogen, elixir-format
 msgid "Publish"
 msgstr "Publier"
@@ -4405,8 +4405,8 @@ msgstr "Actualiser"
 #: lib/web_web/components/messages_components.ex:382
 #: lib/web_web/live/community/show_live.ex:776
 #: lib/web_web/live/multiplayer/lobby_live.ex:886
-#: lib/web_web/live/studio/project_live.ex:1640
-#: lib/web_web/live/studio/project_live.ex:2336
+#: lib/web_web/live/studio/project_live.ex:1669
+#: lib/web_web/live/studio/project_live.ex:2365
 #, elixir-autogen, elixir-format
 msgid "Remove"
 msgstr "Retirer"
@@ -4495,7 +4495,7 @@ msgid "Requests to join"
 msgstr "Demandes pour rejoindre"
 
 #: lib/web_web/live/community/show_live.ex:752
-#: lib/web_web/live/studio/project_live.ex:1861
+#: lib/web_web/live/studio/project_live.ex:1890
 #, elixir-autogen, elixir-format
 msgid "Restore"
 msgstr "Restaurer"
@@ -4630,7 +4630,7 @@ msgid "Start the game"
 msgstr "Lancer la partie"
 
 #: lib/web_web/live/multiplayer/lobby_live.ex:826
-#: lib/web_web/live/studio/project_live.ex:2024
+#: lib/web_web/live/studio/project_live.ex:2053
 #, elixir-autogen, elixir-format
 msgid "Starting…"
 msgstr "Démarrage…"
@@ -5392,7 +5392,7 @@ msgstr "vous"
 msgid "%{amount} credits granted. New balance: %{balance}."
 msgstr "%{amount} crédits accordés. Nouveau solde : %{balance}."
 
-#: lib/web_web/live/studio/project_live.ex:1048
+#: lib/web_web/live/studio/project_live.ex:1059
 #, elixir-autogen, elixir-format
 msgid "%{count} AI credit left this month"
 msgid_plural "%{count} AI credits left this month"
@@ -5492,7 +5492,7 @@ msgstr "3 jours"
 msgid "30 days"
 msgstr "30 jours"
 
-#: lib/web_web/live/studio/project_live.ex:1077
+#: lib/web_web/live/studio/project_live.ex:1088
 #, elixir-autogen, elixir-format
 msgid "A collaborator saved this first"
 msgstr "Un collaborateur a enregistré avant vous"
@@ -5529,8 +5529,8 @@ msgstr "Un projet peut contenir au plus 30 images."
 msgid "A restricted member can still read, learn and play, but can't send private messages, post in the forum or write in lobby chats. The member is notified and can appeal."
 msgstr "Un membre restreint peut toujours lire, apprendre et jouer, mais ne peut ni envoyer de messages privés, ni publier sur le forum, ni écrire dans les chats de salon. Le membre en est informé et peut faire appel."
 
-#: lib/web_web/live/studio/project_live.ex:1102
-#: lib/web_web/live/studio/project_live.ex:1877
+#: lib/web_web/live/studio/project_live.ex:1113
+#: lib/web_web/live/studio/project_live.ex:1906
 #, elixir-autogen, elixir-format
 msgid "AI assistant"
 msgstr "Assistant IA"
@@ -5543,7 +5543,7 @@ msgstr "Assistant IA"
 msgid "AI credits"
 msgstr "Crédits IA"
 
-#: lib/web_web/live/studio/project_live.ex:1966
+#: lib/web_web/live/studio/project_live.ex:1995
 #, elixir-autogen, elixir-format
 msgid "AI credits and history"
 msgstr "Crédits IA et historique"
@@ -5554,7 +5554,7 @@ msgid "AI credits can't be checked right now. Nothing was charged."
 msgstr "Les crédits IA ne peuvent pas être vérifiés pour le moment. Rien n'a été débité."
 
 #: lib/web_web/components/studio_components.ex:286
-#: lib/web_web/live/studio/project_live.ex:1893
+#: lib/web_web/live/studio/project_live.ex:1922
 #, elixir-autogen, elixir-format
 msgid "AI generation is not configured on this server."
 msgstr "La génération par IA n'est pas configurée sur ce serveur."
@@ -5620,12 +5620,12 @@ msgstr "Auteur de l'action"
 msgid "Actor (username)"
 msgstr "Auteur de l'action (nom d'utilisateur)"
 
-#: lib/web_web/live/studio/project_live.ex:1408
+#: lib/web_web/live/studio/project_live.ex:1419
 #, elixir-autogen, elixir-format
 msgid "Add a choice"
 msgstr "Ajouter un choix"
 
-#: lib/web_web/live/studio/project_live.ex:1719
+#: lib/web_web/live/studio/project_live.ex:1748
 #, elixir-autogen, elixir-format
 msgid "Add an image (PNG, JPEG or WebP, 2 MB at most)"
 msgstr "Ajouter une image (PNG, JPEG ou WebP, 2 Mo maximum)"
@@ -5645,17 +5645,17 @@ msgstr "Ajoutez au moins un objectif d'apprentissage."
 msgid "Add at least one module."
 msgstr "Ajoutez au moins un module."
 
-#: lib/web_web/live/studio/project_live.ex:1290
+#: lib/web_web/live/studio/project_live.ex:1301
 #, elixir-autogen, elixir-format
 msgid "Add lesson"
 msgstr "Ajouter une leçon"
 
-#: lib/web_web/live/studio/project_live.ex:1333
+#: lib/web_web/live/studio/project_live.ex:1344
 #, elixir-autogen, elixir-format
 msgid "Add lessons in the Outline step first."
 msgstr "Ajoutez d'abord des leçons à l'étape Plan."
 
-#: lib/web_web/live/studio/project_live.ex:1312
+#: lib/web_web/live/studio/project_live.ex:1323
 #, elixir-autogen, elixir-format
 msgid "Add module"
 msgstr "Ajouter un module"
@@ -5857,7 +5857,7 @@ msgstr "Approuver et publier cette version ?"
 msgid "Approved"
 msgstr "Approuvée"
 
-#: lib/web_web/live/studio/project_live.ex:1560
+#: lib/web_web/live/studio/project_live.ex:1571
 #: lib/web_web/live/studio/review_live.ex:226
 #, elixir-autogen, elixir-format
 msgid "Approved: publishing to the catalog"
@@ -5890,13 +5890,13 @@ msgstr "Public"
 msgid "Audit log"
 msgstr "Journal d'audit"
 
-#: lib/web_web/live/studio/project_live.ex:1766
+#: lib/web_web/live/studio/project_live.ex:1795
 #: lib/web_web/live/studio/review_live.ex:259
 #, elixir-autogen, elixir-format
 msgid "Author's declarations"
 msgstr "Déclarations de l'auteur"
 
-#: lib/web_web/live/studio/project_live.ex:1500
+#: lib/web_web/live/studio/project_live.ex:1511
 #: lib/web_web/live/studio/review_live.ex:249
 #, elixir-autogen, elixir-format
 msgid "Automatic checks"
@@ -5913,7 +5913,7 @@ msgstr "Disponibilité (uptime)"
 msgid "Back to MysticLore"
 msgstr "Retour à MysticLore"
 
-#: lib/web_web/live/studio/project_live.ex:1020
+#: lib/web_web/live/studio/project_live.ex:1031
 #, elixir-autogen, elixir-format
 msgid "Back to the studio"
 msgstr "Retour au studio"
@@ -5939,19 +5939,19 @@ msgstr "Facturation et crédits"
 
 #: lib/web_web/components/studio_components.ex:14
 #: lib/web_web/live/home_live.ex:213
-#: lib/web_web/live/studio/project_live.ex:1128
+#: lib/web_web/live/studio/project_live.ex:1139
 #, elixir-autogen, elixir-format
 msgid "Brief"
 msgstr "Brief"
 
-#: lib/web_web/live/studio/project_live.ex:2019
+#: lib/web_web/live/studio/project_live.ex:2048
 #, elixir-autogen, elixir-format
 msgid "Brief for this generation"
 msgstr "Brief de cette génération"
 
 #: lib/web_web/components/studio_components.ex:16
 #: lib/web_web/live/home_live.ex:215
-#: lib/web_web/live/studio/project_live.ex:1321
+#: lib/web_web/live/studio/project_live.ex:1332
 #, elixir-autogen, elixir-format
 msgid "Build"
 msgstr "Construction"
@@ -5978,28 +5978,28 @@ msgstr "Dossier"
 msgid "Change role"
 msgstr "Changer le rôle"
 
-#: lib/web_web/live/studio/project_live.ex:1552
+#: lib/web_web/live/studio/project_live.ex:1563
 #, elixir-autogen, elixir-format
 msgid "Changes requested by the moderators"
 msgstr "Modifications demandées par les modérateurs"
 
-#: lib/web_web/live/studio/project_live.ex:1516
+#: lib/web_web/live/studio/project_live.ex:1527
 #: lib/web_web/live/studio/review_live.ex:292
 #, elixir-autogen, elixir-format
 msgid "Chapter %{n}: %{title}"
 msgstr "Chapitre %{n} : %{title}"
 
-#: lib/web_web/live/studio/project_live.ex:1390
+#: lib/web_web/live/studio/project_live.ex:1401
 #, elixir-autogen, elixir-format
 msgid "Choice %{n}"
 msgstr "Choix %{n}"
 
-#: lib/web_web/live/studio/project_live.ex:1388
+#: lib/web_web/live/studio/project_live.ex:1399
 #, elixir-autogen, elixir-format
 msgid "Choice %{n} is correct"
 msgstr "Le choix %{n} est correct"
 
-#: lib/web_web/live/studio/project_live.ex:1377
+#: lib/web_web/live/studio/project_live.ex:1388
 #, elixir-autogen, elixir-format
 msgid "Choices (select the correct one)"
 msgstr "Choix (sélectionnez le bon)"
@@ -6010,7 +6010,7 @@ msgstr "Choix (sélectionnez le bon)"
 msgid "Choose an image first (PNG, JPEG or WebP, 2 MB at most)."
 msgstr "Choisissez d'abord une image (PNG, JPEG ou WebP, 2 Mo maximum)."
 
-#: lib/web_web/live/studio/project_live.ex:1284
+#: lib/web_web/live/studio/project_live.ex:1295
 #, elixir-autogen, elixir-format
 msgid "Coding (GroveScript)"
 msgstr "Programmation (GroveScript)"
@@ -6025,7 +6025,7 @@ msgstr "Collaborateur ajouté."
 msgid "Collaborator removed."
 msgstr "Collaborateur retiré."
 
-#: lib/web_web/live/studio/project_live.ex:1610
+#: lib/web_web/live/studio/project_live.ex:1639
 #, elixir-autogen, elixir-format
 msgid "Collaborators"
 msgstr "Collaborateurs"
@@ -6035,7 +6035,7 @@ msgstr "Collaborateurs"
 msgid "Confirm the three declarations for the current content first."
 msgstr "Confirmez d'abord les trois déclarations pour le contenu actuel."
 
-#: lib/web_web/live/studio/project_live.ex:1989
+#: lib/web_web/live/studio/project_live.ex:2018
 #, elixir-autogen, elixir-format
 msgid "Confirm: %{kind}"
 msgstr "Confirmer : %{kind}"
@@ -6076,7 +6076,7 @@ msgstr "Historique des crédits"
 msgid "Credits"
 msgstr "Crédits"
 
-#: lib/web_web/live/studio/project_live.ex:1999
+#: lib/web_web/live/studio/project_live.ex:2028
 #, elixir-autogen, elixir-format
 msgid "Credits are only used if the generation succeeds: a failure or a cancellation refunds them."
 msgstr "Les crédits ne sont consommés que si la génération réussit : un échec ou une annulation les rembourse."
@@ -6092,8 +6092,8 @@ msgid "Currently restricted"
 msgstr "Actuellement restreint"
 
 #: lib/web_web/components/studio_components.ex:434
-#: lib/web_web/live/studio/project_live.ex:1676
-#: lib/web_web/live/studio/project_live.ex:1886
+#: lib/web_web/live/studio/project_live.ex:1705
+#: lib/web_web/live/studio/project_live.ex:1915
 #, elixir-autogen, elixir-format
 msgid "DEMO MODE — not a real AI"
 msgstr "MODE DÉMO : pas une vraie IA"
@@ -6130,7 +6130,7 @@ msgstr "Décision"
 msgid "Decision: %{reason}"
 msgstr "Décision : %{reason}"
 
-#: lib/web_web/live/studio/project_live.ex:1803
+#: lib/web_web/live/studio/project_live.ex:1832
 #, elixir-autogen, elixir-format
 msgid "Declarations confirmed for the current content."
 msgstr "Déclarations confirmées pour le contenu actuel."
@@ -6140,12 +6140,12 @@ msgstr "Déclarations confirmées pour le contenu actuel."
 msgid "Declared by the author, not verified automatically."
 msgstr "Déclaré par l'auteur, non vérifié automatiquement."
 
-#: lib/web_web/live/studio/project_live.ex:1252
+#: lib/web_web/live/studio/project_live.ex:1263
 #, elixir-autogen, elixir-format
 msgid "Delete lesson “%{title}”"
 msgstr "Supprimer la leçon « %{title} »"
 
-#: lib/web_web/live/studio/project_live.ex:1184
+#: lib/web_web/live/studio/project_live.ex:1195
 #, elixir-autogen, elixir-format
 msgid "Delete module “%{title}”"
 msgstr "Supprimer le module « %{title} »"
@@ -6159,17 +6159,17 @@ msgstr "Supprimer le module « %{title} »"
 msgid "Delete my account"
 msgstr "Supprimer mon compte"
 
-#: lib/web_web/live/studio/project_live.ex:1704
+#: lib/web_web/live/studio/project_live.ex:1733
 #, elixir-autogen, elixir-format
 msgid "Delete this image?"
 msgstr "Supprimer cette image ?"
 
-#: lib/web_web/live/studio/project_live.ex:1251
+#: lib/web_web/live/studio/project_live.ex:1262
 #, elixir-autogen, elixir-format
 msgid "Delete this lesson?"
 msgstr "Supprimer cette leçon ?"
 
-#: lib/web_web/live/studio/project_live.ex:1183
+#: lib/web_web/live/studio/project_live.ex:1194
 #, elixir-autogen, elixir-format
 msgid "Delete this module and its lessons?"
 msgstr "Supprimer ce module et ses leçons ?"
@@ -6189,7 +6189,7 @@ msgstr "Suppression annulée : votre compte reste ouvert."
 msgid "Deletion scheduled"
 msgstr "Suppression programmée"
 
-#: lib/web_web/live/studio/project_live.ex:1692
+#: lib/web_web/live/studio/project_live.ex:1721
 #, elixir-autogen, elixir-format
 msgid "Describe the image for learners who can't see it."
 msgstr "Décrivez l'image pour les apprenants qui ne peuvent pas la voir."
@@ -6236,7 +6236,7 @@ msgstr "Télécharger vos données"
 msgid "Draft"
 msgstr "Brouillon"
 
-#: lib/web_web/live/studio/project_live.ex:1932
+#: lib/web_web/live/studio/project_live.ex:1961
 #, elixir-autogen, elixir-format
 msgid "Draft this lesson (%{n} credits)"
 msgstr "Rédiger cette leçon (%{n} crédits)"
@@ -6257,8 +6257,8 @@ msgid "Each month you get credits according to your plan (Free 20, Premium 300, 
 msgstr "Chaque mois, vous recevez des crédits selon votre formule (Free 20, Premium 300, VIP 1 000). Les crédits non utilisés expirent à la fin du mois (UTC)."
 
 #: lib/web_web/components/studio_components.ex:27
-#: lib/web_web/live/studio/project_live.ex:1625
-#: lib/web_web/live/studio/project_live.ex:1655
+#: lib/web_web/live/studio/project_live.ex:1654
+#: lib/web_web/live/studio/project_live.ex:1684
 #, elixir-autogen, elixir-format
 msgid "Editor"
 msgstr "Éditeur"
@@ -6316,7 +6316,7 @@ msgstr "Chaque action de l'équipe, pour chaque service, en ajout seul. Les expo
 msgid "Expired (end of month)"
 msgstr "Expiré (fin de mois)"
 
-#: lib/web_web/live/studio/project_live.ex:1422
+#: lib/web_web/live/studio/project_live.ex:1433
 #, elixir-autogen, elixir-format
 msgid "Explanation of the correct answer"
 msgstr "Explication de la bonne réponse"
@@ -6379,7 +6379,7 @@ msgstr "Cinq générations sont déjà en cours. Attendez qu'une se termine."
 msgid "For whom? For example: curious beginners, ages 10 and up."
 msgstr "Pour qui ? Par exemple : débutants curieux, à partir de 10 ans."
 
-#: lib/web_web/live/studio/project_live.ex:1280
+#: lib/web_web/live/studio/project_live.ex:1291
 #, elixir-autogen, elixir-format
 msgid "Format"
 msgstr "Format"
@@ -6408,7 +6408,7 @@ msgstr "Les signalements du forum ne peuvent pas être chargés pour le moment."
 msgid "From"
 msgstr "De"
 
-#: lib/web_web/live/studio/project_live.ex:1954
+#: lib/web_web/live/studio/project_live.ex:1983
 #, elixir-autogen, elixir-format
 msgid "Generate an image (%{n} credits, VIP)"
 msgstr "Générer une image (%{n} crédits, VIP)"
@@ -6423,7 +6423,7 @@ msgstr "Génération annulée : ses crédits sont remboursés."
 msgid "Generation started: %{n} credits reserved."
 msgstr "Génération lancée : %{n} crédits réservés."
 
-#: lib/web_web/live/studio/project_live.ex:1896
+#: lib/web_web/live/studio/project_live.ex:1925
 #, elixir-autogen, elixir-format
 msgid "Generations are made by %{provider} (%{model})."
 msgstr "Les générations sont réalisées par %{provider} (%{model})."
@@ -6453,7 +6453,7 @@ msgstr "Accordé par l'équipe"
 msgid "Granting…"
 msgstr "Attribution…"
 
-#: lib/web_web/live/studio/project_live.ex:1427
+#: lib/web_web/live/studio/project_live.ex:1438
 #, elixir-autogen, elixir-format
 msgid "GroveScript puzzle: the learner waters plants 0 to N−1, each exactly once, with a loop."
 msgstr "Énigme GroveScript : l'apprenant arrose les plantes de 0 à N−1, chacune exactement une fois, avec une boucle."
@@ -6468,7 +6468,7 @@ msgstr "Masquer la publication"
 msgid "High"
 msgstr "Élevée"
 
-#: lib/web_web/live/studio/project_live.ex:1777
+#: lib/web_web/live/studio/project_live.ex:1806
 #, elixir-autogen, elixir-format
 msgid "I checked that the content is accurate."
 msgstr "J'ai vérifié que le contenu est exact."
@@ -6499,17 +6499,17 @@ msgstr "La génération d'images n'est pas disponible avec le fournisseur config
 msgid "Image generation is part of the VIP plan."
 msgstr "La génération d'images fait partie de la formule VIP."
 
-#: lib/web_web/live/studio/project_live.ex:1672
+#: lib/web_web/live/studio/project_live.ex:1701
 #, elixir-autogen, elixir-format
 msgid "Images"
 msgstr "Images"
 
-#: lib/web_web/live/studio/project_live.ex:1780
+#: lib/web_web/live/studio/project_live.ex:1809
 #, elixir-autogen, elixir-format
 msgid "Images have text alternatives and the text is clear for everyone."
 msgstr "Les images ont des textes alternatifs et le texte est clair pour tous."
 
-#: lib/web_web/live/studio/project_live.ex:1944
+#: lib/web_web/live/studio/project_live.ex:1973
 #, elixir-autogen, elixir-format
 msgid "Improve the feedback (%{n} credits)"
 msgstr "Améliorer le retour (%{n} crédits)"
@@ -6568,7 +6568,7 @@ msgstr "Il sera supprimé le %{date}. D'ici là, tout continue de fonctionner et
 msgid "Joined"
 msgstr "Rejoint"
 
-#: lib/web_web/live/studio/project_live.ex:1083
+#: lib/web_web/live/studio/project_live.ex:1094
 #, elixir-autogen, elixir-format
 msgid "Keep my version"
 msgstr "Garder ma version"
@@ -6578,7 +6578,7 @@ msgstr "Garder ma version"
 msgid "Kept, shown as “Deleted member”"
 msgstr "Conservé, affiché comme « Membre supprimé »"
 
-#: lib/web_web/live/studio/project_live.ex:1511
+#: lib/web_web/live/studio/project_live.ex:1522
 #, elixir-autogen, elixir-format
 msgid "Learner preview"
 msgstr "Aperçu apprenant"
@@ -6598,7 +6598,7 @@ msgstr "Apprentissage"
 msgid "Learning objectives"
 msgstr "Objectifs d'apprentissage"
 
-#: lib/web_web/live/studio/project_live.ex:1639
+#: lib/web_web/live/studio/project_live.ex:1668
 #, elixir-autogen, elixir-format
 msgid "Leave the project"
 msgstr "Quitter le projet"
@@ -6608,7 +6608,7 @@ msgstr "Quitter le projet"
 msgid "Lengths"
 msgstr "Longueurs"
 
-#: lib/web_web/live/studio/project_live.ex:1745
+#: lib/web_web/live/studio/project_live.ex:1774
 #, elixir-autogen, elixir-format
 msgid "Lesson (optional)"
 msgstr "Leçon (facultative)"
@@ -6628,17 +6628,17 @@ msgstr "Leçon supprimée."
 msgid "Lesson draft"
 msgstr "Brouillon de leçon"
 
-#: lib/web_web/live/studio/project_live.ex:1358
+#: lib/web_web/live/studio/project_live.ex:1369
 #, elixir-autogen, elixir-format
 msgid "Lesson text"
 msgstr "Texte de la leçon"
 
-#: lib/web_web/live/studio/project_live.ex:1350
+#: lib/web_web/live/studio/project_live.ex:1361
 #, elixir-autogen, elixir-format
 msgid "Lesson title"
 msgstr "Titre de la leçon"
 
-#: lib/web_web/live/studio/project_live.ex:1322
+#: lib/web_web/live/studio/project_live.ex:1333
 #, elixir-autogen, elixir-format
 msgid "Lessons"
 msgstr "Leçons"
@@ -6663,7 +6663,7 @@ msgstr "Levée"
 msgid "Lifted: %{reason}"
 msgstr "Levée : %{reason}"
 
-#: lib/web_web/live/studio/project_live.ex:1569
+#: lib/web_web/live/studio/project_live.ex:1580
 #, elixir-autogen, elixir-format
 msgid "Live in the academy"
 msgstr "En ligne à l'académie"
@@ -6677,7 +6677,7 @@ msgstr "En ligne à l'académie"
 msgid "Loading…"
 msgstr "Chargement…"
 
-#: lib/web_web/live/studio/project_live.ex:1062
+#: lib/web_web/live/studio/project_live.ex:1073
 #, elixir-autogen, elixir-format
 msgid "Locked during the review"
 msgstr "Verrouillé pendant l'examen"
@@ -6765,7 +6765,7 @@ msgstr "Module %{m}"
 msgid "Module %{m}, lesson %{l} “%{title}”"
 msgstr "Module %{m}, leçon %{l} « %{title} »"
 
-#: lib/web_web/live/studio/project_live.ex:1155
+#: lib/web_web/live/studio/project_live.ex:1166
 #, elixir-autogen, elixir-format
 msgid "Module %{n}"
 msgstr "Module %{n}"
@@ -6795,12 +6795,12 @@ msgstr "Module ajouté."
 msgid "Module deleted."
 msgstr "Module supprimé."
 
-#: lib/web_web/live/studio/project_live.ex:1201
+#: lib/web_web/live/studio/project_live.ex:1212
 #, elixir-autogen, elixir-format
 msgid "Module title"
 msgstr "Titre du module"
 
-#: lib/web_web/live/studio/project_live.ex:1144
+#: lib/web_web/live/studio/project_live.ex:1155
 #, elixir-autogen, elixir-format
 msgid "Modules become the chapters of the adventure. Reorder them with the arrow buttons (keyboard friendly)."
 msgstr "Les modules deviennent les chapitres de l'aventure. Réorganisez-les avec les boutons fléchés (compatibles clavier)."
@@ -6815,22 +6815,22 @@ msgstr "Allocation mensuelle"
 msgid "More credits with a higher plan"
 msgstr "Plus de crédits avec une formule supérieure"
 
-#: lib/web_web/live/studio/project_live.ex:1243
+#: lib/web_web/live/studio/project_live.ex:1254
 #, elixir-autogen, elixir-format
 msgid "Move lesson “%{title}” down"
 msgstr "Descendre la leçon « %{title} »"
 
-#: lib/web_web/live/studio/project_live.ex:1231
+#: lib/web_web/live/studio/project_live.ex:1242
 #, elixir-autogen, elixir-format
 msgid "Move lesson “%{title}” up"
 msgstr "Monter la leçon « %{title} »"
 
-#: lib/web_web/live/studio/project_live.ex:1175
+#: lib/web_web/live/studio/project_live.ex:1186
 #, elixir-autogen, elixir-format
 msgid "Move module “%{title}” down"
 msgstr "Descendre le module « %{title} »"
 
-#: lib/web_web/live/studio/project_live.ex:1164
+#: lib/web_web/live/studio/project_live.ex:1175
 #, elixir-autogen, elixir-format
 msgid "Move module “%{title}” up"
 msgstr "Monter le module « %{title} »"
@@ -6850,12 +6850,12 @@ msgstr "Mes projets"
 msgid "New in the last 7 days"
 msgstr "Nouveautés des 7 derniers jours"
 
-#: lib/web_web/live/studio/project_live.ex:1271
+#: lib/web_web/live/studio/project_live.ex:1282
 #, elixir-autogen, elixir-format
 msgid "New lesson"
 msgstr "Nouvelle leçon"
 
-#: lib/web_web/live/studio/project_live.ex:1308
+#: lib/web_web/live/studio/project_live.ex:1319
 #, elixir-autogen, elixir-format
 msgid "New module"
 msgstr "Nouveau module"
@@ -6926,7 +6926,7 @@ msgstr "Aucun membre ne porte ce nom d'utilisateur."
 msgid "No member with this username."
 msgstr "Aucun membre avec ce nom d'utilisateur."
 
-#: lib/web_web/live/studio/project_live.ex:1295
+#: lib/web_web/live/studio/project_live.ex:1306
 #, elixir-autogen, elixir-format
 msgid "No module yet: add one, or ask the AI for an outline."
 msgstr "Aucun module pour l'instant : ajoutez-en un, ou demandez un plan à l'IA."
@@ -6961,12 +6961,12 @@ msgstr "Aucune sanction."
 msgid "No update yet."
 msgstr "Aucune mise à jour pour l'instant."
 
-#: lib/web_web/live/studio/project_live.ex:1868
+#: lib/web_web/live/studio/project_live.ex:1897
 #, elixir-autogen, elixir-format
 msgid "No version saved yet."
 msgstr "Aucune version enregistrée pour l'instant."
 
-#: lib/web_web/live/studio/project_live.ex:1645
+#: lib/web_web/live/studio/project_live.ex:1674
 #, elixir-autogen, elixir-format
 msgid "Nobody else yet."
 msgstr "Personne d'autre pour l'instant."
@@ -6976,7 +6976,7 @@ msgstr "Personne d'autre pour l'instant."
 msgid "None"
 msgstr "Aucun"
 
-#: lib/web_web/live/studio/project_live.ex:1728
+#: lib/web_web/live/studio/project_live.ex:1757
 #, elixir-autogen, elixir-format
 msgid "Not a PNG, JPEG or WebP image."
 msgstr "Ce n'est pas une image PNG, JPEG ou WebP."
@@ -6986,7 +6986,7 @@ msgstr "Ce n'est pas une image PNG, JPEG ou WebP."
 msgid "Not enough AI credits: %{n} left this month."
 msgstr "Crédits IA insuffisants : %{n} restants ce mois-ci."
 
-#: lib/web_web/live/studio/project_live.ex:1834
+#: lib/web_web/live/studio/project_live.ex:1863
 #, elixir-autogen, elixir-format
 msgid "Note (optional)"
 msgstr "Note (facultative)"
@@ -6996,7 +6996,7 @@ msgstr "Note (facultative)"
 msgid "Nothing to review"
 msgstr "Rien à examiner"
 
-#: lib/web_web/live/studio/project_live.ex:1434
+#: lib/web_web/live/studio/project_live.ex:1445
 #, elixir-autogen, elixir-format
 msgid "Number of plants (2 to 10)"
 msgstr "Nombre de plantes (2 à 10)"
@@ -7011,7 +7011,7 @@ msgstr "L'objectif %{n} est trop long (200 caractères maximum)."
 msgid "One JSON file with your profile, sessions, learning progress, notes, XP and badges, friends and the messages you sent, forum posts, games, studio projects and AI generations, subscription, invoices and AI credits. It is prepared in the background, usually within a minute, and can be downloaded for 24 hours. Up to 3 requests per day."
 msgstr "Un fichier JSON contenant votre profil, vos sessions, votre progression, vos notes, vos XP et badges, vos amis et les messages que vous avez envoyés, vos publications du forum, vos parties, vos projets du studio et générations IA, votre abonnement, vos factures et vos crédits IA. Il est préparé en arrière-plan, généralement en moins d'une minute, et reste téléchargeable pendant 24 heures. Jusqu'à 3 demandes par jour."
 
-#: lib/web_web/live/studio/project_live.ex:1451
+#: lib/web_web/live/studio/project_live.ex:1462
 #, elixir-autogen, elixir-format
 msgid "One per line (1 to 5)."
 msgstr "Un par ligne (de 1 à 5)."
@@ -7042,7 +7042,7 @@ msgstr "Liens http(s) uniquement"
 msgid "Only moderators and admins can review projects."
 msgstr "Seuls les modérateurs et les administrateurs peuvent examiner les projets."
 
-#: lib/web_web/live/studio/project_live.ex:2009
+#: lib/web_web/live/studio/project_live.ex:2038
 #, elixir-autogen, elixir-format
 msgid "Only the text below is sent to the AI provider: your drafts are not shared."
 msgstr "Seul le texte ci-dessous est envoyé au fournisseur d'IA : vos brouillons ne sont pas partagés."
@@ -7078,7 +7078,7 @@ msgstr "Signalements ouverts"
 msgid "Open the discussion"
 msgstr "Ouvrir la discussion"
 
-#: lib/web_web/live/studio/project_live.ex:1571
+#: lib/web_web/live/studio/project_live.ex:1582
 #: lib/web_web/live/studio/review_live.ex:243
 #, elixir-autogen, elixir-format
 msgid "Open the published adventure"
@@ -7110,7 +7110,7 @@ msgstr "Opérations"
 #: lib/web_web/components/studio_components.ex:15
 #: lib/web_web/components/studio_components.ex:31
 #: lib/web_web/live/home_live.ex:214
-#: lib/web_web/live/studio/project_live.ex:1142
+#: lib/web_web/live/studio/project_live.ex:1153
 #, elixir-autogen, elixir-format
 msgid "Outline"
 msgstr "Plan"
@@ -7196,7 +7196,7 @@ msgstr "Projets en attente d'examen"
 msgid "Provider"
 msgstr "Fournisseur"
 
-#: lib/web_web/live/studio/project_live.ex:1540
+#: lib/web_web/live/studio/project_live.ex:1551
 #, elixir-autogen, elixir-format
 msgid "Publication status"
 msgstr "Statut de publication"
@@ -7207,7 +7207,7 @@ msgstr "Statut de publication"
 msgid "Published"
 msgstr "Publié"
 
-#: lib/web_web/live/studio/project_live.ex:1372
+#: lib/web_web/live/studio/project_live.ex:1383
 #, elixir-autogen, elixir-format
 msgid "Question"
 msgstr "Question"
@@ -7217,7 +7217,7 @@ msgstr "Question"
 msgid "Queued"
 msgstr "En file d'attente"
 
-#: lib/web_web/live/studio/project_live.ex:1513
+#: lib/web_web/live/studio/project_live.ex:1524
 #, elixir-autogen, elixir-format
 msgid "Read-only: this is what learners will see (quiz answers are hidden)."
 msgstr "Lecture seule : voici ce que verront les apprenants (les réponses des quiz sont masquées)."
@@ -7285,7 +7285,7 @@ msgstr "Rejeté"
 msgid "Rejected: the author can see your reason."
 msgstr "Rejeté : l'auteur peut voir votre motif."
 
-#: lib/web_web/live/studio/project_live.ex:1415
+#: lib/web_web/live/studio/project_live.ex:1426
 #, elixir-autogen, elixir-format
 msgid "Remove the last choice"
 msgstr "Retirer le dernier choix"
@@ -7300,12 +7300,12 @@ msgstr "Retirer le message"
 msgid "Remove the post"
 msgstr "Retirer la publication"
 
-#: lib/web_web/live/studio/project_live.ex:1636
+#: lib/web_web/live/studio/project_live.ex:1665
 #, elixir-autogen, elixir-format
 msgid "Remove this collaborator?"
 msgstr "Retirer ce collaborateur ?"
 
-#: lib/web_web/live/studio/project_live.ex:1858
+#: lib/web_web/live/studio/project_live.ex:1887
 #, elixir-autogen, elixir-format
 msgid "Replace the current content by this version? (A new version is created.)"
 msgstr "Remplacer le contenu actuel par cette version ? (Une nouvelle version est créée.)"
@@ -7475,12 +7475,12 @@ msgstr "File d'examen"
 #: lib/web_web/live/admin/members_live.ex:227
 #: lib/web_web/live/admin/members_live.ex:269
 #: lib/web_web/live/admin/members_live.ex:438
-#: lib/web_web/live/studio/project_live.ex:1654
+#: lib/web_web/live/studio/project_live.ex:1683
 #, elixir-autogen, elixir-format
 msgid "Role"
 msgstr "Rôle"
 
-#: lib/web_web/live/studio/project_live.ex:1620
+#: lib/web_web/live/studio/project_live.ex:1649
 #, elixir-autogen, elixir-format
 msgid "Role of %{name}"
 msgstr "Rôle de %{name}"
@@ -7528,7 +7528,7 @@ msgstr "Sanctions"
 msgid "Sanctions & appeals"
 msgstr "Sanctions et appels"
 
-#: lib/web_web/live/studio/project_live.ex:1837
+#: lib/web_web/live/studio/project_live.ex:1866
 #, elixir-autogen, elixir-format
 msgid "Save a version"
 msgstr "Enregistrer une version"
@@ -7563,7 +7563,7 @@ msgstr "Envoyer l'appel"
 msgid "Sent %{date} by"
 msgstr "Envoyé le %{date} par"
 
-#: lib/web_web/live/studio/project_live.ex:1359
+#: lib/web_web/live/studio/project_live.ex:1370
 #, elixir-autogen, elixir-format
 msgid "Separate paragraphs with an empty line."
 msgstr "Séparez les paragraphes par une ligne vide."
@@ -7576,7 +7576,7 @@ msgstr "Séparez les paragraphes par une ligne vide."
 msgid "Severity"
 msgstr "Gravité"
 
-#: lib/web_web/live/studio/project_live.ex:1910
+#: lib/web_web/live/studio/project_live.ex:1939
 #, elixir-autogen, elixir-format
 msgid "Share my drafts with the external AI provider (otherwise only the brief I type for each generation is sent)."
 msgstr "Partager mes brouillons avec le fournisseur d'IA externe (sinon, seul le brief saisi pour chaque génération est envoyé)."
@@ -7632,7 +7632,7 @@ msgstr "Démarrer un projet"
 msgid "Start with a brief: a title, what learners will be able to do, and for whom."
 msgstr "Commencez par un brief : un titre, ce que les apprenants sauront faire, et pour qui."
 
-#: lib/web_web/live/studio/project_live.ex:1443
+#: lib/web_web/live/studio/project_live.ex:1454
 #, elixir-autogen, elixir-format
 msgid "Starter spell"
 msgstr "Code de départ"
@@ -7667,7 +7667,7 @@ msgstr "Étapes"
 #: lib/web_web/live/studio/index_live.ex:28
 #: lib/web_web/live/studio/new_live.ex:52
 #: lib/web_web/live/studio/project_live.ex:14
-#: lib/web_web/live/studio/project_live.ex:1037
+#: lib/web_web/live/studio/project_live.ex:1048
 #: lib/web_web/live/studio/review_live.ex:148
 #: lib/web_web/notifications.ex:70
 #, elixir-autogen, elixir-format
@@ -7679,7 +7679,7 @@ msgstr "Studio"
 msgid "Studio review queue"
 msgstr "File d'examen du studio"
 
-#: lib/web_web/live/studio/project_live.ex:1588
+#: lib/web_web/live/studio/project_live.ex:1599
 #, elixir-autogen, elixir-format
 msgid "Submit for review"
 msgstr "Soumettre pour examen"
@@ -7699,12 +7699,12 @@ msgstr "Soumis pour examen"
 msgid "Submitted version %{n}"
 msgstr "Version %{n} soumise"
 
-#: lib/web_web/live/studio/project_live.ex:622
+#: lib/web_web/live/studio/project_live.ex:633
 #, elixir-autogen, elixir-format
 msgid "Submitted: a moderator will review it. The project is locked meanwhile."
 msgstr "Soumis : un modérateur va l'examiner. Le projet est verrouillé entre-temps."
 
-#: lib/web_web/live/studio/project_live.ex:1586
+#: lib/web_web/live/studio/project_live.ex:1597
 #, elixir-autogen, elixir-format
 msgid "Submitting…"
 msgstr "Soumission…"
@@ -7725,12 +7725,12 @@ msgstr "Les abonnements sont en lecture seule ici : seuls les événements de p
 msgid "Subscriptions can't be loaded right now."
 msgstr "Les abonnements ne peuvent pas être chargés pour le moment."
 
-#: lib/web_web/live/studio/project_live.ex:1921
+#: lib/web_web/live/studio/project_live.ex:1950
 #, elixir-autogen, elixir-format
 msgid "Suggest an outline (%{n} credits)"
 msgstr "Suggérer un plan (%{n} crédits)"
 
-#: lib/web_web/live/studio/project_live.ex:1888
+#: lib/web_web/live/studio/project_live.ex:1917
 #, elixir-autogen, elixir-format
 msgid "Suggestions are built from your text by simple rules on this server. No artificial intelligence is involved."
 msgstr "Les suggestions sont construites à partir de votre texte par de simples règles sur ce serveur. Aucune intelligence artificielle n'intervient."
@@ -7751,12 +7751,12 @@ msgstr "Cible"
 msgid "Temporary restriction"
 msgstr "Restriction temporaire"
 
-#: lib/web_web/live/studio/project_live.ex:1691
+#: lib/web_web/live/studio/project_live.ex:1720
 #, elixir-autogen, elixir-format
 msgid "Text alternative"
 msgstr "Texte alternatif"
 
-#: lib/web_web/live/studio/project_live.ex:1736
+#: lib/web_web/live/studio/project_live.ex:1765
 #, elixir-autogen, elixir-format
 msgid "Text alternative (required)"
 msgstr "Texte alternatif (obligatoire)"
@@ -7766,7 +7766,7 @@ msgstr "Texte alternatif (obligatoire)"
 msgid "Text alternatives for every image"
 msgstr "Textes alternatifs pour chaque image"
 
-#: lib/web_web/live/studio/project_live.ex:1880
+#: lib/web_web/live/studio/project_live.ex:1909
 #, elixir-autogen, elixir-format
 msgid "The AI assistant can't be reached right now."
 msgstr "L'assistant IA est injoignable pour le moment."
@@ -7826,17 +7826,17 @@ msgstr "Le brief"
 msgid "The brief guides everything that follows, including the AI drafts. You can change it at any time."
 msgstr "Le brief guide tout ce qui suit, y compris les brouillons de l'IA. Vous pouvez le modifier à tout moment."
 
-#: lib/web_web/live/studio/project_live.ex:1505
+#: lib/web_web/live/studio/project_live.ex:1516
 #, elixir-autogen, elixir-format
 msgid "The checks can't be run right now."
 msgstr "Les vérifications ne peuvent pas être lancées pour le moment."
 
-#: lib/web_web/live/studio/project_live.ex:1805
+#: lib/web_web/live/studio/project_live.ex:1834
 #, elixir-autogen, elixir-format
 msgid "The content changed since your declarations (or one is missing): confirm them again."
 msgstr "Le contenu a changé depuis vos déclarations (ou l'une d'elles manque) : confirmez-les de nouveau."
 
-#: lib/web_web/live/studio/project_live.ex:1778
+#: lib/web_web/live/studio/project_live.ex:1807
 #, elixir-autogen, elixir-format
 msgid "The content is safe and kind for its audience."
 msgstr "Le contenu est sûr et bienveillant pour son public."
@@ -7861,7 +7861,7 @@ msgstr "La durée doit être comprise entre 5 et 600 minutes."
 msgid "The forum lists open reports only; resolved forum reports stay in the audit log."
 msgstr "Le forum ne liste que les signalements ouverts ; les signalements résolus restent dans le journal d'audit."
 
-#: lib/web_web/live/studio/project_live.ex:1563
+#: lib/web_web/live/studio/project_live.ex:1574
 #: lib/web_web/live/studio/review_live.ex:229
 #, elixir-autogen, elixir-format
 msgid "The import into the learning catalog is in progress."
@@ -7882,7 +7882,7 @@ msgstr "La leçon de ce résultat n'existe plus."
 msgid "The messages you sent, your forum discussions, replies and votes, your game history, and the studio projects you share with collaborators or have published (the published adventures stay in the catalogue, without author)."
 msgstr "Les messages que vous avez envoyés, vos discussions, réponses et votes du forum, votre historique de parties, ainsi que les projets du studio que vous partagez avec des collaborateurs ou avez publiés (les aventures publiées restent dans le catalogue, sans auteur)."
 
-#: lib/web_web/live/studio/project_live.ex:1064
+#: lib/web_web/live/studio/project_live.ex:1075
 #, elixir-autogen, elixir-format
 msgid "The project can't be edited while it is in review. It opens again if it is rejected or withdrawn."
 msgstr "Le projet ne peut pas être modifié pendant son examen. Il se rouvre s'il est rejeté ou retiré."
@@ -7902,7 +7902,7 @@ msgstr "La file d'examen ne peut pas être chargée pour le moment."
 msgid "The summary needs 1 to 300 characters."
 msgstr "Le résumé doit comporter de 1 à 300 caractères."
 
-#: lib/web_web/live/studio/project_live.ex:1768
+#: lib/web_web/live/studio/project_live.ex:1797
 #, elixir-autogen, elixir-format
 msgid "These are declarations made by the author, not automatic checks. They apply to the current content only: any change asks you to confirm them again."
 msgstr "Ce sont des déclarations de l'auteur, et non des vérifications automatiques. Elles ne valent que pour le contenu actuel : toute modification vous demande de les confirmer de nouveau."
@@ -7993,12 +7993,12 @@ msgstr "Cette sanction n'est plus active : il n'y a rien à contester."
 msgid "This service didn't answer."
 msgstr "Ce service n'a pas répondu."
 
-#: lib/web_web/live/studio/project_live.ex:2006
+#: lib/web_web/live/studio/project_live.ex:2035
 #, elixir-autogen, elixir-format
 msgid "This text and your project's content are sent to the AI provider (you agreed to share your drafts)."
 msgstr "Ce texte et le contenu de votre projet sont envoyés au fournisseur d'IA (vous avez accepté de partager vos brouillons)."
 
-#: lib/web_web/live/studio/project_live.ex:1995
+#: lib/web_web/live/studio/project_live.ex:2024
 #, elixir-autogen, elixir-format
 msgid "This uses %{count} credit."
 msgid_plural "This uses %{count} credits."
@@ -8025,12 +8025,12 @@ msgstr "Titres"
 msgid "To"
 msgstr "À"
 
-#: lib/web_web/live/studio/project_live.ex:1577
+#: lib/web_web/live/studio/project_live.ex:1588
 #, elixir-autogen, elixir-format
 msgid "To submit: every automatic check passes and you confirmed the three declarations for the current content (Review step)."
 msgstr "Pour soumettre : toutes les vérifications automatiques réussissent et vous avez confirmé les trois déclarations pour le contenu actuel (étape Examen)."
 
-#: lib/web_web/live/studio/project_live.ex:1727
+#: lib/web_web/live/studio/project_live.ex:1756
 #, elixir-autogen, elixir-format
 msgid "Too large (2 MB at most)."
 msgstr "Trop volumineux (2 Mo maximum)."
@@ -8087,13 +8087,13 @@ msgid "Upgrade top-up"
 msgstr "Complément (formule supérieure)"
 
 #: lib/web_web/components/settings_components.ex:312
-#: lib/web_web/live/studio/project_live.ex:1751
-#: lib/web_web/live/studio/project_live.ex:2312
+#: lib/web_web/live/studio/project_live.ex:1780
+#: lib/web_web/live/studio/project_live.ex:2341
 #, elixir-autogen, elixir-format
 msgid "Upload"
 msgstr "Téléverser"
 
-#: lib/web_web/live/studio/project_live.ex:2025
+#: lib/web_web/live/studio/project_live.ex:2054
 #, elixir-autogen, elixir-format
 msgid "Use %{count} credit and generate"
 msgid_plural "Use %{count} credits and generate"
@@ -8115,7 +8115,7 @@ msgstr "Utilisez 20 modules au maximum."
 msgid "Use dates like 2026-11-23."
 msgstr "Utilisez des dates comme 2026-11-23."
 
-#: lib/web_web/live/studio/project_live.ex:1084
+#: lib/web_web/live/studio/project_live.ex:1095
 #, elixir-autogen, elixir-format
 msgid "Use the latest version"
 msgstr "Utiliser la dernière version"
@@ -8140,7 +8140,7 @@ msgstr "Énigmes GroveScript valides"
 msgid "Valid quizzes"
 msgstr "Quiz valides"
 
-#: lib/web_web/live/studio/project_live.ex:1847
+#: lib/web_web/live/studio/project_live.ex:1876
 #, elixir-autogen, elixir-format
 msgid "Version %{n}"
 msgstr "Version %{n}"
@@ -8150,17 +8150,17 @@ msgstr "Version %{n}"
 msgid "Version %{n} saved."
 msgstr "Version %{n} enregistrée."
 
-#: lib/web_web/live/studio/project_live.ex:1819
+#: lib/web_web/live/studio/project_live.ex:1848
 #, elixir-autogen, elixir-format
 msgid "Versions"
 msgstr "Versions"
 
-#: lib/web_web/live/studio/project_live.ex:1866
+#: lib/web_web/live/studio/project_live.ex:1895
 #, elixir-autogen, elixir-format
 msgid "Versions can't be loaded right now."
 msgstr "Les versions ne peuvent pas être chargées pour le moment."
 
-#: lib/web_web/live/studio/project_live.ex:1821
+#: lib/web_web/live/studio/project_live.ex:1850
 #, elixir-autogen, elixir-format
 msgid "Versions never change. Restoring one creates a new version, so nothing is lost."
 msgstr "Les versions ne changent jamais. En restaurer une crée une nouvelle version : rien n'est perdu."
@@ -8171,8 +8171,8 @@ msgid "View the reported message"
 msgstr "Voir le message signalé"
 
 #: lib/web_web/components/studio_components.ex:28
-#: lib/web_web/live/studio/project_live.ex:1625
-#: lib/web_web/live/studio/project_live.ex:1655
+#: lib/web_web/live/studio/project_live.ex:1654
+#: lib/web_web/live/studio/project_live.ex:1684
 #, elixir-autogen, elixir-format
 msgid "Viewer"
 msgstr "Lecteur"
@@ -8219,7 +8219,7 @@ msgstr "Les événements webhook ne peuvent pas être chargés pour le moment."
 msgid "When"
 msgstr "Quand"
 
-#: lib/web_web/live/studio/project_live.ex:1746
+#: lib/web_web/live/studio/project_live.ex:1775
 #, elixir-autogen, elixir-format
 msgid "Whole project"
 msgstr "Projet entier"
@@ -8234,12 +8234,12 @@ msgstr "Pourquoi devez-vous lire ce message ? (au moins 10 caractères)"
 msgid "Why should this sanction be lifted? (10 to 2,000 characters)"
 msgstr "Pourquoi cette sanction devrait-elle être levée ? (de 10 à 2 000 caractères)"
 
-#: lib/web_web/live/studio/project_live.ex:1597
+#: lib/web_web/live/studio/project_live.ex:1608
 #, elixir-autogen, elixir-format
 msgid "Withdraw from review"
 msgstr "Retirer de l'examen"
 
-#: lib/web_web/live/studio/project_live.ex:623
+#: lib/web_web/live/studio/project_live.ex:634
 #, elixir-autogen, elixir-format
 msgid "Withdrawn from review: you can edit it again."
 msgstr "Retiré de l'examen : vous pouvez de nouveau le modifier."
@@ -8254,7 +8254,7 @@ msgstr "Écrivez vos propres aventures : planifiez, rédigez, faites relire et 
 msgid "XP awarded (7 days)"
 msgstr "XP attribués (7 jours)"
 
-#: lib/web_web/live/studio/project_live.ex:1365
+#: lib/web_web/live/studio/project_live.ex:1376
 #, elixir-autogen, elixir-format
 msgid "XP reward"
 msgstr "Récompense en XP"
@@ -8269,7 +8269,7 @@ msgstr "Vous possédez déjà ce projet."
 msgid "You are an author of this project: another moderator must review it."
 msgstr "Vous êtes l'un des auteurs de ce projet : un autre modérateur doit l'examiner."
 
-#: lib/web_web/live/studio/project_live.ex:1069
+#: lib/web_web/live/studio/project_live.ex:1080
 #, elixir-autogen, elixir-format
 msgid "You can read this project; only its owner and editors can change it."
 msgstr "Vous pouvez lire ce projet ; seuls son propriétaire et ses éditeurs peuvent le modifier."
@@ -8289,7 +8289,7 @@ msgstr "Vous ne pouvez pas faire cela sur votre propre compte."
 msgid "You don't have access to this page."
 msgstr "Vous n'avez pas accès à cette page."
 
-#: lib/web_web/live/studio/project_live.ex:1996
+#: lib/web_web/live/studio/project_live.ex:2025
 #, elixir-autogen, elixir-format
 msgid "You have %{n} left this month."
 msgstr "Il vous en reste %{n} ce mois-ci."
@@ -8379,7 +8379,7 @@ msgstr "Vos exports ne peuvent pas être listés."
 msgid "Your generations can't be loaded right now."
 msgstr "Vos générations ne peuvent pas être chargées pour le moment."
 
-#: lib/web_web/live/studio/project_live.ex:1079
+#: lib/web_web/live/studio/project_live.ex:1090
 #, elixir-autogen, elixir-format
 msgid "Your last change wasn't saved because someone else changed the same item. Choose which version to keep."
 msgstr "Votre dernière modification n'a pas été enregistrée, car quelqu'un d'autre a modifié le même élément. Choisissez la version à conserver."
@@ -8549,7 +8549,7 @@ msgstr "jusqu'au %{date}"
 msgid "updated %{date}"
 msgstr "mis à jour le %{date}"
 
-#: lib/web_web/live/studio/project_live.ex:749
+#: lib/web_web/live/studio/project_live.ex:760
 #, elixir-autogen, elixir-format
 msgid "“%{title}” moved to position %{position} of %{count}."
 msgstr "« %{title} » déplacé en position %{position} sur %{count}."
@@ -8651,7 +8651,7 @@ msgstr "%{where} : rédigez l'objectif présenté aux apprenants (500 caractèr
 msgid "%{where}: write the instructions (500 characters max)."
 msgstr "%{where} : rédigez la consigne (500 caractères maximum)."
 
-#: lib/web_web/live/studio/project_live.ex:2223
+#: lib/web_web/live/studio/project_live.ex:2252
 #, elixir-autogen, elixir-format
 msgid "A star may come back later to close a shape (2 to 20 names)."
 msgstr "Une étoile peut revenir plus loin pour fermer une forme (de 2 à 20 noms)."
@@ -8663,7 +8663,7 @@ msgid_plural "A video with %{count} caption tracks and its transcript."
 msgstr[0] "Une vidéo avec %{count} piste de sous-titres et sa transcription."
 msgstr[1] "Une vidéo avec %{count} pistes de sous-titres et sa transcription."
 
-#: lib/web_web/live/studio/project_live.ex:2377
+#: lib/web_web/live/studio/project_live.ex:2406
 #, elixir-autogen, elixir-format
 msgid "Add the captions"
 msgstr "Ajouter les sous-titres"
@@ -8688,7 +8688,7 @@ msgstr "Atomes à droite"
 msgid "Back to the start."
 msgstr "Retour au début."
 
-#: lib/web_web/live/studio/project_live.ex:2315
+#: lib/web_web/live/studio/project_live.ex:2344
 #, elixir-autogen, elixir-format
 msgid "Captions (WebVTT)"
 msgstr "Sous-titres (WebVTT)"
@@ -8745,17 +8745,17 @@ msgid_plural "Constellation: %{count} stars to link in order."
 msgstr[0] "Constellation : %{count} étoile à relier dans l'ordre."
 msgstr[1] "Constellation : %{count} étoiles à relier dans l'ordre."
 
-#: lib/web_web/live/studio/project_live.ex:2198
+#: lib/web_web/live/studio/project_live.ex:2227
 #, elixir-autogen, elixir-format
 msgid "Constellation: link stars in order"
 msgstr "Constellation : relier les étoiles dans l'ordre"
 
-#: lib/web_web/live/studio/project_live.ex:2267
+#: lib/web_web/live/studio/project_live.ex:2296
 #, elixir-autogen, elixir-format
 msgid "Current video: %{type}, %{size} MB"
 msgstr "Vidéo actuelle : %{type}, %{size} Mo"
 
-#: lib/web_web/live/studio/project_live.ex:1472
+#: lib/web_web/live/studio/project_live.ex:1483
 #, elixir-autogen, elixir-format
 msgid "Duration of the video (seconds)"
 msgstr "Durée de la vidéo (secondes)"
@@ -8765,7 +8765,7 @@ msgstr "Durée de la vidéo (secondes)"
 msgid "Eccentricity (0 = circle)"
 msgstr "Excentricité (0 = cercle)"
 
-#: lib/web_web/live/studio/project_live.ex:1461
+#: lib/web_web/live/studio/project_live.ex:1472
 #, elixir-autogen, elixir-format
 msgid "Everything that is said, plus a short description of what is shown. Learners can read it instead of watching."
 msgstr "Tout ce qui est dit, plus une courte description de ce qui est montré. Les apprenants peuvent la lire au lieu de regarder la vidéo."
@@ -8775,7 +8775,7 @@ msgstr "Tout ce qui est dit, plus une courte description de ce qui est montré. 
 msgid "Farthest distance"
 msgstr "Distance maximale"
 
-#: lib/web_web/live/studio/project_live.ex:2068
+#: lib/web_web/live/studio/project_live.ex:2097
 #, elixir-autogen, elixir-format
 msgid "For example: H2, reactant, 10. Simple formulas only (no parentheses), 2 to 6 species."
 msgstr "Par exemple : H2, réactif, 10. Formules simples uniquement (sans parenthèses), de 2 à 6 espèces."
@@ -8790,17 +8790,17 @@ msgstr "De %{min} à %{max}, par pas de %{step}."
 msgid "Full orbits"
 msgstr "Révolutions complètes"
 
-#: lib/web_web/live/studio/project_live.ex:2179
+#: lib/web_web/live/studio/project_live.ex:2208
 #, elixir-autogen, elixir-format
 msgid "Full orbits required (1 to 10)"
 msgstr "Révolutions complètes exigées (de 1 à 10)"
 
-#: lib/web_web/live/studio/project_live.ex:1459
+#: lib/web_web/live/studio/project_live.ex:1470
 #, elixir-autogen, elixir-format
 msgid "Full transcript (required)"
 msgstr "Transcription complète (obligatoire)"
 
-#: lib/web_web/live/studio/project_live.ex:2195
+#: lib/web_web/live/studio/project_live.ex:2224
 #, elixir-autogen, elixir-format
 msgid "Game"
 msgstr "Jeu"
@@ -8810,7 +8810,7 @@ msgstr "Jeu"
 msgid "Goal"
 msgstr "Objectif"
 
-#: lib/web_web/live/studio/project_live.ex:2057
+#: lib/web_web/live/studio/project_live.ex:2086
 #, elixir-autogen, elixir-format
 msgid "Goal shown to learners"
 msgstr "Objectif présenté aux apprenants"
@@ -8820,30 +8820,30 @@ msgstr "Objectif présenté aux apprenants"
 msgid "Hide the transcript"
 msgstr "Masquer la transcription"
 
-#: lib/web_web/live/studio/project_live.ex:2205
+#: lib/web_web/live/studio/project_live.ex:2234
 #, elixir-autogen, elixir-format
 msgid "Instructions shown to learners"
 msgstr "Consigne présentée aux apprenants"
 
-#: lib/web_web/live/studio/project_live.ex:2231
+#: lib/web_web/live/studio/project_live.ex:2260
 #, elixir-autogen, elixir-format
 msgid "Items in the CORRECT order, one per line (3 to 10)"
 msgstr "Éléments dans l'ordre CORRECT, un par ligne (de 3 à 10)"
 
 #: lib/web_web/components/layouts.ex:574
 #: lib/web_web/components/settings_components.ex:500
-#: lib/web_web/live/studio/project_live.ex:2354
+#: lib/web_web/live/studio/project_live.ex:2383
 #: lib/web_web/live/welcome_live.ex:334
 #, elixir-autogen, elixir-format
 msgid "Language"
 msgstr "Langue"
 
-#: lib/web_web/live/studio/project_live.ex:2080
+#: lib/web_web/live/studio/project_live.ex:2109
 #, elixir-autogen, elixir-format
 msgid "Largest coefficient (1 to 12)"
 msgstr "Plus grand coefficient (de 1 à 12)"
 
-#: lib/web_web/live/studio/project_live.ex:2171
+#: lib/web_web/live/studio/project_live.ex:2200
 #, elixir-autogen, elixir-format
 msgid "Largest eccentricity (0.001 to 0.5)"
 msgstr "Excentricité maximale (de 0,001 à 0,5)"
@@ -8853,12 +8853,12 @@ msgstr "Excentricité maximale (de 0,001 à 0,5)"
 msgid "Last star removed."
 msgstr "Dernière étoile retirée."
 
-#: lib/web_web/live/studio/project_live.ex:2115
+#: lib/web_web/live/studio/project_live.ex:2144
 #, elixir-autogen, elixir-format
 msgid "Launch speed (AU/yr), bounds for learners"
 msgstr "Vitesse de lancement (UA/an), bornes pour les apprenants"
 
-#: lib/web_web/live/studio/project_live.ex:2233
+#: lib/web_web/live/studio/project_live.ex:2262
 #, elixir-autogen, elixir-format
 msgid "Learners get them shuffled; the order is checked by the server and never shown."
 msgstr "Les apprenants les reçoivent mélangés ; l'ordre est vérifié par le serveur et n'est jamais affiché."
@@ -8868,7 +8868,7 @@ msgstr "Les apprenants les reçoivent mélangés ; l'ordre est vérifié par le
 msgid "Limiting reactant"
 msgstr "Réactif limitant"
 
-#: lib/web_web/live/studio/project_live.ex:2127
+#: lib/web_web/live/studio/project_live.ex:2156
 #, elixir-autogen, elixir-format
 msgid "Maximum"
 msgstr "Maximum"
@@ -8879,17 +8879,17 @@ msgstr "Maximum"
 msgid "Mini-game"
 msgstr "Mini-jeu"
 
-#: lib/web_web/live/studio/project_live.ex:1287
+#: lib/web_web/live/studio/project_live.ex:1298
 #, elixir-autogen, elixir-format
 msgid "Mini-game (sequence or constellation)"
 msgstr "Mini-jeu (séquence ou constellation)"
 
-#: lib/web_web/live/studio/project_live.ex:2126
+#: lib/web_web/live/studio/project_live.ex:2155
 #, elixir-autogen, elixir-format
 msgid "Minimum"
 msgstr "Minimum"
 
-#: lib/web_web/live/studio/project_live.ex:2047
+#: lib/web_web/live/studio/project_live.ex:2076
 #, elixir-autogen, elixir-format
 msgid "Model (computed by the server)"
 msgstr "Modèle (calculé par le serveur)"
@@ -8904,7 +8904,7 @@ msgstr "Descendre « %{label} »"
 msgid "Move “%{label}” up"
 msgstr "Monter « %{label} »"
 
-#: lib/web_web/live/studio/project_live.ex:2317
+#: lib/web_web/live/studio/project_live.ex:2346
 #, elixir-autogen, elixir-format
 msgid "No caption track yet: at least one is required to publish."
 msgstr "Aucune piste de sous-titres pour l'instant : il en faut au moins une pour publier."
@@ -8914,22 +8914,22 @@ msgstr "Aucune piste de sous-titres pour l'instant : il en faut au moins une po
 msgid "No star selected yet."
 msgstr "Aucune étoile sélectionnée pour l'instant."
 
-#: lib/web_web/live/studio/project_live.ex:2288
+#: lib/web_web/live/studio/project_live.ex:2317
 #, elixir-autogen, elixir-format
 msgid "No video yet."
 msgstr "Aucune vidéo pour l'instant."
 
-#: lib/web_web/live/studio/project_live.ex:2308
+#: lib/web_web/live/studio/project_live.ex:2337
 #, elixir-autogen, elixir-format
 msgid "Not a WebM or MP4 video."
 msgstr "Ce n'est pas une vidéo WebM ou MP4."
 
-#: lib/web_web/live/studio/project_live.ex:2165
+#: lib/web_web/live/studio/project_live.ex:2194
 #, elixir-autogen, elixir-format
 msgid "Objective (kept on the server)"
 msgstr "Critère de réussite (conservé sur le serveur)"
 
-#: lib/web_web/live/studio/project_live.ex:2049
+#: lib/web_web/live/studio/project_live.ex:2078
 #, elixir-autogen, elixir-format
 msgid "Orbit: a planet around its star (Verlet integration)"
 msgstr "Orbite : une planète autour de son étoile (intégration de Verlet)"
@@ -8944,22 +8944,22 @@ msgstr "Résultat"
 msgid "Overall yield"
 msgstr "Rendement global"
 
-#: lib/web_web/live/studio/project_live.ex:2096
+#: lib/web_web/live/studio/project_live.ex:2125
 #, elixir-autogen, elixir-format
 msgid "Passes in the chain (1 to 100)"
 msgstr "Passages dans la chaîne (de 1 à 100)"
 
-#: lib/web_web/live/studio/project_live.ex:2050
+#: lib/web_web/live/studio/project_live.ex:2079
 #, elixir-autogen, elixir-format
 msgid "Reaction: balance an equation, then a chain of passes"
 msgstr "Réaction : équilibrer une équation, puis une chaîne de passages"
 
-#: lib/web_web/live/studio/project_live.ex:917
+#: lib/web_web/live/studio/project_live.ex:928
 #, elixir-autogen, elixir-format
 msgid "Refused: %{details}"
 msgstr "Refusé : %{details}"
 
-#: lib/web_web/live/studio/project_live.ex:2334
+#: lib/web_web/live/studio/project_live.ex:2363
 #, elixir-autogen, elixir-format
 msgid "Remove this caption track?"
 msgstr "Retirer cette piste de sous-titres ?"
@@ -8969,7 +8969,7 @@ msgstr "Retirer cette piste de sous-titres ?"
 msgid "Reorder the list with the Move up and Move down buttons (Tab to reach them, Enter to press), then check the order."
 msgstr "Remettez la liste dans l'ordre avec les boutons Monter et Descendre (Tab pour les atteindre, Entrée pour les activer), puis vérifiez l'ordre."
 
-#: lib/web_web/live/studio/project_live.ex:2109
+#: lib/web_web/live/studio/project_live.ex:2138
 #, elixir-autogen, elixir-format
 msgid "Require the smallest whole numbers (2 H2 + O2, not 4 H2 + 2 O2)"
 msgstr "Exiger les plus petits entiers (2 H2 + O2, et non 4 H2 + 2 O2)"
@@ -8996,7 +8996,7 @@ msgid_plural "Sequence: %{count} items, shuffled for each learner."
 msgstr[0] "Séquence : %{count} élément, mélangé pour chaque apprenant."
 msgstr[1] "Séquence : %{count} éléments, mélangés pour chaque apprenant."
 
-#: lib/web_web/live/studio/project_live.ex:2197
+#: lib/web_web/live/studio/project_live.ex:2226
 #, elixir-autogen, elixir-format
 msgid "Sequence: put items back in order"
 msgstr "Séquence : remettre les éléments dans l'ordre"
@@ -9012,7 +9012,7 @@ msgstr "Afficher la transcription"
 msgid "Simulation"
 msgstr "Simulation"
 
-#: lib/web_web/live/studio/project_live.ex:1286
+#: lib/web_web/live/studio/project_live.ex:1297
 #, elixir-autogen, elixir-format
 msgid "Simulation (orbit or reaction)"
 msgstr "Simulation (orbite ou réaction)"
@@ -9044,17 +9044,17 @@ msgstr "Plus petits entiers"
 msgid "Some values are outside what this simulation accepts: see the fields above."
 msgstr "Certaines valeurs sortent des limites de cette simulation : voyez les champs ci-dessus."
 
-#: lib/web_web/live/studio/project_live.ex:2066
+#: lib/web_web/live/studio/project_live.ex:2095
 #, elixir-autogen, elixir-format
 msgid "Species, one per line: formula, reactant or product, initial amount (mol)"
 msgstr "Espèces, une par ligne : formule, réactif ou produit, quantité initiale (mol)"
 
-#: lib/web_web/live/studio/project_live.ex:2116
+#: lib/web_web/live/studio/project_live.ex:2145
 #, elixir-autogen, elixir-format
 msgid "Star mass (M☉), bounds for learners"
 msgstr "Masse de l'étoile (M☉), bornes pour les apprenants"
 
-#: lib/web_web/live/studio/project_live.ex:2214
+#: lib/web_web/live/studio/project_live.ex:2243
 #, elixir-autogen, elixir-format
 msgid "Stars, one per line: name, x, y"
 msgstr "Étoiles, une par ligne : nom, x, y"
@@ -9064,47 +9064,47 @@ msgstr "Étoiles, une par ligne : nom, x, y"
 msgid "Start again"
 msgstr "Recommencer"
 
-#: lib/web_web/live/studio/project_live.ex:2129
+#: lib/web_web/live/studio/project_live.ex:2158
 #, elixir-autogen, elixir-format
 msgid "Start value"
 msgstr "Valeur de départ"
 
-#: lib/web_web/live/studio/project_live.ex:2145
+#: lib/web_web/live/studio/project_live.ex:2174
 #, elixir-autogen, elixir-format
 msgid "Starting distance (AU, 0.1 to 10)"
 msgstr "Distance de départ (UA, de 0,1 à 10)"
 
-#: lib/web_web/live/studio/project_live.ex:2128
+#: lib/web_web/live/studio/project_live.ex:2157
 #, elixir-autogen, elixir-format
 msgid "Step"
 msgstr "Pas"
 
-#: lib/web_web/live/studio/project_live.ex:2160
+#: lib/web_web/live/studio/project_live.ex:2189
 #, elixir-autogen, elixir-format
 msgid "Steps (10 to 20,000)"
 msgstr "Étapes (de 10 à 20 000)"
 
-#: lib/web_web/live/studio/project_live.ex:2371
+#: lib/web_web/live/studio/project_live.ex:2400
 #, elixir-autogen, elixir-format
 msgid "The file is larger than 256 KB."
 msgstr "Le fichier dépasse 256 Ko."
 
-#: lib/web_web/live/studio/project_live.ex:2307
+#: lib/web_web/live/studio/project_live.ex:2336
 #, elixir-autogen, elixir-format
 msgid "The file is larger than 50 MB."
 msgstr "Le fichier dépasse 50 Mo."
 
-#: lib/web_web/live/studio/project_live.ex:2222
+#: lib/web_web/live/studio/project_live.ex:2251
 #, elixir-autogen, elixir-format
 msgid "The path to trace: star names in order, one per line"
 msgstr "Le tracé à suivre : noms des étoiles dans l'ordre, un par ligne"
 
-#: lib/web_web/live/studio/project_live.ex:2152
+#: lib/web_web/live/studio/project_live.ex:2181
 #, elixir-autogen, elixir-format
 msgid "Time step (years, 0.0001 to 0.02)"
 msgstr "Pas de temps (années, de 0,0001 à 0,02)"
 
-#: lib/web_web/live/studio/project_live.ex:2361
+#: lib/web_web/live/studio/project_live.ex:2390
 #, elixir-autogen, elixir-format
 msgid "Track name (optional)"
 msgstr "Nom de la piste (facultatif)"
@@ -9120,7 +9120,7 @@ msgstr "Transcription"
 msgid "Undo the last star"
 msgstr "Annuler la dernière étoile"
 
-#: lib/web_web/live/studio/project_live.ex:2299
+#: lib/web_web/live/studio/project_live.ex:2328
 #, elixir-autogen, elixir-format
 msgid "Upload the video (WebM or MP4, 50 MB at most)"
 msgstr "Téléverser la vidéo (WebM ou MP4, 50 Mo au maximum)"
@@ -9140,12 +9140,12 @@ msgstr "Simulations valides"
 msgid "Video"
 msgstr "Vidéo"
 
-#: lib/web_web/live/studio/project_live.ex:1285
+#: lib/web_web/live/studio/project_live.ex:1296
 #, elixir-autogen, elixir-format
 msgid "Video (captions and transcript)"
 msgstr "Vidéo (sous-titres et transcription)"
 
-#: lib/web_web/live/studio/project_live.ex:2264
+#: lib/web_web/live/studio/project_live.ex:2293
 #, elixir-autogen, elixir-format
 msgid "Video and captions"
 msgstr "Vidéo et sous-titres"
@@ -9170,12 +9170,12 @@ msgstr "Vidéos avec sous-titres et transcription"
 msgid "Watched: %{percent}%"
 msgstr "Vu : %{percent} %"
 
-#: lib/web_web/live/studio/project_live.ex:2365
+#: lib/web_web/live/studio/project_live.ex:2394
 #, elixir-autogen, elixir-format
 msgid "WebVTT file (.vtt, 256 KB at most)"
 msgstr "Fichier WebVTT (.vtt, 256 Ko au maximum)"
 
-#: lib/web_web/live/studio/project_live.ex:2088
+#: lib/web_web/live/studio/project_live.ex:2117
 #, elixir-autogen, elixir-format
 msgid "Yield per pass (%)"
 msgstr "Rendement par passage (%)"
@@ -9291,7 +9291,7 @@ msgstr "en haut"
 msgid "transcript"
 msgstr "transcription"
 
-#: lib/web_web/live/studio/project_live.ex:2215
+#: lib/web_web/live/studio/project_live.ex:2244
 #, elixir-autogen, elixir-format
 msgid "x and y from 0 to 100 (y downwards), 3 to 12 stars. Extra stars are decoys."
 msgstr "x et y de 0 à 100 (y vers le bas), de 3 à 12 étoiles. Les étoiles en trop servent de leurres."
@@ -9307,12 +9307,12 @@ msgstr "oui"
 msgid "“%{label}” moved to position %{position} of %{count}."
 msgstr "« %{label} » : position %{position} sur %{count}."
 
-#: lib/web_web/live/studio/project_live.ex:960
+#: lib/web_web/live/studio/project_live.ex:971
 #, elixir-autogen, elixir-format
 msgid "product"
 msgstr "produit"
 
-#: lib/web_web/live/studio/project_live.ex:961
+#: lib/web_web/live/studio/project_live.ex:972
 #, elixir-autogen, elixir-format
 msgid "reactant"
 msgstr "réactif"
@@ -14312,3 +14312,23 @@ msgstr "N'accepte pas les demandes d'ami de votre part"
 #, elixir-autogen, elixir-format
 msgid "Don't accept being added to groups: %{names}"
 msgstr "N'acceptent pas d'être ajoutés à un groupe : %{names}"
+
+#: lib/web_web/live/studio/project_live.ex:1622
+#, elixir-autogen, elixir-format
+msgid "Delete the project"
+msgstr "Supprimer le projet"
+
+#: lib/web_web/live/studio/project_live.ex:1617
+#, elixir-autogen, elixir-format
+msgid "Delete this project, its modules, lessons and images? Collaborators lose access. This can't be undone."
+msgstr "Supprimer ce projet, ses modules, ses leçons et ses images ? Les collaborateurs perdent l'accès. C'est définitif."
+
+#: lib/web_web/live/studio/project_live.ex:618
+#, elixir-autogen, elixir-format
+msgid "Project deleted."
+msgstr "Projet supprimé."
+
+#: lib/web_web/live/studio/project_live.ex:1625
+#, elixir-autogen, elixir-format
+msgid "The adventure already published stays in the catalogue."
+msgstr "L'aventure déjà publiée reste dans le catalogue."

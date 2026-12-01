@@ -424,4 +424,51 @@ defmodule MysticWeb.Studio.ProjectLiveTest do
 
     assert render(view) =~ "This member can&#39;t be invited."
   end
+
+  test "the owner deletes a draft project and goes back to the studio", %{
+    conn: conn,
+    routes: routes
+  } do
+    view =
+      open(
+        conn,
+        Map.put(routes, {"DELETE", "/api/projects/p1"}, {204, nil}),
+        "/studio/p1?step=publish"
+      )
+
+    assert has_element?(view, "#delete-project")
+
+    assert {:error, {:live_redirect, %{to: "/studio"}}} =
+             view |> element("#delete-project") |> render_click()
+
+    assert_received {:api, %{method: "DELETE", path: "/api/projects/p1"}}
+  end
+
+  test "no delete button for a collaborator, nor while the project is in review", %{
+    conn: conn,
+    routes: routes,
+    project: project
+  } do
+    as_editor = Map.put(project, "role", "editor")
+
+    view =
+      open(
+        conn,
+        Map.put(routes, {"GET", "/api/projects/p1"}, %{"project" => as_editor}),
+        "/studio/p1?step=publish"
+      )
+
+    refute has_element?(view, "#delete-project")
+
+    submitted = Map.put(project, "status", "submitted")
+
+    view =
+      open(
+        conn,
+        Map.put(routes, {"GET", "/api/projects/p1"}, %{"project" => submitted}),
+        "/studio/p1?step=publish"
+      )
+
+    refute has_element?(view, "#delete-project")
+  end
 end
