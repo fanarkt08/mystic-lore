@@ -105,6 +105,9 @@ defmodule MysticWeb.Multiplayer.LobbyLive do
     end
   end
 
+  # ce que l'ami accepte (social) ; une réponse sans ce champ laisse le bouton, social refusera si besoin
+  defp accepts?(friend, kind), do: get_in(friend, ["accepts", kind]) != false
+
   defp load_friends(socket) do
     case Api.get(socket, :social, "/api/me/friends") do
       {:ok, %{"friends" => friends}} -> assign(socket, friends: friends)
@@ -454,7 +457,7 @@ defmodule MysticWeb.Multiplayer.LobbyLive do
   defp turn_text(_match, _me, _names), do: ""
 
   defp result_text(%{"status" => "won", "secret" => secret}),
-    do: gettext("Victory! The sequence was %{sequence}.", sequence: sequence_text(secret))
+    do: gettext("Solved: the sequence was %{sequence}.", sequence: sequence_text(secret))
 
   defp result_text(%{"status" => "lost", "secret" => secret}),
     do:
@@ -647,13 +650,13 @@ defmodule MysticWeb.Multiplayer.LobbyLive do
             <.notice :if={!@my_turn?} kind="info">
               {if @participant?,
                 do:
-                  gettext("Waiting for %{name} to propose a sequence. Share your clues in the chat!",
+                  gettext("Waiting for %{name} to propose a sequence. Share your clues in the chat.",
                     name: Map.get(@names, @match["current_player"], gettext("another player"))
                   ),
                 else: gettext("You are watching this game: you will be able to join the next one.")}
             </.notice>
           <% "won" -> %>
-            <.notice id="game-won" kind="success" title={gettext("Victory!")}>
+            <.notice id="game-won" kind="success" title={gettext("Puzzle solved")}>
               <p>
                 {gettext("The secret sequence was %{sequence}.",
                   sequence: sequence_text(@match["secret"])
@@ -749,7 +752,7 @@ defmodule MysticWeb.Multiplayer.LobbyLive do
             disabled={length(@guess) != 5 or not @my_turn?}
             phx-disable-with={gettext("Proposing…")}
           >
-            <.icon name="hero-sparkles" /> {gettext("Propose this sequence")}
+            <.icon name="hero-check" /> {gettext("Propose this sequence")}
           </.button>
           <.button id="undo" phx-click="undo" variant="secondary" disabled={@guess == []}>
             {gettext("Undo")}
@@ -1017,8 +1020,15 @@ defmodule MysticWeb.Multiplayer.LobbyLive do
                 <.tag :if={MapSet.member?(@invited, friend["id"])} kind="info" icon="hero-envelope">
                   {gettext("Invited")}
                 </.tag>
+                <span
+                  :if={!MapSet.member?(@invited, friend["id"]) and !accepts?(friend, "lobby_invites")}
+                  id={"invite-closed-#{friend["id"]}"}
+                  class="text-sm text-muted"
+                >
+                  {gettext("Doesn't accept activity invitations")}
+                </span>
                 <.button
-                  :if={!MapSet.member?(@invited, friend["id"])}
+                  :if={!MapSet.member?(@invited, friend["id"]) and accepts?(friend, "lobby_invites")}
                   id={"invite-#{friend["id"]}"}
                   phx-click="invite"
                   phx-value-id={friend["id"]}

@@ -104,7 +104,7 @@
   .post-discussion {
     gap: 16px;
     border-radius: var(--radius-panel);
-    background: linear-gradient(160deg, var(--color-raised), var(--color-surface) 55%);
+    background: var(--color-surface);
   }
   .post-reply.is-solution {
     border-color: color-mix(in srgb, var(--color-success) 55%, transparent);
@@ -151,7 +151,7 @@
     padding: 4px 4px 4px 16px;
     border: 1px solid color-mix(in srgb, var(--color-reward) 45%, transparent);
     border-radius: var(--radius-card);
-    background: linear-gradient(135deg, color-mix(in srgb, var(--color-reward) 12%, transparent), var(--color-raised) 60%);
+    background: var(--color-raised);
   }
   .community-notice .link {
     display: inline-flex;

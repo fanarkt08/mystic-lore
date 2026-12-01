@@ -281,7 +281,8 @@ defmodule MysticWeb.LearnLive do
     result = %{
       correct: body["correct"] != false,
       xp: body["xp"],
-      feedback: sim_feedback(body["feedback_code"], body["feedback_params"]) || body["feedback"],
+      feedback:
+        answer_feedback(body["feedback_code"], body["feedback_params"]) || body["feedback"],
       trace: body["trace"],
       score: body["score"]
     }
@@ -404,7 +405,7 @@ defmodule MysticWeb.LearnLive do
                 )}
                 <:actions>
                   <.button navigate={~p"/membership"} variant="reward" id="lesson-renew">
-                    <.icon name="hero-sparkles" /> {gettext("Renew my membership")}
+                    {gettext("Renew my membership")}
                   </.button>
                   <.button navigate={~p"/adventures/#{@slug}"} variant="ghost">
                     {gettext("Back to the adventure")}
@@ -414,7 +415,7 @@ defmodule MysticWeb.LearnLive do
             <% _ -> %>
               <.access_state
                 id="lesson-premium"
-                icon="hero-sparkles"
+                icon="hero-lock-closed"
                 tone="reward"
                 live={@access_live}
                 title={gettext("This lesson is part of a Premium adventure")}
@@ -422,7 +423,7 @@ defmodule MysticWeb.LearnLive do
                 {gettext("Upgrade your membership to continue this adventure.")}
                 <:actions>
                   <.button navigate={~p"/membership"} variant="reward" id="lesson-upgrade">
-                    <.icon name="hero-sparkles" /> {gettext("See membership")}
+                    {gettext("See membership")}
                   </.button>
                   <.button navigate={~p"/adventures/#{@slug}"} variant="ghost">
                     {gettext("Back to the adventure")}
@@ -691,7 +692,7 @@ defmodule MysticWeb.LearnLive do
     <.notice
       id="result"
       kind={if @result.correct, do: "success", else: "danger"}
-      title={if @result.correct, do: gettext("Well done!"), else: gettext("Not quite — try again")}
+      title={if @result.correct, do: gettext("Well done."), else: gettext("Not quite — try again")}
     >
       <p :if={@result.feedback}>{@result.feedback}</p>
       <p :if={is_integer(@result[:score])} id="game-score" class="font-medium text-ink">

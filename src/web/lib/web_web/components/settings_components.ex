@@ -534,7 +534,7 @@ defmodule MysticWeb.SettingsComponents do
       <.access_state
         :if={@theme_paused}
         id="theme-paused"
-        icon="hero-sparkles"
+        icon="hero-information-circle"
         tone="reward"
         heading="h3"
         title={
@@ -553,7 +553,7 @@ defmodule MysticWeb.SettingsComponents do
         )}
         <:actions>
           <.button navigate={~p"/membership"} variant="reward" id="theme-paused-renew">
-            <.icon name="hero-sparkles" /> {gettext("Renew VIP")}
+            {gettext("Renew VIP")}
           </.button>
         </:actions>
       </.access_state>

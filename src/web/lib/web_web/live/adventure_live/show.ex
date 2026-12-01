@@ -29,7 +29,7 @@ defmodule MysticWeb.AdventureLive.Show do
     case Api.post(socket, :learning, "/api/adventures/:slug/enroll", path_params: [slug: slug]) do
       {:ok, _} ->
         case start_lesson(socket.assigns.adventure) do
-          nil -> {:noreply, socket |> put_flash(:info, gettext("You're enrolled!")) |> load()}
+          nil -> {:noreply, socket |> put_flash(:info, gettext("You're enrolled.")) |> load()}
           lesson_id -> {:noreply, push_navigate(socket, to: ~p"/learn/#{slug}/#{lesson_id}")}
         end
 
@@ -185,7 +185,7 @@ defmodule MysticWeb.AdventureLive.Show do
                 <h2 id="objectives-title" class="text-2xl">{gettext("What you'll learn")}</h2>
                 <ul class="space-y-2 text-sm">
                   <li :for={objective <- @adventure["objectives"]} class="flex gap-2">
-                    <.icon name="hero-sparkles" class="mt-0.5 size-4 shrink-0 text-reward" />
+                    <.icon name="hero-check" class="mt-0.5 size-4 shrink-0 text-muted" />
                     <span>{objective}</span>
                   </li>
                 </ul>
@@ -233,7 +233,7 @@ defmodule MysticWeb.AdventureLive.Show do
           {gettext("Upgrade your membership to unlock every chapter.")}
         </p>
         <.button navigate={~p"/membership"} variant="reward" id="cta-upgrade">
-          <.icon name="hero-sparkles" /> {gettext("Upgrade to unlock")}
+          <.icon name="hero-lock-open" /> {gettext("Upgrade to unlock")}
         </.button>
       <% @adventure["enrolled"] -> %>
         <div :if={@adventure["progress"]} class="space-y-2">

@@ -5,7 +5,7 @@ defmodule MysticWeb do
 
   # fonts : polices auto-hébergées (licences OFL comprises) ; icons : icônes de l'application installable,
   # générées par e2e/tools/make_icons.mjs
-  def static_paths, do: ~w(assets fonts images icons favicon.ico robots.txt)
+  def static_paths, do: ~w(assets fonts images icons favicon.ico)
 
   def router do
     quote do

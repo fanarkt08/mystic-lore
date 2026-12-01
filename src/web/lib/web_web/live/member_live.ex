@@ -48,7 +48,15 @@ defmodule MysticWeb.MemberLive do
         do: :self,
         else: Social.relation(Social.relations(socket), socket.assigns.member["id"])
 
-    assign(socket, relation: relation)
+    permission =
+      if relation == :none,
+        do:
+          socket
+          |> Social.contact_permissions([socket.assigns.member["id"]])
+          |> Map.get(socket.assigns.member["id"], "ok"),
+        else: "ok"
+
+    assign(socket, relation: relation, permission: permission)
   end
 
   @impl true
@@ -144,7 +152,7 @@ defmodule MysticWeb.MemberLive do
                   {gettext("Friendship actions are unavailable right now.")}
                 </.unavailable>
               <% relation -> %>
-                <Social.member_actions user={@member} relation={relation} />
+                <Social.member_actions user={@member} relation={relation} permission={@permission} />
             <% end %>
           </.profile_card>
 

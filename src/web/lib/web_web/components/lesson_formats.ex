@@ -406,6 +406,114 @@ defmodule MysticWeb.LessonFormats do
   defp coefficient(_value), do: 1
 
   @doc """
+  The message of any answer (code, quiz, mini-game, simulation) in the member's language, from the server's
+  `feedback_code` and `feedback_params`; `nil` for an unknown code (the server's English `feedback` is then shown).
+  """
+  def answer_feedback("grove_watered", %{"plants" => n}) when is_integer(n),
+    do:
+      gettext("The grove drinks: plants %{plants} were each watered exactly once by your loop.",
+        plants: plant_list(n)
+      )
+
+  def answer_feedback("grove_by_hand", %{"plants" => n}) when is_integer(n),
+    do:
+      gettext(
+        "Every sapling got water, but by hand. Let a for loop over range(%{n}) do the watering.",
+        n: n
+      )
+
+  def answer_feedback("grove_wrong", %{"plants" => n, "watered" => watered})
+      when is_integer(n) and is_list(watered),
+      do:
+        gettext(
+          "You watered plants [%{watered}]. Water plants %{plants}, each exactly once, with a loop.",
+          watered: Enum.join(watered, ", "),
+          plants: plant_list(n)
+        )
+
+  def answer_feedback("script_" <> _ = code, params) do
+    case script_error(code, params) do
+      nil -> nil
+      message -> gettext("Script error: %{message}", message: message)
+    end
+  end
+
+  def answer_feedback("sequence_solved", %{"moves" => moves, "fewest" => fewest}),
+    do:
+      ngettext(
+        "Everything is in the right order, in %{count} move (fewest possible: %{fewest}).",
+        "Everything is in the right order, in %{count} moves (fewest possible: %{fewest}).",
+        moves,
+        fewest: fewest
+      )
+
+  def answer_feedback("sequence_partial", %{"placed" => placed, "total" => total}),
+    do:
+      ngettext(
+        "%{count} of %{total} items is in the right place. Keep going.",
+        "%{count} of %{total} items are in the right place. Keep going.",
+        placed,
+        total: total
+      )
+
+  def answer_feedback("constellation_solved", _),
+    do: gettext("The constellation shines: every star is linked in the right order.")
+
+  def answer_feedback("constellation_empty", _),
+    do: gettext("Select the stars in order to draw the constellation.")
+
+  def answer_feedback("constellation_partial", %{"matching" => matching, "total" => total}),
+    do:
+      ngettext(
+        "%{count} of %{total} stars is in the right place in your path.",
+        "%{count} of %{total} stars are in the right place in your path.",
+        matching,
+        total: total
+      )
+
+  def answer_feedback("quiz_correct", _), do: gettext("Correct.")
+  def answer_feedback("quiz_retry", _), do: gettext("Not quite. Try again.")
+  def answer_feedback(code, params), do: sim_feedback(code, params)
+
+  defp script_error("script_too_long", %{"max" => max}),
+    do: gettext("Script too long (%{max} bytes at most).", max: max)
+
+  defp script_error("script_empty", _), do: gettext("Write at least one instruction.")
+
+  defp script_error("script_too_many_lines", %{"max" => max}),
+    do: gettext("Too many lines (%{max} at most).", max: max)
+
+  defp script_error("script_unexpected_indent", %{"line" => line}),
+    do: gettext("Unexpected indentation: %{line}", line: line)
+
+  defp script_error("script_loop_syntax", _),
+    do: gettext("Loop syntax: for plant in range(3): then an indented water(plant) line.")
+
+  defp script_error("script_range_limit", %{"max" => max}),
+    do: gettext("range is limited to %{max} iterations.", max: max)
+
+  defp script_error("script_loop_body", _), do: gettext("A loop needs an indented body.")
+  defp script_error("script_nested_loop", _), do: gettext("Nested loops are not supported.")
+
+  defp script_error("script_unknown_name", %{"name" => name}),
+    do:
+      gettext("Unknown name: %{name}. Only the loop variable can be watered by name.", name: name)
+
+  defp script_error("script_unknown_instruction", %{"line" => line}),
+    do: gettext("Unknown instruction: %{line}", line: line)
+
+  defp script_error("script_too_many_steps", %{"max" => max}),
+    do: gettext("Too many steps (%{max} at most).", max: max)
+
+  defp script_error(_code, _params), do: nil
+
+  # 3 → « 0, 1 and 2 » (« 0, 1 et 2 » en français)
+  defp plant_list(n) do
+    {init, [last]} = Enum.split(Enum.to_list(0..(n - 1)), n - 1)
+    gettext("%{list} and %{last}", list: Enum.join(init, ", "), last: last)
+  end
+
+  @doc """
   The message of a simulation check in the member's language, from the server's `feedback_code` and
   `feedback_params`; `nil` for an unknown code (the server's English `feedback` is then shown).
   """

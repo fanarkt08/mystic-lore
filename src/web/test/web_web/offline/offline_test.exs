@@ -126,7 +126,7 @@ defmodule MysticWeb.OfflineTest do
                "name" => "MysticLore",
                "display" => "standalone",
                "start_url" => "/dashboard",
-               "theme_color" => "#090E20",
+               "theme_color" => "#0B0D14",
                "lang" => "fr"
              } = manifest
 
@@ -366,7 +366,7 @@ defmodule MysticWeb.OfflineTest do
                  "key" => ^k1,
                  "status" => "done",
                  "correct" => true,
-                 "title" => "Well done!",
+                 "title" => "Well done.",
                  "message" => "2 H2 + O2 gives 2 H2O.",
                  "xp_text" => "+25 XP",
                  "replayed" => false

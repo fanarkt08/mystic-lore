@@ -10,7 +10,7 @@ defmodule MysticWeb.FriendsLive do
     {:ok,
      socket
      |> assign(page_title: gettext("Friends"))
-     |> assign(query: "", results: nil, reporting: nil)
+     |> assign(query: "", results: nil, reporting: nil, permissions: %{})
      |> assign(online: if(connected?(socket), do: Presence.online_ids(), else: MapSet.new()))
      |> load()}
   end
@@ -37,7 +37,18 @@ defmodule MysticWeb.FriendsLive do
         end
       end
 
-    {:noreply, assign(socket, query: q, results: results)}
+    # pour les membres sans relation, savoir d'avance s'ils acceptent une demande d'ami
+    strangers =
+      for %{"id" => id} <- List.wrap(if(is_list(results), do: results)),
+          Social.relation(socket.assigns.rel, id) == :none,
+          do: id
+
+    {:noreply,
+     assign(socket,
+       query: q,
+       results: results,
+       permissions: Social.contact_permissions(socket, strangers)
+     )}
   end
 
   def handle_event("message", %{"id" => user_id}, socket) do
@@ -138,6 +149,7 @@ defmodule MysticWeb.FriendsLive do
                     <Social.member_actions
                       user={user}
                       relation={Social.relation(@rel, user["id"])}
+                      permission={Map.get(@permissions, user["id"], "ok")}
                       compact
                     />
                   </li>

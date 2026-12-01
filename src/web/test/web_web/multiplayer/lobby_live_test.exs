@@ -152,6 +152,8 @@ defmodule MysticWeb.Multiplayer.LobbyLiveTest do
          hugo: hugo
        } do
     friend = player(uuid(), "Inès Petit")
+    # une amie qui refuse les invitations aux activités : la raison remplace le bouton
+    closed = Map.put(player(uuid(), "Sarah Lefèvre"), "accepts", %{"lobby_invites" => false})
 
     detail =
       lobby_detail(
@@ -176,7 +178,7 @@ defmodule MysticWeb.Multiplayer.LobbyLiveTest do
     routes =
       Map.merge(routes, %{
         {"GET", "/api/lobbies/#{id}"} => detail,
-        {"GET", "/api/me/friends"} => %{"friends" => [friend, hugo]},
+        {"GET", "/api/me/friends"} => %{"friends" => [friend, hugo, closed]},
         {"POST", "/api/lobbies/#{id}/start"} => {201, %{"match_id" => "m1"}},
         {"POST", "/api/lobbies/#{id}/invites"} => {201, %{"invite" => %{"id" => "i1"}}},
         {"POST", "/api/lobbies/#{id}/links"} =>
@@ -193,6 +195,14 @@ defmodule MysticWeb.Multiplayer.LobbyLiveTest do
 
     # friends already in the lobby are not offered
     refute has_element?(view, "#friend-#{hugo["id"]}")
+    refute has_element?(view, "#invite-#{closed["id"]}")
+
+    assert has_element?(
+             view,
+             "#invite-closed-#{closed["id"]}",
+             "Doesn't accept activity invitations"
+           )
+
     friend_id = friend["id"]
     view |> element("#invite-#{friend_id}") |> render_click()
     assert_received {:api, %{path: "/api/lobbies/" <> _, body: %{"user_id" => ^friend_id}}}
@@ -361,7 +371,7 @@ defmodule MysticWeb.Multiplayer.LobbyLiveTest do
 
     assert has_element?(view, "#game-won", "Ember, Storm, Moon, Mist, Stone")
     assert has_element?(view, "#my-reward", "+50 XP added to your progress.")
-    assert has_element?(view, "#mp-announce", "Victory!")
+    assert has_element?(view, "#mp-announce", "Solved")
     refute has_element?(view, "#composer")
     assert has_element?(view, "#ready-check", "Next game")
   end

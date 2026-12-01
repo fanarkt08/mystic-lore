@@ -16,7 +16,7 @@ defmodule MysticWeb.GamificationComponents do
 
   @doc "A whitelisted badge icon (anything else falls back to sparkles)."
   def badge_icon(icon) when icon in @icons, do: icon
-  def badge_icon(_icon), do: "hero-sparkles"
+  def badge_icon(_icon), do: "hero-star"
 
   def rarity_label("uncommon"), do: gettext("Uncommon")
   def rarity_label("rare"), do: gettext("Rare")
@@ -237,7 +237,7 @@ defmodule MysticWeb.GamificationComponents do
   defp quest_icon("lessons_completed"), do: "hero-book-open"
   defp quest_icon("xp_earned"), do: "hero-bolt"
   defp quest_icon("note_written"), do: "hero-pencil-square"
-  defp quest_icon(_kind), do: "hero-sparkles"
+  defp quest_icon(_kind), do: "hero-star"
 
   defp quest_progress(quest) do
     progress = quest["progress"] || 0

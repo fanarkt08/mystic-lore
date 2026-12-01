@@ -52,7 +52,7 @@
     margin-inline: auto;
     border: 1px solid var(--color-line);
     border-radius: var(--radius-card);
-    background: radial-gradient(circle at 50% 40%, color-mix(in srgb, var(--color-action) 15%, var(--color-canvas)), var(--color-canvas) 70%);
+    background: var(--color-sunken);
   }
   .sim-plot-wide {
     max-width: 640px;
@@ -213,7 +213,7 @@
     margin-inline: auto;
     border: 1px solid var(--color-line);
     border-radius: var(--radius-card);
-    background: radial-gradient(circle at 50% 30%, color-mix(in srgb, var(--color-action) 15%, var(--color-canvas)), var(--color-canvas) 75%);
+    background: var(--color-sunken);
   }
   .star-link {
     stroke: var(--color-magic);

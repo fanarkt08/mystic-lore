@@ -7,14 +7,13 @@ import { fileURLToPath } from "node:url"
 
 const CHROME = process.env.CHROME || "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 const OUT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../../src/web/priv/static/icons")
-const COLORS = { canvas: "#090e20", raised: "#192440", line: "#2c3858", magic: "#ad8bff", reward: "#edca85" }
+const COLORS = { canvas: "#0b0d14", raised: "#1a1e28", line: "#272c39", magic: "#dcb978" }
 
 // Le sigle (viewBox 32×32) : mêmes formes que brand_mark/1.
 const mark = (x, y, size) => `
   <g transform="translate(${x} ${y}) scale(${size / 32})">
     <circle cx="16" cy="16" r="15" fill="${COLORS.raised}" stroke="${COLORS.line}" stroke-width="1" />
     <path d="M16 5l2.6 7.9H27l-6.8 4.9 2.6 8L16 21l-6.8 4.8 2.6-8L5 12.9h8.4z" fill="${COLORS.magic}" />
-    <circle cx="16" cy="16" r="2.2" fill="${COLORS.reward}" />
   </g>`
 
 function svg(size, maskable) {

@@ -47,9 +47,7 @@
     color: var(--color-info);
   }
   .access-state-reward {
-    background:
-      radial-gradient(500px 200px at 100% 0%, color-mix(in srgb, var(--color-reward) 10%, transparent), transparent 60%),
-      var(--color-surface);
+    background: var(--color-surface);
   }
   @media (max-width: 479.98px) {
     .access-state {
@@ -209,10 +207,8 @@
   }
   .legal-placeholder-tag {
     color: var(--color-reward);
-    font-size: 0.6875rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
+    font-size: 0.75rem;
+    font-weight: 600;
   }
   .legal-identity {
     display: grid;

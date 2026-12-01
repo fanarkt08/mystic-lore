@@ -783,7 +783,7 @@ defmodule MysticWeb.MessagesLive do
                       id="messages-empty"
                       class="hidden only:block py-8 text-center text-sm text-muted"
                     >
-                      {gettext("No message yet. Say hello!")}
+                      {gettext("No messages yet. Write the first one.")}
                     </li>
                     <.message
                       :for={{dom_id, message} <- @streams.messages}

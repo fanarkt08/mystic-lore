@@ -75,6 +75,34 @@ defmodule MysticWeb.FriendsLiveTest do
     assert render(view) =~ "Friend request sent."
   end
 
+  test "search: a member who refuses friend requests shows why, with no button", %{
+    conn: conn,
+    routes: routes
+  } do
+    clara = member_fixture(%{"username" => "clara_dubois", "display_name" => "Clara Dubois"})
+
+    view =
+      start(
+        conn,
+        Map.merge(routes, %{
+          {"GET", "/api/users/search"} => %{"users" => [clara]},
+          {"GET", "/api/me/contact-permissions"} => %{
+            "permissions" => %{clara["id"] => "friend_requests_closed"}
+          }
+        })
+      )
+
+    view |> form("#member-search", %{q: "clara"}) |> render_change()
+
+    refute has_element?(view, "#result-#{clara["id"]} button", "Add friend")
+
+    assert has_element?(
+             view,
+             "#add-closed-#{clara["id"]}",
+             "Doesn't accept friend requests from you"
+           )
+  end
+
   test "accept, decline, cancel, remove, block and unblock call social", %{
     conn: conn,
     routes: routes,

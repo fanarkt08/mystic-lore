@@ -14,7 +14,7 @@ defmodule MysticWeb.Social do
   @doc "Runs a member action and returns `{:ok, message}` or `{:error, message}`."
   def act(socket, "add", user_id) do
     case Api.post(socket, :social, "/api/friend-requests", json: %{user_id: user_id}) do
-      {:ok, %{"status" => "accepted"}} -> {:ok, gettext("You are now friends!")}
+      {:ok, %{"status" => "accepted"}} -> {:ok, gettext("You are now friends.")}
       {:ok, _} -> {:ok, gettext("Friend request sent.")}
       error -> {:error, Api.error_message(error)}
     end
@@ -118,10 +118,30 @@ defmodule MysticWeb.Social do
     end
   end
 
+  @doc """
+  Permission of the current member to send `user_ids` a friend request (social `/api/me/contact-permissions`):
+  `%{id => "ok" | refusal code}` ; empty map if social can't answer (the buttons stay, social re-checks).
+  """
+  def contact_permissions(_socket, []), do: %{}
+
+  def contact_permissions(socket, user_ids) do
+    case Api.get(socket, :social, "/api/me/contact-permissions",
+           params: [ids: Enum.join(user_ids, ",")]
+         ) do
+      {:ok, %{"permissions" => permissions}} when is_map(permissions) -> permissions
+      _ -> %{}
+    end
+  end
+
   @doc "Friend / message / block / report buttons for a member, according to the relation."
   attr :user, :map, required: true
   attr :relation, :any, required: true
   attr :compact, :boolean, default: false
+
+  attr :permission, :string,
+    default: "ok",
+    doc:
+      "friend request permission (`contact_permissions/2`): a refusal replaces the button with its reason"
 
   def member_actions(assigns) do
     ~H"""
@@ -152,6 +172,10 @@ defmodule MysticWeb.Social do
           <.button phx-click="unblock" phx-value-id={@user["id"]} variant="secondary">
             {gettext("Unblock")}
           </.button>
+        <% :none when @permission == "friend_requests_closed" -> %>
+          <span id={"add-closed-#{@user["id"]}"} class="text-sm text-muted">
+            {gettext("Doesn't accept friend requests from you")}
+          </span>
         <% :none -> %>
           <.button phx-click="add" phx-value-id={@user["id"]}>
             <.icon name="hero-user-plus" /> {gettext("Add friend")}

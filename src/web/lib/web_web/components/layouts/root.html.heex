@@ -11,9 +11,19 @@
       name="color-scheme"
       content={MysticWeb.Preferences.color_scheme(assigns[:theme] || "system")}
     />
-    <meta name="theme-color" content="#090E20" />
+    <meta
+      name="description"
+      content={
+        assigns[:meta_description] ||
+          gettext(
+            "Short lessons that begin with a story, followed by a quiz or a little code exercise. Learn alone or with friends."
+          )
+      }
+    />
+    <meta name="theme-color" content="#0B0D14" />
     <%!-- application installable : manifeste et icônes générées par e2e/tools/make_icons.mjs --%>
     <link rel="manifest" href={~p"/manifest.webmanifest"} />
+    <link rel="icon" type="image/png" href={~p"/icons/icon-192.png"} />
     <link rel="apple-touch-icon" href={~p"/icons/icon-192.png"} />
     <.live_title default="MysticLore" suffix=" · MysticLore">{assigns[:page_title]}</.live_title>
     <%!-- polices auto-hébergées (assets/css/fonts.css) : rien n'est demandé à un tiers --%>

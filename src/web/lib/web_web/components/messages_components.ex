@@ -255,7 +255,21 @@ defmodule MysticWeb.MessagesComponents do
         group: c["kind"] == "group",
         addable:
           if(is_list(assigns.friends),
-            do: Enum.reject(assigns.friends, &MapSet.member?(member_ids, &1["id"])),
+            do:
+              Enum.reject(
+                assigns.friends,
+                &(MapSet.member?(member_ids, &1["id"]) or !group_add?(&1))
+              ),
+            else: []
+          ),
+        # amis absents du groupe qui refusent d'y être ajoutés : nommés, pour que la liste ne surprenne pas
+        closed:
+          if(is_list(assigns.friends),
+            do:
+              Enum.filter(
+                assigns.friends,
+                &(!MapSet.member?(member_ids, &1["id"]) and !group_add?(&1))
+              ),
             else: []
           )
       )
@@ -383,8 +397,13 @@ defmodule MysticWeb.MessagesComponents do
             </.button>
           </.form>
           <.form for={%{}} as={:member} id="add-member-form" phx-submit="add_member" class="space-y-2">
+            <p :if={@closed != []} id="add-member-closed" class="text-sm text-muted">
+              {gettext("Don't accept being added to groups: %{names}",
+                names: Enum.map_join(@closed, ", ", &name/1)
+              )}
+            </p>
             <%= if @addable == [] do %>
-              <p class="text-sm text-muted">
+              <p :if={@closed == []} class="text-sm text-muted">
                 {gettext("All your friends are already in this group.")}
               </p>
             <% else %>
@@ -477,11 +496,16 @@ defmodule MysticWeb.MessagesComponents do
                     name="group[member_ids][]"
                     value={friend["id"]}
                     checked={friend["id"] in List.wrap(@form[:member_ids].value)}
+                    disabled={!group_add?(friend)}
                   />
                   <.avatar user={friend} size="sm" />
                   <span class="min-w-0">
                     <span class="block break-words font-medium text-ink">{name(friend)}</span>
-                    <span class="block break-words text-xs text-muted">@{friend["username"]}</span>
+                    <span class="block break-words text-xs text-muted">
+                      {if group_add?(friend),
+                        do: "@" <> friend["username"],
+                        else: gettext("Doesn't accept being added to groups")}
+                    </span>
                   </span>
                 </label>
               </div>
@@ -501,4 +525,7 @@ defmodule MysticWeb.MessagesComponents do
     </div>
     """
   end
+
+  @doc "Vrai si l'ami accepte d'être ajouté à un groupe (social le dit dans `accepts`)."
+  def group_add?(friend), do: get_in(friend, ["accepts", "group_adds"]) != false
 end

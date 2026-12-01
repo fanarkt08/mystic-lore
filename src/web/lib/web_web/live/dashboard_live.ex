@@ -69,7 +69,7 @@ defmodule MysticWeb.DashboardLive do
     />
     <p class="text-sm text-muted">
       {if @xp >= @goal,
-        do: gettext("Goal reached — well done!"),
+        do: gettext("Goal reached"),
         else:
           gettext("%{left} XP to go. The academy day starts again at %{time}.",
             left: @goal - @xp,
@@ -116,8 +116,8 @@ defmodule MysticWeb.DashboardLive do
     >
       <div class="space-y-8">
         <.page_header
-          eyebrow={gettext("Your journal")}
-          title={gettext("Welcome back, %{name}", name: @current_user["display_name"])}
+          eyebrow={@current_user["display_name"]}
+          title={gettext("Your journal")}
         >
           {gettext("Pick up your adventure where you left it.")}
           <:actions>
@@ -133,7 +133,7 @@ defmodule MysticWeb.DashboardLive do
         <.access_state
           :if={@theme_paused}
           id="vip-ended"
-          icon="hero-sparkles"
+          icon="hero-information-circle"
           tone="reward"
           title={
             if @theme_unverified,
@@ -152,7 +152,7 @@ defmodule MysticWeb.DashboardLive do
               )}
           <:actions>
             <.button navigate={~p"/membership"} variant="reward" id="vip-renew">
-              <.icon name="hero-sparkles" /> {gettext("Renew VIP")}
+              {gettext("Renew VIP")}
             </.button>
             <.button navigate={~p"/settings/preferences"} variant="ghost" id="vip-change-theme">
               {gettext("Choose another theme")}
@@ -411,7 +411,7 @@ defmodule MysticWeb.DashboardLive do
                 </div>
               <% _ -> %>
                 <p class="text-sm text-muted">
-                  {gettext("You've explored everything we would suggest. Impressive!")}
+                  {gettext("You've already started every adventure we would suggest.")}
                 </p>
             <% end %>
           </section>

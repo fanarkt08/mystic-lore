@@ -12,7 +12,7 @@ defmodule MysticWeb.Help do
     [
       {"account", gettext("Account and login"), "hero-user-circle"},
       {"learning", gettext("Lessons and progress"), "hero-academic-cap"},
-      {"membership", gettext("Membership and payments"), "hero-sparkles"},
+      {"membership", gettext("Membership and payments"), "hero-credit-card"},
       {"social", gettext("Friends, messages and community"), "hero-chat-bubble-left-right"},
       {"studio", gettext("Studio"), "hero-pencil-square"},
       {"privacy", gettext("Personal data"), "hero-lock-closed"},

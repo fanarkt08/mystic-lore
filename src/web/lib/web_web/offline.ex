@@ -222,7 +222,7 @@ defmodule MysticWeb.Offline do
     title =
       case {action.kind, correct} do
         {"complete", _} -> gettext("Marked as read")
-        {_, true} -> gettext("Well done!")
+        {_, true} -> gettext("Well done.")
         _ -> gettext("Not quite — try again")
       end
 
@@ -242,7 +242,9 @@ defmodule MysticWeb.Offline do
       xp: body["xp"],
       replayed: replayed,
       title: title,
-      message: body["feedback"],
+      message:
+        MysticWeb.LessonFormats.answer_feedback(body["feedback_code"], body["feedback_params"]) ||
+          body["feedback"],
       xp_text: xp_text
     }
   end

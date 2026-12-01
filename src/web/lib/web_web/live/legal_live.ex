@@ -318,7 +318,9 @@ defmodule MysticWeb.LegalLive do
         </li>
       </ul>
       <p class="text-sm text-muted">
-        {gettext("We don't promise a response time for requests sent with the contact form.")}
+        {gettext(
+          "For your personal data, the law sets a response within one month of the request (Article 12 of the GDPR), which can be extended by two months for a complex request: you are then told why."
+        )}
       </p>
     </.legal_section>
 

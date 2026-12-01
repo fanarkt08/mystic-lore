@@ -10,7 +10,7 @@
     justify-content: center;
     border: 2px solid color-mix(in srgb, var(--color-magic) 55%, transparent);
     border-radius: 999px;
-    background: radial-gradient(circle at 30% 30%, color-mix(in srgb, var(--color-magic) 40%, transparent), color-mix(in srgb, var(--color-action) 14%, transparent) 70%);
+    background: var(--color-raised);
     color: var(--color-ink);
   }
   .badge-medal-sm {
@@ -23,17 +23,15 @@
   }
   .badge-rarity-uncommon {
     border-color: color-mix(in srgb, var(--color-info) 60%, transparent);
-    background: radial-gradient(circle at 30% 30%, color-mix(in srgb, var(--color-info) 35%, transparent), color-mix(in srgb, var(--color-info) 8%, transparent) 70%);
+    background: color-mix(in srgb, var(--color-info) 10%, var(--color-raised));
   }
   .badge-rarity-rare {
     border-color: var(--color-magic);
-    box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-magic) 15%, transparent);
   }
   .badge-rarity-epic,
   .badge-rarity-legendary {
     border-color: color-mix(in srgb, var(--color-reward) 85%, transparent);
-    background: radial-gradient(circle at 30% 30%, #f8e6bf, var(--color-reward) 60%, #c9a35a);
-    box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-reward) 15%, transparent);
+    background: var(--color-reward);
     color: var(--color-canvas);
   }
   .badge-medal-locked {
@@ -77,7 +75,7 @@
     padding: 16px;
     border: 1px solid color-mix(in srgb, var(--color-magic) 45%, transparent);
     border-radius: var(--radius-card);
-    background: linear-gradient(160deg, color-mix(in srgb, var(--color-action) 12%, transparent), var(--color-surface) 60%);
+    background: var(--color-surface);
   }
   .equip-slot-empty {
     border-style: dashed;

@@ -163,7 +163,7 @@ defmodule MysticWeb.WelcomeLive do
       {:ok, socket} ->
         {:noreply,
          socket
-         |> put_flash(:info, gettext("You're all set. Enjoy your first chapter!"))
+         |> put_flash(:info, gettext("You're all set. Your first chapter is ready."))
          |> push_navigate(to: to)}
 
       {:error, socket} ->

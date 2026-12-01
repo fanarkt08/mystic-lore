@@ -82,7 +82,7 @@ defmodule MysticWeb.MysticComponents do
 
   def access_tag(assigns) do
     ~H"""
-    <.tag :if={@premium} kind="premium" icon="hero-sparkles">{gettext("Premium")}</.tag>
+    <.tag :if={@premium} kind="premium">{gettext("Premium")}</.tag>
     <.tag :if={!@premium} kind="free">{gettext("Free")}</.tag>
     """
   end
@@ -106,7 +106,7 @@ defmodule MysticWeb.MysticComponents do
           <.tag>{difficulty_label(@adventure["difficulty"])}</.tag>
           <.access_tag premium={@adventure["premium"] == true} />
         </div>
-        <.dynamic_tag tag_name={@heading} class="text-2xl">
+        <.dynamic_tag tag_name={@heading} class="font-display text-2xl font-semibold">
           <.link navigate={~p"/adventures/#{@adventure["slug"]}"} class="card-link">
             {@adventure["title"]}
           </.link>
@@ -170,7 +170,14 @@ defmodule MysticWeb.MysticComponents do
       for day <- assigns.week do
         xp = day["xp"] || 0
         label = if day["date"] == today, do: gettext("Today"), else: weekday(day["date"])
-        %{date: day["date"], xp: xp, label: label, height: round(xp * 100 / top)}
+
+        %{
+          date: day["date"],
+          xp: xp,
+          label: label,
+          height: round(xp * 100 / top),
+          today: day["date"] == today
+        }
       end
 
     assigns = assign(assigns, bars: bars, total: Enum.sum(Enum.map(bars, & &1.xp)))
@@ -182,9 +189,17 @@ defmodule MysticWeb.MysticComponents do
           <span class="bar-label tabular-nums text-muted">{bar.xp}</span>
           <svg viewBox="0 0 10 100" preserveAspectRatio="none" class="bar">
             <rect width="10" height="100" class="fill-raised" />
-            <rect y={100 - bar.height} width="10" height={bar.height} class="fill-magic" />
+            <%!-- un seul accent : aujourd'hui ; les jours passés restent dans les neutres --%>
+            <rect
+              y={100 - bar.height}
+              width="10"
+              height={bar.height}
+              class={if bar.today, do: "fill-magic", else: "fill-line-strong"}
+            />
           </svg>
-          <span class="bar-label text-muted">{bar.label}</span>
+          <span class={["bar-label", if(bar.today, do: "text-ink", else: "text-muted")]}>
+            {bar.label}
+          </span>
         </div>
       </div>
       <figcaption class="text-sm text-muted">
@@ -321,7 +336,7 @@ defmodule MysticWeb.MysticComponents do
       class={["plan-card", @plan["key"] == "premium" && "plan-card-featured"]}
     >
       <div class="flex items-start justify-between gap-3">
-        <h3 class="text-3xl">{plan_title(@plan)}</h3>
+        <h3 class="font-display text-3xl font-semibold">{plan_title(@plan)}</h3>
         <.tag :if={@current} kind="success" icon="hero-check">{gettext("Current plan")}</.tag>
       </div>
       <p class="flex flex-wrap items-baseline gap-x-2">

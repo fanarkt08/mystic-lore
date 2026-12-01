@@ -98,7 +98,7 @@ defmodule MysticWeb.CheckoutResultLive do
         <div id="payment-status" aria-live="polite" class="space-y-4">
           <%= case @state do %>
             <% :active -> %>
-              <span class="feature-icon feature-icon-reward mx-auto"><.icon name="hero-sparkles" /></span>
+              <span class="feature-icon feature-icon-reward mx-auto"><.icon name="hero-check-circle" /></span>
               <h1 id="status-title" class="text-4xl md:text-5xl">
                 {gettext("Welcome to %{plan}", plan: plan_name(@plan))}
               </h1>

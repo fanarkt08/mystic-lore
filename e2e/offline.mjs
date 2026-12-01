@@ -155,7 +155,7 @@ await step("manifeste : nom, couleurs, icônes 192/512/maskable réelles (PNG g�
   const response = await p.request.get(BASE + link)
   if (!/application\/manifest\+json/.test(response.headers()["content-type"])) throw new Error(response.headers()["content-type"])
   const manifest = await response.json()
-  if (manifest.name !== "MysticLore" || manifest.display !== "standalone" || manifest.theme_color !== "#090E20") throw new Error(JSON.stringify(manifest))
+  if (manifest.name !== "MysticLore" || manifest.display !== "standalone" || manifest.theme_color !== "#0B0D14") throw new Error(JSON.stringify(manifest))
   const expected = { "192x192 any": 192, "512x512 any": 512, "512x512 maskable": 512 }
   for (const icon of manifest.icons) {
     const size = expected[`${icon.sizes} ${icon.purpose}`]
@@ -288,7 +288,7 @@ await step("retour en ligne : synchronisation automatique, vrai résultat et XP 
   await p.context().setOffline(false)
   await waitText(p, "#offline-sync-status", /Synchronization finished/)
   const report = await p.innerText("#offline-results")
-  for (const re of [/Le fourneau froid — Marked as read/, /\+15 XP/, /Équilibrer les vannes — Well done!/, /\+25 XP/])
+  for (const re of [/Le fourneau froid — Marked as read/, /\+15 XP/, /Équilibrer les vannes — Well done\./, /\+25 XP/])
     if (!re.test(report)) throw new Error(`report: ${re} in ${report}`)
   if ((await idb(p, "queue")).length !== 0) throw new Error("queue not emptied")
   xpAfter = await xpTotal(p)

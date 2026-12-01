@@ -211,7 +211,7 @@ await step("sequence (Les Gardiens des archives): the shuffled order is wrong â†
   await openLesson(p, "les-gardiens-des-archives", "Classer les sources")
   await p.click("#check-game")
   await expectText(p, "#result", /Not quite/)
-  await expectText(p, "#result", /of 5 items are in the right place/)
+  await expectText(p, "#result", /of 5 items (is|are) in the right place/)
 })
 await step("sequence: sorted by date with the Move up buttons and Enter (focus follows the item) â†’ +25 XP", async () => {
   const labels = async () => p.$$eval("#sequence-list li", (lis) => lis.map((li) => li.querySelector("span.min-w-0").innerText))

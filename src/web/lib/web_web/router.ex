@@ -30,6 +30,8 @@ defmodule MysticWeb.Router do
   end
 
   get "/healthz", MysticWeb.HealthController, :show
+  get "/sitemap.xml", MysticWeb.SitemapController, :show
+  get "/robots.txt", MysticWeb.SitemapController, :robots
 
   # PWA: service worker at the root (its scope is the whole site) and the application manifest
   get "/sw.js", MysticWeb.OfflineController, :service_worker

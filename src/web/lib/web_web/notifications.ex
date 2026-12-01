@@ -104,7 +104,7 @@ defmodule MysticWeb.Notifications do
 
   defp category_icon("security"), do: "hero-shield-check"
   defp category_icon("account"), do: "hero-user-circle"
-  defp category_icon("billing"), do: "hero-sparkles"
+  defp category_icon("billing"), do: "hero-credit-card"
   defp category_icon("messages"), do: "hero-chat-bubble-left-right"
   defp category_icon("friends"), do: "hero-user-group"
   defp category_icon("community"), do: "hero-chat-bubble-bottom-center-text"

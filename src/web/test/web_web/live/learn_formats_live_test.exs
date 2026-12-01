@@ -463,4 +463,27 @@ defmodule MysticWeb.LearnFormatsLiveTest do
       assert has_element?(view, "#lesson-upgrade")
     end
   end
+
+  describe "answer feedback in the member's language" do
+    test "code, mini-game and quiz codes are composed in French; an unknown code keeps the server's text" do
+      Gettext.with_locale(MysticWeb.Gettext, "fr", fn ->
+        assert MysticWeb.LessonFormats.answer_feedback("grove_watered", %{"plants" => 3}) =~
+                 "les plants 0, 1 et 2 ont chacun été arrosés"
+
+        assert MysticWeb.LessonFormats.answer_feedback("script_unknown_name", %{"name" => "tree"}) =~
+                 "Erreur dans le script"
+
+        assert MysticWeb.LessonFormats.answer_feedback("sequence_partial", %{
+                 "placed" => 1,
+                 "total" => 4
+               }) ==
+                 "1 élément sur 4 est à la bonne place. Continuez."
+
+        assert MysticWeb.LessonFormats.answer_feedback("quiz_retry", %{}) ==
+                 "Pas tout à fait. Réessayez."
+
+        assert MysticWeb.LessonFormats.answer_feedback("no_such_code", %{}) == nil
+      end)
+    end
+  end
 end

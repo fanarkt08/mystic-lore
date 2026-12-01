@@ -349,13 +349,11 @@ export const STATES = [
   } },
   // ── avis et toasts
   { id: "flash-error", role: "member", run: async (page, inspect) => {
-    // Clara n'accepte aucune demande d'ami : le refus du service est affiché dans un toast d'erreur
+    // Clara n'accepte aucune demande d'ami : la raison est affichée d'avance, à la place du bouton
     await visit(page, "/friends")
     await page.fill("#search-q", "clara")
-    const row = page.locator("#search-results li", { hasText: "Clara" }).first()
-    await row.getByRole("button", { name: /add friend|ajouter/i }).click()
-    await page.waitForSelector("#flash-group [role=alert], #flash-group [role=status]", { timeout: T })
-    await inspect("toast d'erreur (demande d'ami refusée)")
+    await page.waitForSelector("#search-results li [id^=add-closed-]", { timeout: T })
+    await inspect("demande d'ami impossible : la raison à la place du bouton")
   } },
   { id: "notification-toast", role: "member", run: async (page, inspect, { actor }) => {
     await visit(page, "/dashboard")

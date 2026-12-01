@@ -98,7 +98,7 @@
     padding: 16px;
     border: 1px solid color-mix(in srgb, var(--color-reward) 40%, transparent);
     border-radius: var(--radius-card);
-    background: linear-gradient(135deg, color-mix(in srgb, var(--color-reward) 10%, transparent), var(--color-raised) 65%);
+    background: var(--color-raised);
   }
   .mp-hints > * + * {
     margin-top: 8px;

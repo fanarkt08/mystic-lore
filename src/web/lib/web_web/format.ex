@@ -263,7 +263,7 @@ defmodule MysticWeb.Format do
   def kind_icon("video"), do: "hero-film"
   def kind_icon("simulation"), do: "hero-beaker"
   def kind_icon("minigame"), do: "hero-squares-2x2"
-  def kind_icon(_), do: "hero-sparkles"
+  def kind_icon(_), do: "hero-document-text"
 
   def subscription_status_label("active"), do: gettext("Active")
   def subscription_status_label("past_due"), do: gettext("Payment past due")

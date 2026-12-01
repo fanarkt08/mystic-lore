@@ -335,7 +335,7 @@ defmodule MysticWeb.Multiplayer.IndexLive do
                 class="w-full"
                 phx-disable-with={gettext("Creating…")}
               >
-                <.icon name="hero-sparkles" /> {gettext("Create")}
+                <.icon name="hero-plus" /> {gettext("Create")}
               </.button>
             </.form>
           </section>

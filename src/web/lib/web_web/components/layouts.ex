@@ -270,7 +270,7 @@ defmodule MysticWeb.Layouts do
       %{
         key: :membership,
         path: ~p"/membership",
-        icon: "hero-sparkles",
+        icon: "hero-credit-card",
         label: gettext("Membership")
       },
       %{key: :settings, path: ~p"/settings", icon: "hero-cog-6-tooth", label: gettext("Settings")}

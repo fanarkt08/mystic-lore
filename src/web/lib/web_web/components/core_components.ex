@@ -174,7 +174,7 @@ defmodule MysticWeb.CoreComponents do
   defp notice_icon("success"), do: "hero-check-circle"
   defp notice_icon("danger"), do: "hero-exclamation-triangle"
   defp notice_icon("warning"), do: "hero-exclamation-triangle"
-  defp notice_icon("reward"), do: "hero-sparkles"
+  defp notice_icon("reward"), do: "hero-star"
   defp notice_icon(_), do: "hero-information-circle"
 
   @doc "Local degraded state when a service can't be reached; « Try again » mounts the page again."
@@ -223,7 +223,7 @@ defmodule MysticWeb.CoreComponents do
 
   @doc "Empty state with an icon, a title, a short text and actions."
   attr :id, :string, default: nil
-  attr :icon, :string, default: "hero-sparkles"
+  attr :icon, :string, default: "hero-inbox"
   attr :title, :string, required: true
   slot :inner_block
   slot :actions
@@ -257,7 +257,8 @@ defmodule MysticWeb.CoreComponents do
     JS.show(js,
       to: selector,
       time: 200,
-      transition: {"transition-all ease-out duration-200", "opacity-0", "opacity-100"}
+      transition:
+        {"transition-[opacity,transform] ease-out duration-200", "opacity-0", "opacity-100"}
     )
   end
 
@@ -265,7 +266,8 @@ defmodule MysticWeb.CoreComponents do
     JS.hide(js,
       to: selector,
       time: 150,
-      transition: {"transition-all ease-in duration-150", "opacity-100", "opacity-0"}
+      transition:
+        {"transition-[opacity,transform] ease-in duration-150", "opacity-100", "opacity-0"}
     )
   end
 

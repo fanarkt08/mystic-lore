@@ -126,7 +126,7 @@ defmodule MysticWeb.SessionController do
     # the welcome tour greets a first login itself
     if to == ~p"/welcome",
       do: redirect(conn, to: to),
-      else: conn |> put_flash(:info, gettext("Welcome back!")) |> redirect(to: to)
+      else: conn |> put_flash(:info, gettext("You're logged in.")) |> redirect(to: to)
   end
 
   # Deletion due (in progress): the password was right, but the account can no longer be used.

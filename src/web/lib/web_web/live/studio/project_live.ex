@@ -1918,7 +1918,7 @@ defmodule MysticWeb.Studio.ProjectLive do
               phx-value-kind="outline"
               id="ai-outline"
             >
-              <.icon name="hero-sparkles" /> {gettext("Suggest an outline (%{n} credits)",
+              {gettext("Suggest an outline (%{n} credits)",
                 n: ai["costs"]["outline"]
               )}
             </.button>
@@ -1929,7 +1929,7 @@ defmodule MysticWeb.Studio.ProjectLive do
               phx-value-lesson_id={@lesson["id"]}
               id="ai-draft"
             >
-              <.icon name="hero-sparkles" /> {gettext("Draft this lesson (%{n} credits)",
+              {gettext("Draft this lesson (%{n} credits)",
                 n: ai["costs"]["lesson_draft"]
               )}
             </.button>

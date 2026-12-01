@@ -117,7 +117,7 @@ defmodule MysticWeb.LearnLiveTest do
     refute has_element?(view, "#xp-awarded")
 
     view |> form("#quiz-form", %{answer: "1"}) |> render_submit()
-    assert has_element?(view, "#result", "Well done!")
+    assert has_element?(view, "#result", "Well done.")
     assert has_element?(view, "#xp-awarded", "+20 XP")
 
     assert_received {:api,

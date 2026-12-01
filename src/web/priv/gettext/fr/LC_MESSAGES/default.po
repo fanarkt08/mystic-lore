@@ -66,14 +66,14 @@ msgstr "%{done} leçons sur %{total}"
 msgid "%{into} / %{per} XP to level %{next}"
 msgstr "%{into} / %{per} XP vers le niveau %{next}"
 
-#: lib/web_web/components/mystic_components.ex:191
+#: lib/web_web/components/mystic_components.ex:206
 #, elixir-autogen, elixir-format
 msgid "%{total} XP earned over the last 7 days."
 msgstr "%{total} XP gagnés ces 7 derniers jours."
 
 #: lib/web_web/components/studio_components.ex:534
 #: lib/web_web/live/adventure_live/show.ex:164
-#: lib/web_web/live/learn_live.ex:467
+#: lib/web_web/live/learn_live.ex:468
 #, elixir-autogen, elixir-format
 msgid "%{xp} XP"
 msgstr "%{xp} XP"
@@ -88,7 +88,7 @@ msgstr "%{xp} XP au total"
 msgid "(opens in a new tab)"
 msgstr "(s'ouvre dans un nouvel onglet)"
 
-#: lib/web_web/live/learn_live.ex:702
+#: lib/web_web/live/learn_live.ex:703
 #: lib/web_web/offline.ex:232
 #, elixir-autogen, elixir-format
 msgid "+%{xp} XP"
@@ -131,12 +131,12 @@ msgid "Academy gate"
 msgstr "Espace membre"
 
 #: lib/web_web/live/dashboard_live.ex:381
-#: lib/web_web/live/friends_live.ex:168
+#: lib/web_web/live/friends_live.ex:180
 #, elixir-autogen, elixir-format
 msgid "Accept"
 msgstr "Accepter"
 
-#: lib/web_web/social.ex:145
+#: lib/web_web/social.ex:165
 #, elixir-autogen, elixir-format
 msgid "Accept request"
 msgstr "Accepter la demande"
@@ -150,7 +150,7 @@ msgstr "Accès"
 #: lib/web_web/components/settings_components.ex:11
 #: lib/web_web/components/settings_components.ex:423
 #: lib/web_web/live/contact_live.ex:12
-#: lib/web_web/live/legal_live.ex:370
+#: lib/web_web/live/legal_live.ex:372
 #: lib/web_web/notifications.ex:64
 #, elixir-autogen, elixir-format
 msgid "Account"
@@ -159,7 +159,7 @@ msgstr "Compte"
 #: lib/web_web/components/admin_components.ex:28
 #: lib/web_web/format.ex:268
 #: lib/web_web/live/admin/members_live.ex:155
-#: lib/web_web/live/multiplayer/lobby_live.ex:1109
+#: lib/web_web/live/multiplayer/lobby_live.ex:1119
 #, elixir-autogen, elixir-format
 msgid "Active"
 msgstr "Actif"
@@ -169,7 +169,7 @@ msgstr "Actif"
 msgid "Add classmates as friends, talk in private conversations and keep each other going. You stay in control: only friends can message you, and you can block or report anyone at any time."
 msgstr "Ajoutez d'autres membres en amis et discutez en privé. Vous gardez la main : seuls vos amis peuvent vous écrire, et vous pouvez bloquer ou signaler quelqu'un à tout moment."
 
-#: lib/web_web/social.ex:157
+#: lib/web_web/social.ex:181
 #, elixir-autogen, elixir-format
 msgid "Add friend"
 msgstr "Ajouter en ami"
@@ -220,12 +220,12 @@ msgstr "Toutes les aventures"
 msgid "All categories"
 msgstr "Toutes les catégories"
 
-#: lib/web_web/live/learn_live.ex:575
+#: lib/web_web/live/learn_live.ex:576
 #, elixir-autogen, elixir-format
 msgid "All chapters"
 msgstr "Tous les chapitres"
 
-#: lib/web_web/components/messages_components.ex:437
+#: lib/web_web/components/messages_components.ex:456
 #: lib/web_web/live/messages_live.ex:689
 #: lib/web_web/live/messages_live.ex:700
 #: lib/web_web/live/messages_live.ex:710
@@ -243,7 +243,7 @@ msgstr "Tous les niveaux"
 msgid "Already a member?"
 msgstr "Déjà membre ?"
 
-#: lib/web_web/live/learn_live.ex:705
+#: lib/web_web/live/learn_live.ex:706
 #: lib/web_web/offline.ex:233
 #, elixir-autogen, elixir-format
 msgid "Already completed — XP granted once."
@@ -296,11 +296,11 @@ msgstr "Retour à l'abonnement"
 msgid "Back to the academy"
 msgstr "Retour à l'académie"
 
-#: lib/web_web/live/learn_live.ex:410
-#: lib/web_web/live/learn_live.ex:428
-#: lib/web_web/live/learn_live.ex:447
-#: lib/web_web/live/learn_live.ex:462
-#: lib/web_web/live/learn_live.ex:570
+#: lib/web_web/live/learn_live.ex:411
+#: lib/web_web/live/learn_live.ex:429
+#: lib/web_web/live/learn_live.ex:448
+#: lib/web_web/live/learn_live.ex:463
+#: lib/web_web/live/learn_live.ex:571
 #, elixir-autogen, elixir-format
 msgid "Back to the adventure"
 msgstr "Retour à l'aventure"
@@ -320,23 +320,23 @@ msgstr "Débutant"
 msgid "Bio"
 msgstr "Bio"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:902
-#: lib/web_web/social.ex:168
+#: lib/web_web/live/multiplayer/lobby_live.ex:905
+#: lib/web_web/social.ex:192
 #, elixir-autogen, elixir-format
 msgid "Block"
 msgstr "Bloquer"
 
-#: lib/web_web/social.ex:166
+#: lib/web_web/social.ex:190
 #, elixir-autogen, elixir-format
 msgid "Block this member? This also removes your friendship and requests."
 msgstr "Bloquer ce membre ? Votre amitié et vos demandes seront aussi supprimées."
 
-#: lib/web_web/live/member_live.ex:127
+#: lib/web_web/live/member_live.ex:135
 #, elixir-autogen, elixir-format
 msgid "Blocked"
 msgstr "Bloqué"
 
-#: lib/web_web/live/friends_live.ex:216
+#: lib/web_web/live/friends_live.ex:228
 #, elixir-autogen, elixir-format
 msgid "Blocked members"
 msgstr "Membres bloqués"
@@ -348,7 +348,7 @@ msgstr "Blocage et signalement"
 
 #: lib/web_web/live/adventure_live/show.ex:76
 #: lib/web_web/live/community/show_live.ex:395
-#: lib/web_web/live/multiplayer/lobby_live.ex:496
+#: lib/web_web/live/multiplayer/lobby_live.ex:499
 #, elixir-autogen, elixir-format
 msgid "Breadcrumb"
 msgstr "Fil d'Ariane"
@@ -368,7 +368,7 @@ msgstr "Puis-je résilier mon abonnement ?"
 
 #: lib/web_web/components/community_components.ex:296
 #: lib/web_web/components/community_components.ex:337
-#: lib/web_web/components/messages_components.ex:497
+#: lib/web_web/components/messages_components.ex:521
 #: lib/web_web/components/security_components.ex:133
 #: lib/web_web/components/studio_components.ex:473
 #: lib/web_web/live/account/sanctions_live.ex:128
@@ -376,7 +376,7 @@ msgstr "Puis-je résilier mon abonnement ?"
 #: lib/web_web/live/community/show_live.ex:590
 #: lib/web_web/live/local_checkout_live.ex:193
 #: lib/web_web/live/studio/project_live.ex:2031
-#: lib/web_web/social.ex:228
+#: lib/web_web/social.ex:252
 #, elixir-autogen, elixir-format
 msgid "Cancel"
 msgstr "Annuler"
@@ -391,8 +391,8 @@ msgstr "Résilier en fin de période"
 msgid "Cancel at the end of the current period?"
 msgstr "Résilier à la fin de la période en cours ?"
 
-#: lib/web_web/live/friends_live.ex:189
-#: lib/web_web/social.ex:149
+#: lib/web_web/live/friends_live.ex:201
+#: lib/web_web/social.ex:169
 #, elixir-autogen, elixir-format
 msgid "Cancel request"
 msgstr "Annuler la demande"
@@ -432,24 +432,24 @@ msgid "Changing it signs out your other sessions."
 msgstr "Le modifier déconnecte vos autres sessions."
 
 #: lib/web_web/live/adventure_live/show.ex:132
-#: lib/web_web/live/learn_live.ex:596
+#: lib/web_web/live/learn_live.ex:597
 #, elixir-autogen, elixir-format
 msgid "Chapter %{n}"
 msgstr "Chapitre %{n}"
 
 #: lib/web_web/live/adventure_live/show.ex:128
-#: lib/web_web/live/learn_live.ex:591
+#: lib/web_web/live/learn_live.ex:592
 #, elixir-autogen, elixir-format
 msgid "Chapters"
 msgstr "Chapitres"
 
-#: lib/web_web/live/learn_live.ex:593
+#: lib/web_web/live/learn_live.ex:594
 #, elixir-autogen, elixir-format
 msgid "Chapters can't be loaded right now."
 msgstr "Les chapitres ne peuvent pas être chargés pour le moment."
 
 #: lib/web_web/components/lesson_formats.ex:174
-#: lib/web_web/live/learn_live.ex:633
+#: lib/web_web/live/learn_live.ex:634
 #, elixir-autogen, elixir-format
 msgid "Check"
 msgstr "Vérifier"
@@ -469,7 +469,7 @@ msgid "Check your email"
 msgstr "Vérifiez vos e-mails"
 
 #: lib/web_web/components/security_components.ex:129
-#: lib/web_web/live/learn_live.ex:632
+#: lib/web_web/live/learn_live.ex:633
 #, elixir-autogen, elixir-format
 msgid "Checking…"
 msgstr "Vérification…"
@@ -480,7 +480,7 @@ msgstr "Vérification…"
 msgid "Checkout canceled"
 msgstr "Paiement annulé"
 
-#: lib/web_web/components/mystic_components.ex:388
+#: lib/web_web/components/mystic_components.ex:403
 #, elixir-autogen, elixir-format
 msgid "Checkout is simulated on this server: no card is requested and nothing is charged. Your plan still changes only after the (simulated) payment confirmation."
 msgstr "Le paiement est simulé sur ce serveur : aucune carte n'est demandée et rien n'est débité. Votre formule ne change qu'après la confirmation (simulée) du paiement."
@@ -502,7 +502,7 @@ msgid "Choose an adventure"
 msgstr "Choisissez une aventure"
 
 #: lib/web_web/live/learn_live.ex:122
-#: lib/web_web/offline.ex:431
+#: lib/web_web/offline.ex:433
 #, elixir-autogen, elixir-format
 msgid "Choose an answer first."
 msgstr "Choisissez d'abord une réponse."
@@ -535,12 +535,12 @@ msgstr "Effacer les filtres"
 msgid "Coding"
 msgstr "Programmation"
 
-#: lib/web_web/live/learn_live.ex:645
+#: lib/web_web/live/learn_live.ex:646
 #, elixir-autogen, elixir-format
 msgid "Coding exercise"
 msgstr "Exercice de programmation"
 
-#: lib/web_web/live/friends_live.ex:102
+#: lib/web_web/live/friends_live.ex:113
 #, elixir-autogen, elixir-format
 msgid "Companions"
 msgstr "Compagnons"
@@ -561,8 +561,8 @@ msgid "Complete lessons to earn XP, grow your level and keep your streak alive."
 msgstr "Chaque leçon terminée rapporte de l'XP. Votre niveau monte, et votre série continue si vous revenez le lendemain."
 
 #: lib/web_web/live/adventure_live/show.ex:170
-#: lib/web_web/live/learn_live.ex:470
-#: lib/web_web/live/learn_live.ex:617
+#: lib/web_web/live/learn_live.ex:471
+#: lib/web_web/live/learn_live.ex:618
 #, elixir-autogen, elixir-format
 msgid "Completed"
 msgstr "Terminée"
@@ -640,7 +640,7 @@ msgstr "Aventure en cours"
 msgid "Current password"
 msgstr "Mot de passe actuel"
 
-#: lib/web_web/components/mystic_components.ex:325
+#: lib/web_web/components/mystic_components.ex:340
 #: lib/web_web/live/membership_live.ex:150
 #, elixir-autogen, elixir-format
 msgid "Current plan"
@@ -658,16 +658,16 @@ msgstr "Démo : paiement simulé, aucun argent réel"
 msgid "Dashboard"
 msgstr "Tableau de bord"
 
-#: lib/web_web/components/mystic_components.ex:197
+#: lib/web_web/components/mystic_components.ex:212
 #, elixir-autogen, elixir-format
 msgid "Day"
 msgstr "Jour"
 
 #: lib/web_web/live/dashboard_live.ex:383
-#: lib/web_web/live/friends_live.ex:169
+#: lib/web_web/live/friends_live.ex:181
 #: lib/web_web/live/multiplayer/index_live.ex:193
-#: lib/web_web/live/multiplayer/lobby_live.ex:596
-#: lib/web_web/live/multiplayer/lobby_live.ex:981
+#: lib/web_web/live/multiplayer/lobby_live.ex:599
+#: lib/web_web/live/multiplayer/lobby_live.ex:984
 #, elixir-autogen, elixir-format
 msgid "Decline"
 msgstr "Refuser"
@@ -678,7 +678,7 @@ msgstr "Refuser"
 msgid "Demo checkout"
 msgstr "Paiement de démonstration"
 
-#: lib/web_web/components/mystic_components.ex:386
+#: lib/web_web/components/mystic_components.ex:401
 #, elixir-autogen, elixir-format
 msgid "Demo payment mode — no real money"
 msgstr "Paiement de démonstration : aucun argent réel"
@@ -689,7 +689,7 @@ msgid "Demo project — all members, adventures and payments are fictional."
 msgstr "Projet de formation : les comptes et les contenus sont des exemples."
 
 #: lib/web_web/components/community_components.ex:292
-#: lib/web_web/social.ex:223
+#: lib/web_web/social.ex:247
 #, elixir-autogen, elixir-format
 msgid "Details (optional)"
 msgstr "Détails (facultatif)"
@@ -734,7 +734,7 @@ msgstr "Nom affiché (facultatif)"
 msgid "Do I have to pay?"
 msgstr "Faut-il payer ?"
 
-#: lib/web_web/live/learn_live.ex:671
+#: lib/web_web/live/learn_live.ex:672
 #, elixir-autogen, elixir-format
 msgid "Draft saved."
 msgstr "Brouillon enregistré."
@@ -760,7 +760,7 @@ msgstr "Chaque leçon rapporte son XP une seule fois, la première fois que vous
 msgid "Each lesson grants its XP once. Replaying is welcome, it just never inflates your total."
 msgstr "Chaque leçon rapporte son XP une seule fois. Vous pouvez la refaire, mais votre total ne change plus."
 
-#: lib/web_web/live/member_live.ex:136
+#: lib/web_web/live/member_live.ex:144
 #, elixir-autogen, elixir-format
 msgid "Edit my profile"
 msgstr "Modifier mon profil"
@@ -846,25 +846,25 @@ msgstr "Filtrez par sujet, difficulté ou durée. Les aventures gratuites sont o
 msgid "Find an adventure"
 msgstr "Trouver une aventure"
 
-#: lib/web_web/live/friends_live.ex:103
+#: lib/web_web/live/friends_live.ex:114
 #, elixir-autogen, elixir-format
 msgid "Find classmates, answer requests and keep your circle safe."
 msgstr "Trouvez des camarades, répondez aux demandes et gardez votre cercle sûr."
 
-#: lib/web_web/components/messages_components.ex:454
+#: lib/web_web/components/messages_components.ex:473
 #: lib/web_web/live/dashboard_live.ex:367
-#: lib/web_web/live/multiplayer/lobby_live.ex:1001
+#: lib/web_web/live/multiplayer/lobby_live.ex:1004
 #, elixir-autogen, elixir-format
 msgid "Find friends"
 msgstr "Trouver des amis"
 
-#: lib/web_web/live/friends_live.ex:114
+#: lib/web_web/live/friends_live.ex:125
 #, elixir-autogen, elixir-format
 msgid "Find members"
 msgstr "Trouver des membres"
 
 #: lib/web_web/components/mystic_components.ex:86
-#: lib/web_web/components/mystic_components.ex:353
+#: lib/web_web/components/mystic_components.ex:368
 #: lib/web_web/live/admin/billing_live.ex:119
 #: lib/web_web/live/adventure_live/index.ex:112
 #: lib/web_web/live/dashboard_live.ex:105
@@ -884,7 +884,7 @@ msgstr "Les aventures gratuites sont toujours ouvertes. Premium débloque tous l
 msgid "Free adventures are open to every member. No card needed."
 msgstr "Les aventures gratuites sont ouvertes à tous les membres, sans carte bancaire."
 
-#: lib/web_web/live/member_live.ex:124
+#: lib/web_web/live/member_live.ex:132
 #, elixir-autogen, elixir-format
 msgid "Friend"
 msgstr "Ami"
@@ -933,13 +933,13 @@ msgstr "Des demandes d'amis que vous acceptez ou refusez"
 #: lib/web_web/components/profile_components.ex:69
 #: lib/web_web/help.ex:192
 #: lib/web_web/live/friends_live.ex:12
-#: lib/web_web/live/friends_live.ex:102
-#: lib/web_web/live/member_live.ex:114
+#: lib/web_web/live/friends_live.ex:113
+#: lib/web_web/live/member_live.ex:122
 #, elixir-autogen, elixir-format
 msgid "Friends"
 msgstr "Amis"
 
-#: lib/web_web/live/member_live.ex:144
+#: lib/web_web/live/member_live.ex:152
 #, elixir-autogen, elixir-format
 msgid "Friendship actions are unavailable right now."
 msgstr "Les actions d'amitié sont indisponibles pour le moment."
@@ -967,12 +967,12 @@ msgstr "Aller à mon tableau de bord"
 
 #: lib/web_web/components/admin_components.ex:62
 #: lib/web_web/components/community_components.ex:280
-#: lib/web_web/social.ex:210
+#: lib/web_web/social.ex:234
 #, elixir-autogen, elixir-format
 msgid "Harassment"
 msgstr "Harcèlement"
 
-#: lib/web_web/live/learn_live.ex:648
+#: lib/web_web/live/learn_live.ex:649
 #: lib/web_web/live/studio/project_live.ex:1450
 #, elixir-autogen, elixir-format
 msgid "Hints"
@@ -1001,7 +1001,7 @@ msgstr "Si cette adresse correspond à un compte non confirmé, un nouveau lien 
 
 #: lib/web_web/components/admin_components.ex:64
 #: lib/web_web/components/community_components.ex:281
-#: lib/web_web/social.ex:212
+#: lib/web_web/social.ex:236
 #, elixir-autogen, elixir-format
 msgid "Inappropriate content"
 msgstr "Contenu inapproprié"
@@ -1011,7 +1011,7 @@ msgstr "Contenu inapproprié"
 msgid "Included for every member."
 msgstr "Inclus pour tous les membres."
 
-#: lib/web_web/live/learn_live.ex:664
+#: lib/web_web/live/learn_live.ex:665
 #, elixir-autogen, elixir-format
 msgid "Indent with 4 spaces. Your draft is saved automatically while you type."
 msgstr "Indentez avec 4 espaces. Votre brouillon est enregistré automatiquement pendant la saisie."
@@ -1048,7 +1048,7 @@ msgstr "C'est un projet de formation : les comptes, les aventures et les paieme
 
 #: lib/web_web/components/layouts.ex:475
 #: lib/web_web/live/multiplayer/index_live.ex:185
-#: lib/web_web/live/multiplayer/lobby_live.ex:585
+#: lib/web_web/live/multiplayer/lobby_live.ex:588
 #, elixir-autogen, elixir-format
 msgid "Join"
 msgstr "Rejoindre"
@@ -1088,7 +1088,7 @@ msgstr "Apprendre entre amis"
 msgid "Lesson"
 msgstr "Leçon"
 
-#: lib/web_web/live/learn_live.ex:546
+#: lib/web_web/live/learn_live.ex:547
 #, elixir-autogen, elixir-format
 msgid "Lesson navigation"
 msgstr "Navigation entre les leçons"
@@ -1164,7 +1164,7 @@ msgid "Manage membership"
 msgstr "Gérer l'abonnement"
 
 #: lib/web_web/components/lesson_formats.ex:98
-#: lib/web_web/live/learn_live.ex:485
+#: lib/web_web/live/learn_live.ex:486
 #, elixir-autogen, elixir-format
 msgid "Mark complete"
 msgstr "Marquer comme terminée"
@@ -1186,7 +1186,7 @@ msgstr "Membre"
 msgid "Member blocked. You won't receive their requests or messages anymore."
 msgstr "Membre bloqué. Vous ne recevrez plus ses demandes ni ses messages."
 
-#: lib/web_web/live/friends_live.ex:131
+#: lib/web_web/live/friends_live.ex:142
 #, elixir-autogen, elixir-format
 msgid "Member search is unavailable right now."
 msgstr "La recherche de membres est indisponible pour le moment."
@@ -1208,7 +1208,7 @@ msgstr "Membre débloqué."
 #: lib/web_web/help.ex:147
 #: lib/web_web/help.ex:156
 #: lib/web_web/live/dashboard_live.ex:338
-#: lib/web_web/live/legal_live.ex:389
+#: lib/web_web/live/legal_live.ex:391
 #: lib/web_web/live/membership_live.ex:17
 #: lib/web_web/live/membership_live.ex:143
 #, elixir-autogen, elixir-format
@@ -1218,8 +1218,8 @@ msgstr "Abonnement"
 #: lib/web_web/live/admin/support_live.ex:346
 #: lib/web_web/live/community/form_live.ex:157
 #: lib/web_web/live/contact_live.ex:231
-#: lib/web_web/live/multiplayer/lobby_live.ex:937
-#: lib/web_web/social.ex:132
+#: lib/web_web/live/multiplayer/lobby_live.ex:940
+#: lib/web_web/social.ex:152
 #, elixir-autogen, elixir-format
 msgid "Message"
 msgstr "Écrire"
@@ -1263,12 +1263,12 @@ msgstr "Plus"
 
 #: lib/web_web/components/settings_components.ex:1143
 #: lib/web_web/components/settings_components.ex:1152
-#: lib/web_web/live/friends_live.ex:199
+#: lib/web_web/live/friends_live.ex:211
 #, elixir-autogen, elixir-format
 msgid "My friends"
 msgstr "Mes amis"
 
-#: lib/web_web/live/learn_live.ex:526
+#: lib/web_web/live/learn_live.ex:527
 #, elixir-autogen, elixir-format
 msgid "My notes"
 msgstr "Mes notes"
@@ -1309,7 +1309,7 @@ msgstr "Plus récentes"
 msgid "Next"
 msgstr "Suivant"
 
-#: lib/web_web/live/learn_live.ex:562
+#: lib/web_web/live/learn_live.ex:563
 #, elixir-autogen, elixir-format
 msgid "Next lesson"
 msgstr "Leçon suivante"
@@ -1339,7 +1339,7 @@ msgstr "Aucune conversation pour l'instant."
 msgid "No email after a few minutes? Check your spam folder or ask for a new link."
 msgstr "Pas d'e-mail après quelques minutes ? Vérifiez vos spams ou demandez un nouveau lien."
 
-#: lib/web_web/live/friends_live.ex:202
+#: lib/web_web/live/friends_live.ex:214
 #, elixir-autogen, elixir-format
 msgid "No friends yet — search for members above to send a request."
 msgstr "Pas encore d'amis. Cherchez des membres ci-dessus pour leur envoyer une demande."
@@ -1349,7 +1349,7 @@ msgstr "Pas encore d'amis. Cherchez des membres ci-dessus pour leur envoyer une 
 msgid "No invoices yet."
 msgstr "Aucune facture pour l'instant."
 
-#: lib/web_web/live/friends_live.ex:133
+#: lib/web_web/live/friends_live.ex:144
 #, elixir-autogen, elixir-format
 msgid "No member matches “%{q}”."
 msgstr "Aucun membre ne correspond à « %{q} »."
@@ -1361,8 +1361,8 @@ msgstr "Aucun message"
 
 #: lib/web_web/live/messages_live.ex:786
 #, elixir-autogen, elixir-format
-msgid "No message yet. Say hello!"
-msgstr "Aucun message pour l'instant. Dites bonjour !"
+msgid "No messages yet. Write the first one."
+msgstr "Aucun message pour l'instant. Écrivez le premier."
 
 #: lib/web_web/live/checkout_result_live.ex:73
 #, elixir-autogen, elixir-format
@@ -1370,12 +1370,12 @@ msgid "No payment was made and your plan hasn't changed."
 msgstr "Aucun paiement n'a été effectué et votre formule n'a pas changé."
 
 #: lib/web_web/live/dashboard_live.ex:366
-#: lib/web_web/live/friends_live.ex:158
+#: lib/web_web/live/friends_live.ex:170
 #, elixir-autogen, elixir-format
 msgid "No pending requests."
 msgstr "Aucune demande en attente."
 
-#: lib/web_web/live/learn_live.ex:726
+#: lib/web_web/live/learn_live.ex:727
 #, elixir-autogen, elixir-format
 msgid "No plant was watered."
 msgstr "Aucune plante n'a été arrosée."
@@ -1385,7 +1385,7 @@ msgstr "Aucune plante n'a été arrosée."
 msgid "No prerequisites — curiosity is enough."
 msgstr "Aucun prérequis, la curiosité suffit."
 
-#: lib/web_web/live/friends_live.ex:180
+#: lib/web_web/live/friends_live.ex:192
 #, elixir-autogen, elixir-format
 msgid "No request waiting for an answer."
 msgstr "Aucune demande en attente de réponse."
@@ -1411,13 +1411,13 @@ msgstr "Non. Les aventures gratuites sont ouvertes à tous les membres. Les aven
 msgid "Not a demo checkout"
 msgstr "Pas un paiement de démonstration"
 
-#: lib/web_web/live/learn_live.ex:694
+#: lib/web_web/live/learn_live.ex:695
 #: lib/web_web/offline.ex:226
 #, elixir-autogen, elixir-format
 msgid "Not quite — try again"
 msgstr "Pas tout à fait, réessayez"
 
-#: lib/web_web/live/learn_live.ex:538
+#: lib/web_web/live/learn_live.ex:539
 #, elixir-autogen, elixir-format
 msgid "Notes saved."
 msgstr "Notes enregistrées."
@@ -1457,7 +1457,7 @@ msgstr "Ouverture du paiement…"
 #: lib/web_web/components/admin_components.ex:65
 #: lib/web_web/components/community_components.ex:282
 #: lib/web_web/live/contact_live.ex:16
-#: lib/web_web/social.ex:213
+#: lib/web_web/social.ex:237
 #, elixir-autogen, elixir-format
 msgid "Other"
 msgstr "Autre"
@@ -1532,7 +1532,7 @@ msgstr "État du paiement"
 msgid "Payments are not configured on this server."
 msgstr "Les paiements ne sont pas configurés sur ce serveur."
 
-#: lib/web_web/components/mystic_components.ex:396
+#: lib/web_web/components/mystic_components.ex:411
 #, elixir-autogen, elixir-format
 msgid "Payments not configured"
 msgstr "Paiements non configurés"
@@ -1572,7 +1572,7 @@ msgstr "Formule"
 msgid "Plans can't be loaded right now."
 msgstr "Les formules ne peuvent pas être chargées pour le moment."
 
-#: lib/web_web/live/learn_live.ex:732
+#: lib/web_web/live/learn_live.ex:733
 #, elixir-autogen, elixir-format
 msgid "Plant %{n}"
 msgstr "Plante %{n}"
@@ -1601,7 +1601,7 @@ msgid "Practice that answers back"
 msgstr "Des exercices corrigés tout de suite"
 
 #: lib/web_web/components/mystic_components.ex:85
-#: lib/web_web/components/mystic_components.ex:354
+#: lib/web_web/components/mystic_components.ex:369
 #: lib/web_web/live/admin/billing_live.ex:117
 #: lib/web_web/live/adventure_live/index.ex:112
 #: lib/web_web/live/checkout_result_live.ex:53
@@ -1632,7 +1632,7 @@ msgstr "Aventure premium"
 msgid "Previous"
 msgstr "Précédent"
 
-#: lib/web_web/live/learn_live.ex:554
+#: lib/web_web/live/learn_live.ex:555
 #, elixir-autogen, elixir-format
 msgid "Previous lesson"
 msgstr "Leçon précédente"
@@ -1647,7 +1647,7 @@ msgstr "Prix"
 msgid "Private conversations with your friends."
 msgstr "Conversations privées avec vos amis."
 
-#: lib/web_web/live/learn_live.ex:533
+#: lib/web_web/live/learn_live.ex:534
 #, elixir-autogen, elixir-format
 msgid "Private notes for this lesson (only you can see them)"
 msgstr "Notes privées pour cette leçon (visibles par vous seul)"
@@ -1721,7 +1721,7 @@ msgstr "Des messages en direct entre amis"
 #: lib/web_web/live/admin/reports_live.ex:287
 #: lib/web_web/live/admin/reports_live.ex:325
 #: lib/web_web/live/admin/reports_live.ex:335
-#: lib/web_web/social.ex:208
+#: lib/web_web/social.ex:232
 #, elixir-autogen, elixir-format
 msgid "Reason"
 msgstr "Motif"
@@ -1743,12 +1743,12 @@ msgstr "Les recommandations ne peuvent pas être chargées pour le moment."
 msgid "Recommended for you"
 msgstr "Recommandé pour vous"
 
-#: lib/web_web/social.ex:141
+#: lib/web_web/social.ex:161
 #, elixir-autogen, elixir-format
 msgid "Remove friend"
 msgstr "Retirer des amis"
 
-#: lib/web_web/social.ex:139
+#: lib/web_web/social.ex:159
 #, elixir-autogen, elixir-format
 msgid "Remove this friend?"
 msgstr "Retirer cet ami ?"
@@ -1761,36 +1761,36 @@ msgstr "Renouvellement le %{date}."
 
 #: lib/web_web/components/messages_components.ex:178
 #: lib/web_web/live/community/show_live.ex:719
-#: lib/web_web/live/multiplayer/lobby_live.ex:891
-#: lib/web_web/social.ex:176
+#: lib/web_web/live/multiplayer/lobby_live.ex:894
+#: lib/web_web/social.ex:200
 #, elixir-autogen, elixir-format
 msgid "Report"
 msgstr "Signaler"
 
-#: lib/web_web/social.ex:197
+#: lib/web_web/social.ex:221
 #, elixir-autogen, elixir-format
 msgid "Report %{name}"
 msgstr "Signaler %{name}"
 
 #: lib/web_web/live/community/show_live.ex:279
-#: lib/web_web/live/multiplayer/lobby_live.ex:321
+#: lib/web_web/live/multiplayer/lobby_live.ex:324
 #: lib/web_web/social.ex:72
 #: lib/web_web/social.ex:87
 #, elixir-autogen, elixir-format
 msgid "Report sent. Thank you — the moderators will review it."
 msgstr "Signalement envoyé, merci. L'équipe de modération va l'examiner."
 
-#: lib/web_web/social.ex:200
+#: lib/web_web/social.ex:224
 #, elixir-autogen, elixir-format
 msgid "Reports are confidential and reviewed by the moderation team."
 msgstr "Les signalements sont confidentiels et examinés par l'équipe de modération."
 
-#: lib/web_web/live/friends_live.ex:156
+#: lib/web_web/live/friends_live.ex:168
 #, elixir-autogen, elixir-format
 msgid "Requests received"
 msgstr "Demandes reçues"
 
-#: lib/web_web/live/friends_live.ex:178
+#: lib/web_web/live/friends_live.ex:190
 #, elixir-autogen, elixir-format
 msgid "Requests sent"
 msgstr "Demandes envoyées"
@@ -1815,17 +1815,17 @@ msgstr "Reprendre l'abonnement"
 msgid "Resume the adventure"
 msgstr "Reprendre l'aventure"
 
-#: lib/web_web/live/learn_live.ex:668
+#: lib/web_web/live/learn_live.ex:669
 #, elixir-autogen, elixir-format
 msgid "Run & check"
 msgstr "Exécuter et vérifier"
 
-#: lib/web_web/live/learn_live.ex:667
+#: lib/web_web/live/learn_live.ex:668
 #, elixir-autogen, elixir-format
 msgid "Running…"
 msgstr "Exécution…"
 
-#: lib/web_web/live/learn_live.ex:536
+#: lib/web_web/live/learn_live.ex:537
 #, elixir-autogen, elixir-format
 msgid "Save notes"
 msgstr "Enregistrer les notes"
@@ -1849,7 +1849,7 @@ msgstr "Enregistrer le profil"
 #: lib/web_web/components/settings_components.ex:1205
 #: lib/web_web/live/admin/reports_live.ex:578
 #: lib/web_web/live/community/form_live.ex:166
-#: lib/web_web/live/learn_live.ex:483
+#: lib/web_web/live/learn_live.ex:484
 #: lib/web_web/live/welcome_live.ex:357
 #: lib/web_web/live/welcome_live.ex:392
 #: lib/web_web/live/welcome_live.ex:416
@@ -1871,12 +1871,12 @@ msgstr "Sciences"
 msgid "Search"
 msgstr "Rechercher"
 
-#: lib/web_web/components/mystic_components.ex:404
+#: lib/web_web/components/mystic_components.ex:419
 #, elixir-autogen, elixir-format
 msgid "Secure payments by Stripe"
 msgstr "Paiements sécurisés par Stripe"
 
-#: lib/web_web/live/learn_live.ex:425
+#: lib/web_web/live/learn_live.ex:426
 #, elixir-autogen, elixir-format
 msgid "See membership"
 msgstr "Voir l'abonnement"
@@ -1892,7 +1892,7 @@ msgid "See payment status"
 msgstr "Voir l'état du paiement"
 
 #: lib/web_web/live/messages_live.ex:905
-#: lib/web_web/live/multiplayer/lobby_live.ex:942
+#: lib/web_web/live/multiplayer/lobby_live.ex:945
 #, elixir-autogen, elixir-format
 msgid "Send"
 msgstr "Envoyer"
@@ -1904,7 +1904,7 @@ msgid "Send a new link"
 msgstr "Envoyer un nouveau lien"
 
 #: lib/web_web/components/community_components.ex:295
-#: lib/web_web/social.ex:226
+#: lib/web_web/social.ex:250
 #, elixir-autogen, elixir-format
 msgid "Send report"
 msgstr "Envoyer le signalement"
@@ -1953,7 +1953,7 @@ msgstr "Simuler un échec"
 msgid "Simulated payments are only available in demo payment mode."
 msgstr "Les paiements simulés ne sont disponibles qu'en mode de paiement démo."
 
-#: lib/web_web/components/layouts/root.html.heex:39
+#: lib/web_web/components/layouts/root.html.heex:49
 #: lib/web_web/controllers/error_html.ex:50
 #: lib/web_web/controllers/offline_html/shell.html.heex:23
 #, elixir-autogen, elixir-format
@@ -1995,7 +1995,7 @@ msgstr "Trier par"
 
 #: lib/web_web/components/admin_components.ex:63
 #: lib/web_web/components/community_components.ex:279
-#: lib/web_web/social.ex:211
+#: lib/web_web/social.ex:235
 #, elixir-autogen, elixir-format
 msgid "Spam"
 msgstr "Spam"
@@ -2027,7 +2027,7 @@ msgstr "Créer un compte"
 #: lib/web_web/live/admin/support_live.ex:267
 #: lib/web_web/live/admin/support_live.ex:281
 #: lib/web_web/live/admin/support_live.ex:398
-#: lib/web_web/live/legal_live.ex:694
+#: lib/web_web/live/legal_live.ex:696
 #: lib/web_web/live/membership_live.ex:296
 #: lib/web_web/live/membership_live.ex:308
 #: lib/web_web/live/studio/credits_live.ex:168
@@ -2067,7 +2067,7 @@ msgstr "Séries"
 msgid "Subscribe"
 msgstr "S'abonner"
 
-#: lib/web_web/components/mystic_components.ex:398
+#: lib/web_web/components/mystic_components.ex:413
 #, elixir-autogen, elixir-format
 msgid "Subscriptions can't be purchased on this server for now."
 msgstr "Les abonnements ne peuvent pas être souscrits sur ce serveur pour le moment."
@@ -2083,7 +2083,7 @@ msgstr "Passer à %{plan}"
 #: lib/web_web/controllers/auth_html/two_factor.html.heex:27
 #: lib/web_web/live/community/index_live.ex:174
 #: lib/web_web/live/community/show_live.ex:417
-#: lib/web_web/live/learn_live.ex:434
+#: lib/web_web/live/learn_live.ex:435
 #: lib/web_web/live/studio/project_live.ex:1017
 #, elixir-autogen, elixir-format
 msgid "Temporarily unavailable"
@@ -2104,7 +2104,7 @@ msgstr "Le catalogue ne peut pas être chargé pour le moment."
 msgid "The first adventures are being written"
 msgstr "Les premières aventures sont en cours d'écriture"
 
-#: lib/web_web/live/learn_live.ex:729
+#: lib/web_web/live/learn_live.ex:730
 #, elixir-autogen, elixir-format
 msgid "The grove after your spell"
 msgstr "Le bosquet après votre code"
@@ -2175,7 +2175,7 @@ msgstr "Ce n'est pas votre mot de passe actuel."
 msgid "This is your plan."
 msgstr "C'est votre formule."
 
-#: lib/web_web/live/member_live.ex:134
+#: lib/web_web/live/member_live.ex:142
 #, elixir-autogen, elixir-format
 msgid "This is your public profile."
 msgstr "Voici votre profil public."
@@ -2185,7 +2185,7 @@ msgstr "Voici votre profil public."
 msgid "This isn't possible: one of you has blocked the other."
 msgstr "Impossible : l'un de vous a bloqué l'autre."
 
-#: lib/web_web/live/learn_live.ex:420
+#: lib/web_web/live/learn_live.ex:421
 #, elixir-autogen, elixir-format
 msgid "This lesson is part of a Premium adventure"
 msgstr "Cette leçon fait partie d'une aventure Premium"
@@ -2212,7 +2212,7 @@ msgstr "Cette page imite un prestataire de paiement pour essayer tout le parcour
 msgid "This page wandered off the map"
 msgstr "Cette page s'est égarée hors de la carte"
 
-#: lib/web_web/live/member_live.ex:118
+#: lib/web_web/live/member_live.ex:126
 #, elixir-autogen, elixir-format
 msgid "This profile can't be loaded right now."
 msgstr "Ce profil ne peut pas être chargé pour le moment."
@@ -2291,7 +2291,7 @@ msgstr "Trop de tentatives d'inscription depuis votre connexion. Patientez une m
 msgid "Try another word or loosen a filter."
 msgstr "Essayez un autre mot ou assouplissez un filtre."
 
-#: lib/web_web/live/friends_live.ex:122
+#: lib/web_web/live/friends_live.ex:133
 #, elixir-autogen, elixir-format
 msgid "Type at least 2 characters."
 msgstr "Saisissez au moins 2 caractères."
@@ -2301,8 +2301,8 @@ msgstr "Saisissez au moins 2 caractères."
 msgid "Unavailable"
 msgstr "Indisponible"
 
-#: lib/web_web/live/friends_live.ex:220
-#: lib/web_web/social.ex:153
+#: lib/web_web/live/friends_live.ex:232
+#: lib/web_web/social.ex:173
 #, elixir-autogen, elixir-format
 msgid "Unblock"
 msgstr "Débloquer"
@@ -2312,7 +2312,7 @@ msgstr "Débloquer"
 msgid "Upgrade to unlock"
 msgstr "Passer à Premium pour débloquer"
 
-#: lib/web_web/live/learn_live.ex:422
+#: lib/web_web/live/learn_live.ex:423
 #, elixir-autogen, elixir-format
 msgid "Upgrade your membership to continue this adventure."
 msgstr "Passez à un abonnement supérieur pour poursuivre cette aventure."
@@ -2329,12 +2329,12 @@ msgstr "Passez à un abonnement supérieur pour débloquer tous les chapitres."
 msgid "Username"
 msgstr "Nom d'utilisateur"
 
-#: lib/web_web/live/friends_live.ex:121
+#: lib/web_web/live/friends_live.ex:132
 #, elixir-autogen, elixir-format
 msgid "Username or display name"
 msgstr "Nom d'utilisateur ou nom affiché"
 
-#: lib/web_web/components/mystic_components.ex:355
+#: lib/web_web/components/mystic_components.ex:370
 #: lib/web_web/live/admin/billing_live.ex:118
 #: lib/web_web/live/checkout_result_live.ex:52
 #: lib/web_web/live/dashboard_live.ex:104
@@ -2382,24 +2382,19 @@ msgstr "Connexion"
 
 #: lib/web_web/controllers/session_controller.ex:129
 #, elixir-autogen, elixir-format
-msgid "Welcome back!"
+msgid "You're logged in."
 msgstr "Connexion réussie."
-
-#: lib/web_web/live/dashboard_live.ex:120
-#, elixir-autogen, elixir-format
-msgid "Welcome back, %{name}"
-msgstr "Bonjour, %{name}"
 
 #: lib/web_web/live/checkout_result_live.ex:103
 #, elixir-autogen, elixir-format
 msgid "Welcome to %{plan}"
 msgstr "Bienvenue dans %{plan}"
 
-#: lib/web_web/live/learn_live.ex:694
+#: lib/web_web/live/learn_live.ex:695
 #: lib/web_web/offline.ex:225
 #, elixir-autogen, elixir-format
-msgid "Well done!"
-msgstr "Bien joué !"
+msgid "Well done."
+msgstr "Bien joué."
 
 #: lib/web_web/live/adventure_live/show.ex:185
 #, elixir-autogen, elixir-format
@@ -2411,7 +2406,7 @@ msgstr "Ce que vous allez apprendre"
 msgid "Who can message me?"
 msgstr "Qui peut m'écrire ?"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:254
+#: lib/web_web/live/multiplayer/lobby_live.ex:257
 #, elixir-autogen, elixir-format
 msgid "Write a message first."
 msgstr "Écrivez d'abord un message."
@@ -2431,7 +2426,7 @@ msgstr "Vous écrivez quelques lignes dans un petit langage limité, par exemple
 msgid "Write the spell"
 msgstr "Écrire le code"
 
-#: lib/web_web/components/mystic_components.ex:198
+#: lib/web_web/components/mystic_components.ex:213
 #: lib/web_web/components/profile_components.ex:180
 #, elixir-autogen, elixir-format
 msgid "XP"
@@ -2442,7 +2437,7 @@ msgstr "XP"
 msgid "XP can't be loaded right now."
 msgstr "L'XP ne peut pas être chargée pour le moment."
 
-#: lib/web_web/components/mystic_components.ex:194
+#: lib/web_web/components/mystic_components.ex:209
 #, elixir-autogen, elixir-format
 msgid "XP earned per day"
 msgstr "XP gagnée par jour"
@@ -2489,8 +2484,8 @@ msgstr "Vous êtes déjà amis."
 
 #: lib/web_web/social.ex:17
 #, elixir-autogen, elixir-format
-msgid "You are now friends!"
-msgstr "Vous êtes maintenant amis !"
+msgid "You are now friends."
+msgstr "Vous êtes maintenant amis."
 
 #: lib/web_web/api.ex:76
 #, elixir-autogen, elixir-format
@@ -2522,15 +2517,15 @@ msgstr "Vous n'avez pas l'autorisation de faire cela."
 msgid "You have been logged out."
 msgstr "Vous avez été déconnecté."
 
-#: lib/web_web/components/mystic_components.ex:406
+#: lib/web_web/components/mystic_components.ex:421
 #, elixir-autogen, elixir-format
 msgid "You will be redirected to Stripe to pay. Card details never reach MysticLore."
 msgstr "Vous serez redirigé vers Stripe pour payer. Les données de carte ne transitent jamais par MysticLore."
 
 #: lib/web_web/live/adventure_live/show.ex:32
 #, elixir-autogen, elixir-format
-msgid "You're enrolled!"
-msgstr "Vous êtes inscrit !"
+msgid "You're enrolled."
+msgstr "Vous êtes inscrit."
 
 #: lib/web_web/live/membership_live.ex:178
 #, elixir-autogen, elixir-format
@@ -2539,7 +2534,7 @@ msgstr "Vous avez la formule gratuite : toutes les aventures gratuites vous son
 
 #: lib/web_web/live/dashboard_live.ex:414
 #, elixir-autogen, elixir-format
-msgid "You've explored everything we would suggest. Impressive!"
+msgid "You've already started every adventure we would suggest."
 msgstr "Vous avez déjà commencé toutes les aventures que nous pourrions vous proposer."
 
 #: lib/web_web/live/account/sanctions_live.ex:68
@@ -2574,14 +2569,14 @@ msgstr "Vos premières aventures"
 msgid "Your first chapter is waiting"
 msgstr "Envie d'essayer ?"
 
-#: lib/web_web/components/messages_components.ex:449
-#: lib/web_web/live/friends_live.ex:151
-#: lib/web_web/live/multiplayer/lobby_live.ex:997
+#: lib/web_web/components/messages_components.ex:468
+#: lib/web_web/live/friends_live.ex:163
+#: lib/web_web/live/multiplayer/lobby_live.ex:1000
 #, elixir-autogen, elixir-format
 msgid "Your friends can't be loaded right now."
 msgstr "Vos amis ne peuvent pas être chargés pour le moment."
 
-#: lib/web_web/live/dashboard_live.ex:119
+#: lib/web_web/live/dashboard_live.ex:120
 #, elixir-autogen, elixir-format
 msgid "Your journal"
 msgstr "Votre journal"
@@ -2636,7 +2631,7 @@ msgstr "Votre progression ne peut pas être chargée pour le moment."
 msgid "Your session has expired. Please log in again."
 msgstr "Votre session a expiré. Reconnectez-vous."
 
-#: lib/web_web/live/learn_live.ex:663
+#: lib/web_web/live/learn_live.ex:664
 #, elixir-autogen, elixir-format
 msgid "Your spell"
 msgstr "Votre code"
@@ -2691,7 +2686,7 @@ msgstr "une grande bibliothèque ancienne éclairée aux bougies"
 msgid "an enchanted forest"
 msgstr "un sentier dans une forêt aux champignons lumineux"
 
-#: lib/web_web/live/learn_live.ex:733
+#: lib/web_web/live/learn_live.ex:734
 #, elixir-autogen, elixir-format
 msgid "dry"
 msgstr "sèche"
@@ -2706,7 +2701,7 @@ msgstr "carte d'exemple, rien à saisir"
 msgid "pending friend requests"
 msgstr "demandes d'amis en attente"
 
-#: lib/web_web/components/mystic_components.ex:332
+#: lib/web_web/components/mystic_components.ex:347
 #: lib/web_web/live/local_checkout_live.ex:163
 #, elixir-autogen, elixir-format
 msgid "per month"
@@ -2723,12 +2718,12 @@ msgstr "le château de l'académie sur une falaise, la nuit"
 msgid "unread messages"
 msgstr "messages non lus"
 
-#: lib/web_web/live/learn_live.ex:733
+#: lib/web_web/live/learn_live.ex:734
 #, elixir-autogen, elixir-format
 msgid "watered"
 msgstr "arrosée"
 
-#: lib/web_web/live/learn_live.ex:727
+#: lib/web_web/live/learn_live.ex:728
 #, elixir-autogen, elixir-format
 msgid "watered %{plants}"
 msgstr "arrosées : %{plants}"
@@ -2867,7 +2862,7 @@ msgstr "%{a} se trouve quelque part avant %{b}."
 msgid "%{browser} on %{os}"
 msgstr "%{browser} sur %{os}"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:637
+#: lib/web_web/live/multiplayer/lobby_live.ex:640
 #, elixir-autogen, elixir-format
 msgid "%{count} attempt left"
 msgid_plural "%{count} attempts left"
@@ -2891,7 +2886,7 @@ msgstr[1] "%{count} membres ont trouvé cela utile"
 #: lib/web_web/components/multiplayer_components.ex:175
 #: lib/web_web/live/multiplayer/index_live.ex:172
 #: lib/web_web/live/multiplayer/join_live.ex:105
-#: lib/web_web/live/multiplayer/lobby_live.ex:568
+#: lib/web_web/live/multiplayer/lobby_live.ex:571
 #, elixir-autogen, elixir-format
 msgid "%{count} of %{max} players"
 msgstr "Joueurs : %{count} sur %{max}"
@@ -2901,7 +2896,7 @@ msgstr "Joueurs : %{count} sur %{max}"
 msgid "%{count} of %{max} slots used"
 msgstr "%{count} emplacements utilisés sur %{max}"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:829
+#: lib/web_web/live/multiplayer/lobby_live.ex:832
 #, elixir-autogen, elixir-format
 msgid "%{count} player ready"
 msgid_plural "%{count} players ready"
@@ -2968,7 +2963,7 @@ msgstr "%{name} vous invite à une partie du Relais des runes."
 msgid "%{name} moved to slot %{position}."
 msgstr "%{name} déplacé à l'emplacement %{position}."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:439
+#: lib/web_web/live/multiplayer/lobby_live.ex:442
 #, elixir-autogen, elixir-format
 msgid "%{name} proposed %{sequence}: %{hits} in the right place, %{present} in the wrong place."
 msgstr "%{name} a proposé %{sequence} : %{hits} bien placées, %{present} mal placées."
@@ -3017,20 +3012,20 @@ msgstr "%{rune} ne fait pas partie de la séquence."
 msgid "%{rune} is part of the sequence."
 msgstr "%{rune} fait partie de la séquence."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:1087
+#: lib/web_web/live/multiplayer/lobby_live.ex:1097
 #, elixir-autogen, elixir-format
 msgid "%{uses} of %{max} uses"
 msgstr "%{uses} utilisations sur %{max}"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:779
+#: lib/web_web/live/multiplayer/lobby_live.ex:782
 #, elixir-autogen, elixir-format
 msgid "+%{xp} XP added to your progress."
 msgstr "+%{xp} XP ajoutés à votre progression."
 
-#: lib/web_web/components/messages_components.ex:294
+#: lib/web_web/components/messages_components.ex:308
 #: lib/web_web/live/admin/members_live.ex:413
 #: lib/web_web/live/admin/reports_live.ex:224
-#: lib/web_web/live/multiplayer/lobby_live.ex:1057
+#: lib/web_web/live/multiplayer/lobby_live.ex:1067
 #, elixir-autogen, elixir-format
 msgid "1 hour"
 msgstr "1 heure"
@@ -3047,7 +3042,7 @@ msgstr[1] "%{count} codes de récupération restants"
 msgid "1. Scan this QR code with your authenticator app"
 msgstr "1. Scannez ce QR code avec votre application d'authentification"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:1056
+#: lib/web_web/live/multiplayer/lobby_live.ex:1066
 #, elixir-autogen, elixir-format
 msgid "15 minutes"
 msgstr "15 minutes"
@@ -3057,10 +3052,10 @@ msgstr "15 minutes"
 msgid "2. Enter the 6-digit code it shows"
 msgstr "2. Saisissez le code à 6 chiffres qu'elle affiche"
 
-#: lib/web_web/components/messages_components.ex:296
+#: lib/web_web/components/messages_components.ex:310
 #: lib/web_web/live/admin/members_live.ex:414
 #: lib/web_web/live/admin/reports_live.ex:225
-#: lib/web_web/live/multiplayer/lobby_live.ex:1058
+#: lib/web_web/live/multiplayer/lobby_live.ex:1068
 #, elixir-autogen, elixir-format
 msgid "24 hours"
 msgstr "24 heures"
@@ -3072,7 +3067,7 @@ msgstr "5 liens sont déjà actifs. Révoquez-en un d'abord."
 
 #: lib/web_web/live/admin/members_live.ex:416
 #: lib/web_web/live/admin/reports_live.ex:227
-#: lib/web_web/live/multiplayer/lobby_live.ex:1059
+#: lib/web_web/live/multiplayer/lobby_live.ex:1069
 #, elixir-autogen, elixir-format
 msgid "7 days"
 msgstr "7 jours"
@@ -3100,8 +3095,8 @@ msgstr "Une partie est en cours."
 msgid "A member"
 msgstr "Un membre"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:441
-#: lib/web_web/live/multiplayer/lobby_live.ex:770
+#: lib/web_web/live/multiplayer/lobby_live.ex:444
+#: lib/web_web/live/multiplayer/lobby_live.ex:773
 #, elixir-autogen, elixir-format
 msgid "A player"
 msgstr "Un joueur"
@@ -3111,7 +3106,7 @@ msgstr "Un joueur"
 msgid "Academy record"
 msgstr "Dossier de l'académie"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:588
+#: lib/web_web/live/multiplayer/lobby_live.ex:591
 #, elixir-autogen, elixir-format
 msgid "Accept the invitation"
 msgstr "Accepter l'invitation"
@@ -3140,7 +3135,7 @@ msgstr "Sessions actives"
 msgid "Activity"
 msgstr "Activité"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:501
+#: lib/web_web/live/multiplayer/lobby_live.ex:504
 #, elixir-autogen, elixir-format
 msgid "Activity not found"
 msgstr "Activité introuvable"
@@ -3165,7 +3160,7 @@ msgstr "Tous les badges"
 msgid "All discussions"
 msgstr "Toutes les discussions"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:1008
+#: lib/web_web/live/multiplayer/lobby_live.ex:1011
 #, elixir-autogen, elixir-format
 msgid "All your friends are already here."
 msgstr "Tous vos amis sont déjà présents."
@@ -3185,7 +3180,7 @@ msgstr "Annonces"
 msgid "Another account started using this address in the meantime. Your email address hasn't changed."
 msgstr "Un autre compte a commencé à utiliser cette adresse entre-temps. Votre adresse e-mail n'a pas changé."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:1037
+#: lib/web_web/live/multiplayer/lobby_live.ex:1047
 #, elixir-autogen, elixir-format
 msgid "Anyone with the link can join until it expires, is used up or is revoked."
 msgstr "Toute personne disposant du lien peut rejoindre l'activité jusqu'à son expiration, son épuisement ou sa révocation."
@@ -3195,7 +3190,7 @@ msgstr "Toute personne disposant du lien peut rejoindre l'activité jusqu'à son
 msgid "Approval"
 msgstr "Validation"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:973
+#: lib/web_web/live/multiplayer/lobby_live.ex:976
 #, elixir-autogen, elixir-format
 msgid "Approve"
 msgstr "Approuver"
@@ -3211,7 +3206,7 @@ msgstr "Demander un nouveau lien"
 msgid "Ask for help, share what you made and find companions for your next adventure."
 msgstr "Posez vos questions, partagez ce que vous avez fait et trouvez des personnes avec qui réviser."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:585
+#: lib/web_web/live/multiplayer/lobby_live.ex:588
 #, elixir-autogen, elixir-format
 msgid "Ask to join"
 msgstr "Demander à rejoindre"
@@ -3236,7 +3231,7 @@ msgstr "Tentative %{n}"
 msgid "Attempt %{n} by %{name}"
 msgstr "Tentative %{n} de %{name}"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:764
+#: lib/web_web/live/multiplayer/lobby_live.ex:767
 #, elixir-autogen, elixir-format
 msgid "Attempts"
 msgstr "Tentatives"
@@ -3256,7 +3251,7 @@ msgstr "Code d'authentification ou code de récupération"
 msgid "Away"
 msgstr "Absent"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:690
+#: lib/web_web/live/multiplayer/lobby_live.ex:693
 #, elixir-autogen, elixir-format
 msgid "Away: skipped"
 msgstr "Absent : tour passé"
@@ -3314,7 +3309,7 @@ msgstr "Bloquer %{name} ? Vous ne verrez plus les publications l'un de l'autre.
 msgid "Block author"
 msgstr "Bloquer l'auteur"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:899
+#: lib/web_web/live/multiplayer/lobby_live.ex:902
 #, elixir-autogen, elixir-format
 msgid "Block this member? You won't see each other's messages anymore."
 msgstr "Bloquer ce membre ? Vous ne verrez plus les messages l'un de l'autre."
@@ -3335,7 +3330,7 @@ msgstr "Navigateurs connectés à votre compte. Vous n'en reconnaissez pas un ?
 msgid "Can't scan it? Type this key in the app instead:"
 msgstr "Impossible de le scanner ? Saisissez plutôt cette clé dans l'application :"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:605
+#: lib/web_web/live/multiplayer/lobby_live.ex:608
 #, elixir-autogen, elixir-format
 msgid "Cancel my request"
 msgstr "Annuler ma demande"
@@ -3345,7 +3340,7 @@ msgstr "Annuler ma demande"
 msgid "Changes saved."
 msgstr "Modifications enregistrées."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:914
+#: lib/web_web/live/multiplayer/lobby_live.ex:917
 #, elixir-autogen, elixir-format
 msgid "Chat"
 msgstr "Chat"
@@ -3371,8 +3366,8 @@ msgstr "Choisissez une catégorie"
 msgid "Choose a new password"
 msgstr "Choisissez un nouveau mot de passe"
 
-#: lib/web_web/components/lesson_formats.ex:772
-#: lib/web_web/live/multiplayer/lobby_live.ex:758
+#: lib/web_web/components/lesson_formats.ex:880
+#: lib/web_web/live/multiplayer/lobby_live.ex:761
 #, elixir-autogen, elixir-format
 msgid "Clear"
 msgstr "Effacer"
@@ -3399,12 +3394,12 @@ msgstr "Communauté"
 msgid "Completed · +%{xp} XP earned"
 msgstr "Terminé · +%{xp} XP obtenus"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:711
+#: lib/web_web/live/multiplayer/lobby_live.ex:714
 #, elixir-autogen, elixir-format
 msgid "Compose a sequence of 5 runes"
 msgstr "Composez une séquence de 5 runes"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:645
+#: lib/web_web/live/multiplayer/lobby_live.ex:648
 #, elixir-autogen, elixir-format
 msgid "Compose a sequence of 5 runes and propose it to the team."
 msgstr "Composez une séquence de 5 runes et proposez-la à l'équipe."
@@ -3430,7 +3425,7 @@ msgstr "Confirmez votre nouvelle adresse e-mail"
 msgid "Confirming…"
 msgstr "Confirmation…"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:1068
+#: lib/web_web/live/multiplayer/lobby_live.ex:1078
 #, elixir-autogen, elixir-format
 msgid "Copy this link now: it won't be shown again."
 msgstr "Copiez ce lien maintenant : il ne sera plus affiché."
@@ -3441,7 +3436,7 @@ msgstr "Copiez ce lien maintenant : il ne sera plus affiché."
 msgid "Create"
 msgstr "Créer"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:1063
+#: lib/web_web/live/multiplayer/lobby_live.ex:1073
 #, elixir-autogen, elixir-format
 msgid "Create a link"
 msgstr "Créer un lien"
@@ -3451,7 +3446,7 @@ msgstr "Créer un lien"
 msgid "Create an activity"
 msgstr "Créer une activité"
 
-#: lib/web_web/components/messages_components.ex:494
+#: lib/web_web/components/messages_components.ex:518
 #: lib/web_web/live/multiplayer/index_live.ex:336
 #: lib/web_web/live/studio/new_live.ex:60
 #, elixir-autogen, elixir-format
@@ -3473,12 +3468,12 @@ msgstr "Quêtes quotidiennes"
 msgid "Daily quests can't be loaded right now."
 msgstr "Les quêtes quotidiennes ne peuvent pas être chargées pour le moment."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:665
+#: lib/web_web/live/multiplayer/lobby_live.ex:668
 #, elixir-autogen, elixir-format
 msgid "Defeat"
 msgstr "Défaite"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:461
+#: lib/web_web/live/multiplayer/lobby_live.ex:464
 #, elixir-autogen, elixir-format
 msgid "Defeat: no attempts left. The sequence was %{sequence}."
 msgstr "Défaite : plus aucune tentative. La séquence était %{sequence}."
@@ -3615,7 +3610,7 @@ msgstr "Tout le monde a quitté cette activité."
 
 #: lib/web_web/components/admin_components.ex:30
 #: lib/web_web/components/privacy_components.ex:186
-#: lib/web_web/live/multiplayer/lobby_live.ex:1110
+#: lib/web_web/live/multiplayer/lobby_live.ex:1120
 #, elixir-autogen, elixir-format
 msgid "Expired"
 msgstr "Expiré"
@@ -3666,7 +3661,7 @@ msgstr "Les amitiés et les blocages ne peuvent pas être vérifiés pour le mom
 msgid "From now on, log in with %{email}."
 msgstr "Désormais, connectez-vous avec %{email}."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:671
+#: lib/web_web/live/multiplayer/lobby_live.ex:674
 #, elixir-autogen, elixir-format
 msgid "Game interrupted"
 msgstr "Partie interrompue"
@@ -3687,7 +3682,7 @@ msgstr "Génération…"
 msgid "Hall of badges"
 msgstr "Salle des badges"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:871
+#: lib/web_web/live/multiplayer/lobby_live.ex:874
 #, elixir-autogen, elixir-format
 msgid "Hand the host role over to this player?"
 msgstr "Confier le rôle d'hôte à ce joueur ?"
@@ -3718,22 +3713,22 @@ msgstr "Masquer"
 msgid "Hide this post"
 msgstr "Masquer cette publication"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:851
+#: lib/web_web/live/multiplayer/lobby_live.ex:854
 #, elixir-autogen, elixir-format
 msgid "Host"
 msgstr "Hôte"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:574
+#: lib/web_web/live/multiplayer/lobby_live.ex:577
 #, elixir-autogen, elixir-format
 msgid "Host approval"
 msgstr "Validation par l'hôte"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:213
+#: lib/web_web/live/multiplayer/lobby_live.ex:216
 #, elixir-autogen, elixir-format
 msgid "Host role handed over."
 msgstr "Rôle d'hôte transmis."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:956
+#: lib/web_web/live/multiplayer/lobby_live.ex:959
 #, elixir-autogen, elixir-format
 msgid "Host tools"
 msgstr "Outils de l'hôte"
@@ -3753,7 +3748,7 @@ msgstr "J'approuve chaque demande pour rejoindre"
 msgid "I have saved them"
 msgstr "Je les ai enregistrés"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:816
+#: lib/web_web/live/multiplayer/lobby_live.ex:819
 #, elixir-autogen, elixir-format
 msgid "I'm ready"
 msgstr "Je suis prêt"
@@ -3774,12 +3769,12 @@ msgid "Invitation"
 msgstr "Invitation"
 
 #: lib/web_web/live/multiplayer/index_live.ex:81
-#: lib/web_web/live/multiplayer/lobby_live.ex:178
+#: lib/web_web/live/multiplayer/lobby_live.ex:181
 #, elixir-autogen, elixir-format
 msgid "Invitation declined."
 msgstr "Invitation refusée."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:1035
+#: lib/web_web/live/multiplayer/lobby_live.ex:1045
 #, elixir-autogen, elixir-format
 msgid "Invitation link"
 msgstr "Lien d'invitation"
@@ -3789,7 +3784,7 @@ msgstr "Lien d'invitation"
 msgid "Invitation links only work for a limited time. Ask the host for a new one."
 msgstr "Les liens d'invitation ne fonctionnent que pendant une durée limitée. Demandez-en un nouveau à l'hôte."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:223
+#: lib/web_web/live/multiplayer/lobby_live.ex:226
 #, elixir-autogen, elixir-format
 msgid "Invitation sent."
 msgstr "Invitation envoyée."
@@ -3799,18 +3794,18 @@ msgstr "Invitation envoyée."
 msgid "Invitations can't be loaded right now."
 msgstr "Les invitations ne peuvent pas être chargées pour le moment."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:1027
+#: lib/web_web/live/multiplayer/lobby_live.ex:1037
 #: lib/web_web/live/studio/project_live.ex:1657
 #, elixir-autogen, elixir-format
 msgid "Invite"
 msgstr "Inviter"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:989
+#: lib/web_web/live/multiplayer/lobby_live.ex:992
 #, elixir-autogen, elixir-format
 msgid "Invite friends"
 msgstr "Inviter des amis"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:1018
+#: lib/web_web/live/multiplayer/lobby_live.ex:1021
 #, elixir-autogen, elixir-format
 msgid "Invited"
 msgstr "Invité"
@@ -3825,7 +3820,7 @@ msgstr "Invité par %{name}"
 msgid "It is invalid, has expired (links last 24 hours), was already used, or was requested from another account. Ask for a new one from your settings."
 msgstr "Il est invalide, a expiré (les liens durent 24 heures), a déjà été utilisé ou a été demandé depuis un autre compte. Demandez-en un nouveau depuis vos paramètres."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:452
+#: lib/web_web/live/multiplayer/lobby_live.ex:455
 #, elixir-autogen, elixir-format
 msgid "It's %{name}'s turn."
 msgstr "C'est au tour de %{name}."
@@ -3835,12 +3830,12 @@ msgstr "C'est au tour de %{name}."
 msgid "It's not your turn yet."
 msgstr "Ce n'est pas encore votre tour."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:644
+#: lib/web_web/live/multiplayer/lobby_live.ex:647
 #, elixir-autogen, elixir-format
 msgid "It's your turn"
 msgstr "C'est votre tour"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:449
+#: lib/web_web/live/multiplayer/lobby_live.ex:452
 #, elixir-autogen, elixir-format
 msgid "It's your turn."
 msgstr "C'est votre tour."
@@ -3865,7 +3860,7 @@ msgstr "Entrée en cours…"
 msgid "Latest activity"
 msgstr "Dernière activité"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:605
+#: lib/web_web/live/multiplayer/lobby_live.ex:608
 #, elixir-autogen, elixir-format
 msgid "Leave"
 msgstr "Quitter"
@@ -3875,7 +3870,7 @@ msgstr "Quitter"
 msgid "Leave empty to start whenever you are ready."
 msgstr "Laissez vide pour commencer dès que vous êtes prêts."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:603
+#: lib/web_web/live/multiplayer/lobby_live.ex:606
 #, elixir-autogen, elixir-format
 msgid "Leave this activity?"
 msgstr "Quitter cette activité ?"
@@ -3906,7 +3901,7 @@ msgstr "Niveau"
 msgid "Level %{current} of %{target}"
 msgstr "Niveau %{current} sur %{target}"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:246
+#: lib/web_web/live/multiplayer/lobby_live.ex:249
 #, elixir-autogen, elixir-format
 msgid "Link revoked: it can't be used anymore."
 msgstr "Lien révoqué : il ne peut plus être utilisé."
@@ -3916,12 +3911,12 @@ msgstr "Lien révoqué : il ne peut plus être utilisé."
 msgid "Listed: any member can find it."
 msgstr "Publique : tout membre peut la trouver."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:513
+#: lib/web_web/live/multiplayer/lobby_live.ex:516
 #, elixir-autogen, elixir-format
 msgid "Loading"
 msgstr "Chargement"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:921
+#: lib/web_web/live/multiplayer/lobby_live.ex:924
 #, elixir-autogen, elixir-format
 msgid "Lobby chat"
 msgstr "Chat du salon"
@@ -3947,7 +3942,7 @@ msgstr "Connectez-vous pour publier"
 msgid "Lost your device? Enter one of your recovery codes instead (like abcd-efgh-jkmn-pqrs)."
 msgstr "Vous avez perdu votre appareil ? Saisissez plutôt l'un de vos codes de récupération (par exemple abcd-efgh-jkmn-pqrs)."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:873
+#: lib/web_web/live/multiplayer/lobby_live.ex:876
 #, elixir-autogen, elixir-format
 msgid "Make host"
 msgstr "Nommer hôte"
@@ -3962,7 +3957,7 @@ msgstr "Gérer mes badges"
 msgid "Mark as solution"
 msgstr "Marquer comme solution"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:801
+#: lib/web_web/live/multiplayer/lobby_live.ex:804
 #, elixir-autogen, elixir-format
 msgid "Mark yourself ready. The host starts the game once at least 2 players are ready."
 msgstr "Indiquez que vous êtes prêt. L'hôte lance la partie dès qu'au moins 2 joueurs sont prêts."
@@ -3972,7 +3967,7 @@ msgstr "Indiquez que vous êtes prêt. L'hôte lance la partie dès qu'au moins 
 msgid "Marked as the solution."
 msgstr "Marquée comme solution."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:1048
+#: lib/web_web/live/multiplayer/lobby_live.ex:1058
 #, elixir-autogen, elixir-format
 msgid "Maximum uses"
 msgstr "Nombre maximal d'utilisations"
@@ -3982,12 +3977,12 @@ msgstr "Nombre maximal d'utilisations"
 msgid "Member blocked. You won't see their posts anymore."
 msgstr "Membre bloqué. Vous ne verrez plus ses publications."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:257
+#: lib/web_web/live/multiplayer/lobby_live.ex:260
 #, elixir-autogen, elixir-format
 msgid "Messages are limited to 500 characters."
 msgstr "Les messages sont limités à 500 caractères."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:916
+#: lib/web_web/live/multiplayer/lobby_live.ex:919
 #, elixir-autogen, elixir-format
 msgid "Messages from members you have blocked, or who blocked you, are hidden."
 msgstr "Les messages des membres que vous avez bloqués, ou qui vous ont bloqué, sont masqués."
@@ -4050,7 +4045,7 @@ msgstr "Déplacer vers la catégorie"
 #: lib/web_web/live/admin/overview_live.ex:91
 #: lib/web_web/live/multiplayer/index_live.ex:12
 #: lib/web_web/live/multiplayer/index_live.ex:149
-#: lib/web_web/live/multiplayer/lobby_live.ex:497
+#: lib/web_web/live/multiplayer/lobby_live.ex:500
 #: lib/web_web/notifications.ex:69
 #, elixir-autogen, elixir-format
 msgid "Multiplayer"
@@ -4092,17 +4087,17 @@ msgstr "Nouveaux codes de récupération"
 msgid "New reply in this discussion."
 msgstr "Nouvelle réponse dans cette discussion."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:798
+#: lib/web_web/live/multiplayer/lobby_live.ex:801
 #, elixir-autogen, elixir-format
 msgid "Next game"
 msgstr "Partie suivante"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:765
+#: lib/web_web/live/multiplayer/lobby_live.ex:768
 #, elixir-autogen, elixir-format
 msgid "No attempt yet."
 msgstr "Aucune tentative pour l'instant."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:666
+#: lib/web_web/live/multiplayer/lobby_live.ex:669
 #, elixir-autogen, elixir-format
 msgid "No attempts left. The secret sequence was %{sequence}."
 msgstr "Plus aucune tentative. La séquence secrète était %{sequence}."
@@ -4137,7 +4132,7 @@ msgstr "Aucune discussion pour l'instant"
 msgid "No email after a few minutes? Check your spam folder or ask again."
 msgstr "Pas d'e-mail après quelques minutes ? Vérifiez vos courriers indésirables ou renouvelez la demande."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:1000
+#: lib/web_web/live/multiplayer/lobby_live.ex:1003
 #, elixir-autogen, elixir-format
 msgid "No friends to invite yet."
 msgstr "Aucun ami à inviter pour l'instant."
@@ -4147,7 +4142,7 @@ msgstr "Aucun ami à inviter pour l'instant."
 msgid "No game is in progress."
 msgstr "Aucune partie n'est en cours."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:923
+#: lib/web_web/live/multiplayer/lobby_live.ex:926
 #, elixir-autogen, elixir-format
 msgid "No message yet."
 msgstr "Aucun message pour l'instant."
@@ -4173,7 +4168,7 @@ msgstr "Aucune quête aujourd'hui."
 msgid "No reply yet."
 msgstr "Aucune réponse pour l'instant."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:860
+#: lib/web_web/live/multiplayer/lobby_live.ex:863
 #, elixir-autogen, elixir-format
 msgid "Not ready"
 msgstr "Pas prêt"
@@ -4201,7 +4196,7 @@ msgstr "Activé"
 msgid "Online"
 msgstr "En ligne"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:991
+#: lib/web_web/live/multiplayer/lobby_live.ex:994
 #, elixir-autogen, elixir-format
 msgid "Only friends can be invited. Someone who has a block with a player here can't join."
 msgstr "Seuls vos amis peuvent être invités. Une personne bloquée par un joueur présent, ou l'ayant bloqué, ne peut pas rejoindre."
@@ -4211,7 +4206,7 @@ msgstr "Seuls vos amis peuvent être invités. Une personne bloquée par un joue
 msgid "Only with your invitation or an invitation link."
 msgstr "Uniquement sur votre invitation ou avec un lien d'invitation."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:698
+#: lib/web_web/live/multiplayer/lobby_live.ex:701
 #, elixir-autogen, elixir-format
 msgid "Only you can see them. Share them in the chat: together they reveal a single sequence."
 msgstr "Vous seul pouvez les voir. Partagez-les dans le chat : ensemble, ils révèlent une seule séquence."
@@ -4245,7 +4240,7 @@ msgstr "Les activités ouvertes ne peuvent pas être chargées pour le moment."
 msgid "Pages"
 msgstr "Pages"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:713
+#: lib/web_web/live/multiplayer/lobby_live.ex:716
 #, elixir-autogen, elixir-format
 msgid "Pick the runes in order. Pick a chosen rune again to remove it. Arrow keys move between runes."
 msgstr "Choisissez les runes dans l'ordre. Choisissez de nouveau une rune sélectionnée pour la retirer. Les touches fléchées permettent de passer d'une rune à l'autre."
@@ -4266,18 +4261,18 @@ msgstr "Épinglée"
 msgid "Plain text: HTML isn't interpreted, links starting with http:// or https:// become clickable."
 msgstr "Texte brut : le HTML n'est pas interprété, les liens commençant par http:// ou https:// deviennent cliquables."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:206
+#: lib/web_web/live/multiplayer/lobby_live.ex:209
 #, elixir-autogen, elixir-format
 msgid "Player removed."
 msgstr "Joueur retiré."
 
 #: lib/web_web/live/multiplayer/index_live.ex:281
-#: lib/web_web/live/multiplayer/lobby_live.ex:838
+#: lib/web_web/live/multiplayer/lobby_live.ex:841
 #, elixir-autogen, elixir-format
 msgid "Players"
 msgstr "Joueurs"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:790
+#: lib/web_web/live/multiplayer/lobby_live.ex:793
 #, elixir-autogen, elixir-format
 msgid "Players present at the end earned %{xp} XP each."
 msgstr "Les joueurs présents à la fin ont gagné %{xp} XP chacun."
@@ -4287,7 +4282,7 @@ msgstr "Les joueurs présents à la fin ont gagné %{xp} XP chacun."
 msgid "Playing"
 msgstr "En jeu"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:687
+#: lib/web_web/live/multiplayer/lobby_live.ex:690
 #, elixir-autogen, elixir-format
 msgid "Playing now"
 msgstr "En jeu actuellement"
@@ -4329,12 +4324,12 @@ msgstr "Progression de la quête %{title}"
 msgid "Progress towards %{name}"
 msgstr "Progression vers %{name}"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:752
+#: lib/web_web/live/multiplayer/lobby_live.ex:755
 #, elixir-autogen, elixir-format
 msgid "Propose this sequence"
 msgstr "Proposer cette séquence"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:750
+#: lib/web_web/live/multiplayer/lobby_live.ex:753
 #, elixir-autogen, elixir-format
 msgid "Proposing…"
 msgstr "Proposition…"
@@ -4364,17 +4359,17 @@ msgstr "Lu"
 
 #: lib/web_web/components/privacy_components.ex:182
 #: lib/web_web/components/studio_components.ex:39
-#: lib/web_web/live/multiplayer/lobby_live.ex:857
+#: lib/web_web/live/multiplayer/lobby_live.ex:860
 #, elixir-autogen, elixir-format
 msgid "Ready"
 msgstr "Prêt"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:816
+#: lib/web_web/live/multiplayer/lobby_live.ex:819
 #, elixir-autogen, elixir-format
 msgid "Ready (select to cancel)"
 msgstr "Prêt (sélectionnez pour annuler)"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:798
+#: lib/web_web/live/multiplayer/lobby_live.ex:801
 #, elixir-autogen, elixir-format
 msgid "Ready check"
 msgstr "Vérification des joueurs prêts"
@@ -4407,16 +4402,16 @@ msgstr "Codes de récupération"
 msgid "Refresh"
 msgstr "Actualiser"
 
-#: lib/web_web/components/messages_components.ex:368
+#: lib/web_web/components/messages_components.ex:382
 #: lib/web_web/live/community/show_live.ex:776
-#: lib/web_web/live/multiplayer/lobby_live.ex:883
+#: lib/web_web/live/multiplayer/lobby_live.ex:886
 #: lib/web_web/live/studio/project_live.ex:1640
 #: lib/web_web/live/studio/project_live.ex:2336
 #, elixir-autogen, elixir-format
 msgid "Remove"
 msgstr "Retirer"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:881
+#: lib/web_web/live/multiplayer/lobby_live.ex:884
 #, elixir-autogen, elixir-format
 msgid "Remove this player? They won't be able to come back."
 msgstr "Retirer ce joueur ? Il ne pourra plus revenir."
@@ -4474,12 +4469,12 @@ msgstr "Signaler cette réponse"
 msgid "Reports are confidential. The moderators see a copy of the post as it is now."
 msgstr "Les signalements sont confidentiels. Les modérateurs voient une copie de la publication dans son état actuel."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:217
+#: lib/web_web/live/multiplayer/lobby_live.ex:220
 #, elixir-autogen, elixir-format
 msgid "Request approved."
 msgstr "Demande approuvée."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:220
+#: lib/web_web/live/multiplayer/lobby_live.ex:223
 #, elixir-autogen, elixir-format
 msgid "Request declined."
 msgstr "Demande refusée."
@@ -4489,12 +4484,12 @@ msgstr "Demande refusée."
 msgid "Request pending"
 msgstr "Demande en attente"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:153
+#: lib/web_web/live/multiplayer/lobby_live.ex:156
 #, elixir-autogen, elixir-format
 msgid "Request sent: the host must approve it."
 msgstr "Demande envoyée : l'hôte doit l'approuver."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:959
+#: lib/web_web/live/multiplayer/lobby_live.ex:962
 #, elixir-autogen, elixir-format
 msgid "Requests to join"
 msgstr "Demandes pour rejoindre"
@@ -4505,12 +4500,12 @@ msgstr "Demandes pour rejoindre"
 msgid "Restore"
 msgstr "Restaurer"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:1100
+#: lib/web_web/live/multiplayer/lobby_live.ex:1110
 #, elixir-autogen, elixir-format
 msgid "Revoke"
 msgstr "Révoquer"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:1111
+#: lib/web_web/live/multiplayer/lobby_live.ex:1121
 #, elixir-autogen, elixir-format
 msgid "Revoked"
 msgstr "Révoqué"
@@ -4548,7 +4543,7 @@ msgstr "Enregistrez vos codes de récupération maintenant"
 msgid "Saving it signs you out on every device. If two-factor authentication is on, it stays on."
 msgstr "L'enregistrement vous déconnecte de tous vos appareils. Si l'authentification à deux facteurs est activée, elle le reste."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:804
+#: lib/web_web/live/multiplayer/lobby_live.ex:807
 #, elixir-autogen, elixir-format
 msgid "Scheduled for %{time}: the game can't start before then."
 msgstr "Prévue pour %{time} : la partie ne peut pas commencer avant."
@@ -4629,12 +4624,12 @@ msgstr "Lancer une discussion"
 msgid "Start over"
 msgstr "Recommencer"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:825
+#: lib/web_web/live/multiplayer/lobby_live.ex:828
 #, elixir-autogen, elixir-format
 msgid "Start the game"
 msgstr "Lancer la partie"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:823
+#: lib/web_web/live/multiplayer/lobby_live.ex:826
 #: lib/web_web/live/studio/project_live.ex:2024
 #, elixir-autogen, elixir-format
 msgid "Starting…"
@@ -4642,7 +4637,7 @@ msgstr "Démarrage…"
 
 #: lib/web_web/components/multiplayer_components.ex:182
 #: lib/web_web/live/multiplayer/join_live.ex:124
-#: lib/web_web/live/multiplayer/lobby_live.ex:577
+#: lib/web_web/live/multiplayer/lobby_live.ex:580
 #, elixir-autogen, elixir-format
 msgid "Starts %{time}"
 msgstr "Début %{time}"
@@ -4673,12 +4668,12 @@ msgid "That session has been signed out."
 msgstr "Cette session a été déconnectée."
 
 #: lib/web_web/live/multiplayer/index_live.ex:149
-#: lib/web_web/live/multiplayer/lobby_live.ex:635
+#: lib/web_web/live/multiplayer/lobby_live.ex:638
 #, elixir-autogen, elixir-format
 msgid "The Rune Relay"
 msgstr "Le Relais des runes"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:559
+#: lib/web_web/live/multiplayer/lobby_live.ex:562
 #, elixir-autogen, elixir-format
 msgid "The Rune Relay · cooperative"
 msgstr "Le Relais des runes · coopératif"
@@ -4688,7 +4683,7 @@ msgstr "Le Relais des runes · coopératif"
 msgid "The badge"
 msgstr "Le badge"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:919
+#: lib/web_web/live/multiplayer/lobby_live.ex:922
 #, elixir-autogen, elixir-format
 msgid "The chat can't be loaded right now."
 msgstr "Le chat ne peut pas être chargé pour le moment."
@@ -4708,7 +4703,7 @@ msgstr "Le forum est inaccessible pour le moment. Réessayez dans un instant."
 msgid "The forum can't check your blocked members right now, so posts stay hidden for your safety. Please try again in a moment."
 msgstr "Le forum ne peut pas vérifier vos membres bloqués pour le moment : les publications restent donc masquées pour votre sécurité. Réessayez dans un instant."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:422
+#: lib/web_web/live/multiplayer/lobby_live.ex:425
 #, elixir-autogen, elixir-format
 msgid "The game has started."
 msgstr "La partie a commencé."
@@ -4718,12 +4713,12 @@ msgstr "La partie a commencé."
 msgid "The game moved on in the meantime. Please try again."
 msgstr "La partie a avancé entre-temps. Réessayez."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:466
+#: lib/web_web/live/multiplayer/lobby_live.ex:469
 #, elixir-autogen, elixir-format
 msgid "The game was interrupted: every player was away for too long."
 msgstr "La partie a été interrompue : tous les joueurs sont restés absents trop longtemps."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:469
+#: lib/web_web/live/multiplayer/lobby_live.ex:472
 #, elixir-autogen, elixir-format
 msgid "The game was interrupted: fewer than 2 players remained."
 msgstr "La partie a été interrompue : il restait moins de 2 joueurs."
@@ -4733,7 +4728,7 @@ msgstr "La partie a été interrompue : il restait moins de 2 joueurs."
 msgid "The host disabled this link. Ask them for a new invitation if you still want to play."
 msgstr "L'hôte a désactivé ce lien. Demandez-lui une nouvelle invitation si vous souhaitez toujours jouer."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:506
+#: lib/web_web/live/multiplayer/lobby_live.ex:509
 #, elixir-autogen, elixir-format
 msgid "The host removed you from this activity."
 msgstr "L'hôte vous a retiré de cette activité."
@@ -4748,7 +4743,7 @@ msgstr "L'hôte vous a retiré de cette activité : vous ne pouvez plus la rejo
 msgid "The reset link is invalid, has expired (links last 1 hour) or has already been used."
 msgstr "Le lien de réinitialisation est invalide, a expiré (les liens durent 1 heure) ou a déjà été utilisé."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:658
+#: lib/web_web/live/multiplayer/lobby_live.ex:661
 #, elixir-autogen, elixir-format
 msgid "The secret sequence was %{sequence}."
 msgstr "La séquence secrète était %{sequence}."
@@ -4758,12 +4753,12 @@ msgstr "La séquence secrète était %{sequence}."
 msgid "They appear on your public profile in this order."
 msgstr "Ils apparaissent sur votre profil public dans cet ordre."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:510
+#: lib/web_web/live/multiplayer/lobby_live.ex:513
 #, elixir-autogen, elixir-format
 msgid "This activity can't be loaded right now."
 msgstr "Cette activité ne peut pas être chargée pour le moment."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:502
+#: lib/web_web/live/multiplayer/lobby_live.ex:505
 #, elixir-autogen, elixir-format
 msgid "This activity doesn't exist, has ended, or is private."
 msgstr "Cette activité n'existe pas, est terminée ou est privée."
@@ -4949,7 +4944,7 @@ msgstr "Désactiver l'authentification à deux facteurs"
 msgid "Turn on"
 msgstr "Activer"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:677
+#: lib/web_web/live/multiplayer/lobby_live.ex:680
 #, elixir-autogen, elixir-format
 msgid "Turn order"
 msgstr "Ordre des tours"
@@ -4992,7 +4987,7 @@ msgstr "Sans réponse"
 msgid "Uncommon"
 msgstr "Peu commun"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:755
+#: lib/web_web/live/multiplayer/lobby_live.ex:758
 #, elixir-autogen, elixir-format
 msgid "Undo"
 msgstr "Annuler"
@@ -5026,7 +5021,7 @@ msgstr "Indice inconnu."
 #: lib/web_web/components/admin_components.ex:80
 #: lib/web_web/components/community_components.ex:83
 #: lib/web_web/components/messages_components.ex:8
-#: lib/web_web/components/mystic_components.ex:278
+#: lib/web_web/components/mystic_components.ex:293
 #, elixir-autogen, elixir-format
 msgid "Unknown member"
 msgstr "Membre inconnu"
@@ -5056,12 +5051,12 @@ msgstr "Monter"
 msgid "Use my new email address"
 msgstr "Utiliser ma nouvelle adresse e-mail"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:1112
+#: lib/web_web/live/multiplayer/lobby_live.ex:1122
 #, elixir-autogen, elixir-format
 msgid "Used up"
 msgstr "Épuisé"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:1054
+#: lib/web_web/live/multiplayer/lobby_live.ex:1064
 #, elixir-autogen, elixir-format
 msgid "Valid for"
 msgstr "Valable pendant"
@@ -5071,15 +5066,15 @@ msgstr "Valable pendant"
 msgid "Verify and log in"
 msgstr "Vérifier et se connecter"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:656
+#: lib/web_web/live/multiplayer/lobby_live.ex:659
 #, elixir-autogen, elixir-format
-msgid "Victory!"
-msgstr "Victoire !"
+msgid "Puzzle solved"
+msgstr "Énigme résolue"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:457
+#: lib/web_web/live/multiplayer/lobby_live.ex:460
 #, elixir-autogen, elixir-format
-msgid "Victory! The sequence was %{sequence}."
-msgstr "Victoire ! La séquence était %{sequence}."
+msgid "Solved: the sequence was %{sequence}."
+msgstr "Énigme résolue : la séquence était %{sequence}."
 
 #: lib/web_web/live/dashboard_live.ex:297
 #, elixir-autogen, elixir-format
@@ -5091,10 +5086,10 @@ msgstr "Voir tous les succès"
 msgid "Visibility"
 msgstr "Visibilité"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:650
+#: lib/web_web/live/multiplayer/lobby_live.ex:653
 #, elixir-autogen, elixir-format
-msgid "Waiting for %{name} to propose a sequence. Share your clues in the chat!"
-msgstr "En attente d'une proposition de %{name}. Partagez vos indices dans le chat !"
+msgid "Waiting for %{name} to propose a sequence. Share your clues in the chat."
+msgstr "En attente d'une proposition de %{name}. Partagez vos indices dans le chat."
 
 #: lib/web_web/components/security_components.ex:153
 #, elixir-autogen, elixir-format
@@ -5161,7 +5156,7 @@ msgstr "Vous êtes l'hôte"
 msgid "You are watching"
 msgstr "Vous observez"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:653
+#: lib/web_web/live/multiplayer/lobby_live.ex:656
 #, elixir-autogen, elixir-format
 msgid "You are watching this game: you will be able to join the next one."
 msgstr "Vous observez cette partie : vous pourrez rejoindre la prochaine."
@@ -5181,7 +5176,7 @@ msgstr "Vous ne pouvez équiper que des badges que vous avez obtenus."
 msgid "You can only invite your friends."
 msgstr "Vous ne pouvez inviter que vos amis."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:505
+#: lib/web_web/live/multiplayer/lobby_live.ex:508
 #, elixir-autogen, elixir-format
 msgid "You can't access this activity"
 msgstr "Vous ne pouvez pas accéder à cette activité"
@@ -5191,18 +5186,18 @@ msgstr "Vous ne pouvez pas accéder à cette activité"
 msgid "You can't do that on your own post."
 msgstr "Vous ne pouvez pas faire cela sur votre propre publication."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:156
-#: lib/web_web/live/multiplayer/lobby_live.ex:166
+#: lib/web_web/live/multiplayer/lobby_live.ex:159
+#: lib/web_web/live/multiplayer/lobby_live.ex:169
 #, elixir-autogen, elixir-format
 msgid "You joined the activity."
 msgstr "Vous avez rejoint l'activité."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:192
+#: lib/web_web/live/multiplayer/lobby_live.ex:195
 #, elixir-autogen, elixir-format
 msgid "You left the activity."
 msgstr "Vous avez quitté l'activité."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:787
+#: lib/web_web/live/multiplayer/lobby_live.ex:790
 #, elixir-autogen, elixir-format
 msgid "You were away at the end: no XP this time."
 msgstr "Vous étiez absent à la fin : pas d'XP cette fois."
@@ -5222,12 +5217,12 @@ msgstr "Vous serez notifié des nouvelles réponses."
 msgid "You're posting too fast: up to 10 posts every 10 minutes. Please wait a little."
 msgstr "Vous publiez trop vite : 10 publications maximum toutes les 10 minutes. Patientez un peu."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:782
+#: lib/web_web/live/multiplayer/lobby_live.ex:785
 #, elixir-autogen, elixir-format
 msgid "Your %{xp} XP are on their way to your progress."
 msgstr "Vos %{xp} XP sont en route vers votre progression."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:785
+#: lib/web_web/live/multiplayer/lobby_live.ex:788
 #, elixir-autogen, elixir-format
 msgid "Your XP couldn't be credited. This has been logged for the team."
 msgstr "Vos XP n'ont pas pu être crédités. L'incident a été consigné pour l'équipe."
@@ -5263,7 +5258,7 @@ msgstr "Votre mot de passe a été modifié et toutes vos sessions ont été dé
 msgid "Your password is correct. Now enter the 6-digit code shown by your authenticator app."
 msgstr "Votre mot de passe est correct. Saisissez maintenant le code à 6 chiffres affiché par votre application d'authentification."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:696
+#: lib/web_web/live/multiplayer/lobby_live.ex:699
 #, elixir-autogen, elixir-format
 msgid "Your private clues"
 msgstr "Vos indices privés"
@@ -5274,12 +5269,12 @@ msgstr "Vos indices privés"
 msgid "Your reply"
 msgstr "Votre réponse"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:611
+#: lib/web_web/live/multiplayer/lobby_live.ex:614
 #, elixir-autogen, elixir-format
 msgid "Your request is waiting for the host's approval."
 msgstr "Votre demande attend l'approbation de l'hôte."
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:740
+#: lib/web_web/live/multiplayer/lobby_live.ex:743
 #, elixir-autogen, elixir-format
 msgid "Your sequence (%{count} of 5):"
 msgstr "Votre séquence (%{count} sur 5) :"
@@ -5309,8 +5304,8 @@ msgstr "filtres actifs"
 msgid "an activity"
 msgstr "une activité"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:452
-#: lib/web_web/live/multiplayer/lobby_live.ex:651
+#: lib/web_web/live/multiplayer/lobby_live.ex:455
+#: lib/web_web/live/multiplayer/lobby_live.ex:654
 #, elixir-autogen, elixir-format
 msgid "another player"
 msgstr "un autre joueur"
@@ -5320,12 +5315,12 @@ msgstr "un autre joueur"
 msgid "edited"
 msgstr "modifié"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:742
+#: lib/web_web/live/multiplayer/lobby_live.ex:745
 #, elixir-autogen, elixir-format
 msgid "empty"
 msgstr "vide"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:1087
+#: lib/web_web/live/multiplayer/lobby_live.ex:1097
 #, elixir-autogen, elixir-format
 msgid "expires %{time}"
 msgstr "expire %{time}"
@@ -5350,7 +5345,7 @@ msgstr "réseau %{ip}"
 msgid "not in the sequence"
 msgstr "absente de la séquence"
 
-#: lib/web_web/live/multiplayer/lobby_live.ex:735
+#: lib/web_web/live/multiplayer/lobby_live.ex:738
 #, elixir-autogen, elixir-format
 msgid "position %{n}"
 msgstr "position %{n}"
@@ -5385,9 +5380,9 @@ msgstr "réseau inconnu"
 msgid "wrong place"
 msgstr "mal placée"
 
-#: lib/web_web/components/messages_components.ex:344
-#: lib/web_web/live/multiplayer/lobby_live.ex:684
-#: lib/web_web/live/multiplayer/lobby_live.ex:847
+#: lib/web_web/components/messages_components.ex:358
+#: lib/web_web/live/multiplayer/lobby_live.ex:687
+#: lib/web_web/live/multiplayer/lobby_live.ex:850
 #, elixir-autogen, elixir-format
 msgid "you"
 msgstr "vous"
@@ -5581,7 +5576,7 @@ msgstr "Contenu accessible"
 
 #: lib/web_web/live/account/sanctions_live.ex:8
 #: lib/web_web/live/account/sanctions_live.ex:68
-#: lib/web_web/live/legal_live.ex:530
+#: lib/web_web/live/legal_live.ex:532
 #: lib/web_web/live/settings_live.ex:844
 #, elixir-autogen, elixir-format
 msgid "Account standing"
@@ -6591,7 +6586,7 @@ msgstr "Aperçu apprenant"
 #: lib/web_web/components/settings_components.ex:15
 #: lib/web_web/components/settings_components.ex:789
 #: lib/web_web/live/admin/overview_live.ex:74
-#: lib/web_web/live/legal_live.ex:381
+#: lib/web_web/live/legal_live.ex:383
 #: lib/web_web/notifications.ex:71
 #, elixir-autogen, elixir-format
 msgid "Learning"
@@ -6713,7 +6708,7 @@ msgid "Member username"
 msgstr "Nom d'utilisateur du membre"
 
 #: lib/web_web/components/layouts.ex:376
-#: lib/web_web/components/messages_components.ex:470
+#: lib/web_web/components/messages_components.ex:489
 #: lib/web_web/components/profile_components.ex:68
 #: lib/web_web/live/admin/members_live.ex:13
 #: lib/web_web/live/admin/members_live.ex:172
@@ -7127,7 +7122,7 @@ msgstr "Plan"
 msgid "Overview"
 msgstr "Vue d'ensemble"
 
-#: lib/web_web/components/messages_components.ex:352
+#: lib/web_web/components/messages_components.ex:366
 #: lib/web_web/components/studio_components.ex:26
 #, elixir-autogen, elixir-format
 msgid "Owner"
@@ -7665,7 +7660,7 @@ msgstr "Étapes"
 #: lib/web_web/help.ex:219
 #: lib/web_web/help.ex:228
 #: lib/web_web/live/admin/overview_live.ex:96
-#: lib/web_web/live/legal_live.ex:422
+#: lib/web_web/live/legal_live.ex:424
 #: lib/web_web/live/studio/credits_live.ex:69
 #: lib/web_web/live/studio/credits_live.ex:70
 #: lib/web_web/live/studio/index_live.ex:14
@@ -8047,14 +8042,14 @@ msgstr "Suivez les pannes et les vagues d'abus avec une chronologie. La résolut
 
 #: lib/web_web/components/core_components.ex:197
 #: lib/web_web/components/studio_components.ex:482
-#: lib/web_web/live/learn_live.ex:444
+#: lib/web_web/live/learn_live.ex:445
 #, elixir-autogen, elixir-format
 msgid "Try again"
 msgstr "Réessayer"
 
 #: lib/web_web/live/admin/reports_live.ex:324
 #: lib/web_web/live/admin/reports_live.ex:334
-#: lib/web_web/live/legal_live.ex:618
+#: lib/web_web/live/legal_live.ex:620
 #: lib/web_web/live/studio/credits_live.ex:166
 #: lib/web_web/live/studio/credits_live.ex:179
 #, elixir-autogen, elixir-format
@@ -8564,7 +8559,7 @@ msgstr "« %{title} » déplacé en position %{position} sur %{count}."
 msgid "The academy must keep at least one active admin."
 msgstr "L'académie doit conserver au moins un administrateur actif."
 
-#: lib/web_web/components/lesson_formats.ex:655
+#: lib/web_web/components/lesson_formats.ex:763
 #, elixir-autogen, elixir-format
 msgid "%{count} move"
 msgid_plural "%{count} moves"
@@ -8576,7 +8571,7 @@ msgstr[1] "%{count} déplacements"
 msgid "%{name} added: star %{n} of your path."
 msgstr "%{name} ajoutée : étoile %{n} de votre tracé."
 
-#: lib/web_web/components/lesson_formats.ex:789
+#: lib/web_web/components/lesson_formats.ex:897
 #, elixir-autogen, elixir-format
 msgid "%{row} %{col} of the map"
 msgstr "%{row}, %{col} de la carte"
@@ -8713,12 +8708,12 @@ msgstr "Les sous-titres s'activent dans les commandes du lecteur (bouton CC ou m
 msgid "Captions removed."
 msgstr "Sous-titres retirés."
 
-#: lib/web_web/components/lesson_formats.ex:650
+#: lib/web_web/components/lesson_formats.ex:758
 #, elixir-autogen, elixir-format
 msgid "Check the order"
 msgstr "Vérifier l'ordre"
 
-#: lib/web_web/components/lesson_formats.ex:766
+#: lib/web_web/components/lesson_formats.ex:874
 #, elixir-autogen, elixir-format
 msgid "Check the path"
 msgstr "Vérifier le tracé"
@@ -8878,7 +8873,7 @@ msgstr "Réactif limitant"
 msgid "Maximum"
 msgstr "Maximum"
 
-#: lib/web_web/components/lesson_formats.ex:571
+#: lib/web_web/components/lesson_formats.ex:679
 #: lib/web_web/format.ex:257
 #, elixir-autogen, elixir-format
 msgid "Mini-game"
@@ -8899,12 +8894,12 @@ msgstr "Minimum"
 msgid "Model (computed by the server)"
 msgstr "Modèle (calculé par le serveur)"
 
-#: lib/web_web/components/lesson_formats.ex:642
+#: lib/web_web/components/lesson_formats.ex:750
 #, elixir-autogen, elixir-format
 msgid "Move “%{label}” down"
 msgstr "Descendre « %{label} »"
 
-#: lib/web_web/components/lesson_formats.ex:629
+#: lib/web_web/components/lesson_formats.ex:737
 #, elixir-autogen, elixir-format
 msgid "Move “%{label}” up"
 msgstr "Monter « %{label} »"
@@ -8914,7 +8909,7 @@ msgstr "Monter « %{label} »"
 msgid "No caption track yet: at least one is required to publish."
 msgstr "Aucune piste de sous-titres pour l'instant : il en faut au moins une pour publier."
 
-#: lib/web_web/components/lesson_formats.ex:760
+#: lib/web_web/components/lesson_formats.ex:868
 #, elixir-autogen, elixir-format
 msgid "No star selected yet."
 msgstr "Aucune étoile sélectionnée pour l'instant."
@@ -8969,7 +8964,7 @@ msgstr "Refusé : %{details}"
 msgid "Remove this caption track?"
 msgstr "Retirer cette piste de sous-titres ?"
 
-#: lib/web_web/components/lesson_formats.ex:611
+#: lib/web_web/components/lesson_formats.ex:719
 #, elixir-autogen, elixir-format
 msgid "Reorder the list with the Move up and Move down buttons (Tab to reach them, Enter to press), then check the order."
 msgstr "Remettez la liste dans l'ordre avec les boutons Monter et Descendre (Tab pour les atteindre, Entrée pour les activer), puis vérifiez l'ordre."
@@ -8984,12 +8979,12 @@ msgstr "Exiger les plus petits entiers (2 H2 + O2, et non 4 H2 + 2 O2)"
 msgid "Run"
 msgstr "Lancer"
 
-#: lib/web_web/live/learn_live.ex:698
+#: lib/web_web/live/learn_live.ex:699
 #, elixir-autogen, elixir-format
 msgid "Score: %{score}/100"
 msgstr "Score : %{score}/100"
 
-#: lib/web_web/components/lesson_formats.ex:737
+#: lib/web_web/components/lesson_formats.ex:845
 #, elixir-autogen, elixir-format
 msgid "Select the stars in order with the buttons below (Tab, then Enter). Each selected star shows its place in your path; select a star again to come back to it."
 msgstr "Sélectionnez les étoiles dans l'ordre avec les boutons ci-dessous (Tab, puis Entrée). Chaque étoile sélectionnée indique sa place dans votre tracé ; sélectionnez de nouveau une étoile pour y revenir."
@@ -9044,7 +9039,7 @@ msgstr "Simulation : placer une planète sur une orbite stable (calculée par l
 msgid "Smallest whole numbers"
 msgstr "Plus petits entiers"
 
-#: lib/web_web/live/learn_live.ex:359
+#: lib/web_web/live/learn_live.ex:360
 #, elixir-autogen, elixir-format
 msgid "Some values are outside what this simulation accepts: see the fields above."
 msgstr "Certaines valeurs sortent des limites de cette simulation : voyez les champs ci-dessus."
@@ -9064,7 +9059,7 @@ msgstr "Masse de l'étoile (M☉), bornes pour les apprenants"
 msgid "Stars, one per line: name, x, y"
 msgstr "Étoiles, une par ligne : nom, x, y"
 
-#: lib/web_web/components/lesson_formats.ex:653
+#: lib/web_web/components/lesson_formats.ex:761
 #, elixir-autogen, elixir-format
 msgid "Start again"
 msgstr "Recommencer"
@@ -9120,7 +9115,7 @@ msgstr "Nom de la piste (facultatif)"
 msgid "Transcript"
 msgstr "Transcription"
 
-#: lib/web_web/components/lesson_formats.ex:770
+#: lib/web_web/components/lesson_formats.ex:878
 #, elixir-autogen, elixir-format
 msgid "Undo the last star"
 msgstr "Annuler la dernière étoile"
@@ -9190,12 +9185,12 @@ msgstr "Rendement par passage (%)"
 msgid "Your browser can't play this video: the full transcript is below."
 msgstr "Votre navigateur ne peut pas lire cette vidéo : la transcription complète se trouve ci-dessous."
 
-#: lib/web_web/components/lesson_formats.ex:762
+#: lib/web_web/components/lesson_formats.ex:870
 #, elixir-autogen, elixir-format
 msgid "Your path: %{path}"
 msgstr "Votre tracé : %{path}"
 
-#: lib/web_web/components/lesson_formats.ex:782
+#: lib/web_web/components/lesson_formats.ex:890
 #, elixir-autogen, elixir-format
 msgid "bottom"
 msgstr "en bas"
@@ -9210,7 +9205,7 @@ msgstr "orbite liée"
 msgid "caption track name"
 msgstr "nom de la piste de sous-titres"
 
-#: lib/web_web/components/lesson_formats.ex:787
+#: lib/web_web/components/lesson_formats.ex:895
 #, elixir-autogen, elixir-format
 msgid "center"
 msgstr "au centre"
@@ -9230,7 +9225,7 @@ msgstr "s'est écrasée sur l'étoile"
 msgid "goal"
 msgstr "objectif"
 
-#: lib/web_web/components/lesson_formats.ex:753
+#: lib/web_web/components/lesson_formats.ex:861
 #, elixir-autogen, elixir-format
 msgid "in your path: %{places}"
 msgstr "dans votre tracé : %{places}"
@@ -9245,12 +9240,12 @@ msgstr "consigne"
 msgid "items"
 msgstr "éléments"
 
-#: lib/web_web/components/lesson_formats.ex:786
+#: lib/web_web/components/lesson_formats.ex:894
 #, elixir-autogen, elixir-format
 msgid "left"
 msgstr "à gauche"
 
-#: lib/web_web/components/lesson_formats.ex:782
+#: lib/web_web/components/lesson_formats.ex:890
 #, elixir-autogen, elixir-format
 msgid "middle"
 msgstr "au milieu"
@@ -9271,7 +9266,7 @@ msgstr "non liée : elle va s'échapper"
 msgid "path"
 msgstr "tracé"
 
-#: lib/web_web/components/lesson_formats.ex:787
+#: lib/web_web/components/lesson_formats.ex:895
 #, elixir-autogen, elixir-format
 msgid "right"
 msgstr "à droite"
@@ -9286,7 +9281,7 @@ msgstr "espèces"
 msgid "stars"
 msgstr "étoiles"
 
-#: lib/web_web/components/lesson_formats.ex:781
+#: lib/web_web/components/lesson_formats.ex:889
 #, elixir-autogen, elixir-format
 msgid "top"
 msgstr "en haut"
@@ -9619,8 +9614,8 @@ msgstr "Suit la langue de ce navigateur."
 
 #: lib/web_web/live/dashboard_live.ex:72
 #, elixir-autogen, elixir-format
-msgid "Goal reached — well done!"
-msgstr "Objectif atteint, bravo !"
+msgid "Goal reached"
+msgstr "Objectif atteint"
 
 #: lib/web_web/components/profile_components.ex:60
 #, elixir-autogen, elixir-format
@@ -9982,7 +9977,7 @@ msgstr "Les visiteurs non connectés le voient aussi."
 msgid "Who can see my profile"
 msgstr "Qui peut voir mon profil"
 
-#: lib/web_web/live/member_live.ex:138
+#: lib/web_web/live/member_live.ex:146
 #, elixir-autogen, elixir-format
 msgid "Who can see what"
 msgstr "Qui voit quoi"
@@ -10098,7 +10093,7 @@ msgstr "%{actor} a retiré %{target} du groupe."
 msgid "%{actor} renamed the group “%{name}”."
 msgstr "%{actor} a renommé le groupe « %{name} »."
 
-#: lib/web_web/components/messages_components.ex:327
+#: lib/web_web/components/messages_components.ex:341
 #: lib/web_web/live/messages_live.ex:724
 #, elixir-autogen, elixir-format
 msgid "%{count} member"
@@ -10121,12 +10116,12 @@ msgstr "%{size} Ko"
 msgid "%{size} MB"
 msgstr "%{size} Mo"
 
-#: lib/web_web/components/messages_components.ex:461
+#: lib/web_web/components/messages_components.ex:480
 #, elixir-autogen, elixir-format
 msgid "1 to 60 characters."
 msgstr "De 1 à 60 caractères."
 
-#: lib/web_web/components/messages_components.ex:295
+#: lib/web_web/components/messages_components.ex:309
 #, elixir-autogen, elixir-format
 msgid "8 hours"
 msgstr "8 heures"
@@ -10141,17 +10136,17 @@ msgstr "Un point à côté de votre nom tant qu'une de vos pages est ouverte."
 msgid "A refused attempt is told to the other member, without anything else about you."
 msgstr "Une tentative refusée est signalée à l'autre membre, sans rien d'autre à votre sujet."
 
-#: lib/web_web/components/messages_components.ex:400
+#: lib/web_web/components/messages_components.ex:419
 #, elixir-autogen, elixir-format
 msgid "Add"
 msgstr "Ajouter"
 
-#: lib/web_web/components/messages_components.ex:396
+#: lib/web_web/components/messages_components.ex:415
 #, elixir-autogen, elixir-format
 msgid "Add a friend"
 msgstr "Ajouter un ami"
 
-#: lib/web_web/components/messages_components.ex:388
+#: lib/web_web/components/messages_components.ex:407
 #, elixir-autogen, elixir-format
 msgid "All your friends are already in this group."
 msgstr "Tous vos amis font déjà partie de ce groupe."
@@ -10173,7 +10168,7 @@ msgstr "Pièce jointe supprimée"
 msgid "Attachment: %{name} (%{kind}, %{size})"
 msgstr "Pièce jointe : %{name} (%{kind}, %{size})"
 
-#: lib/web_web/components/messages_components.ex:441
+#: lib/web_web/components/messages_components.ex:460
 #, elixir-autogen, elixir-format
 msgid "Choose 2 to 19 of your friends. Only friends who accept being added to groups can join."
 msgstr "Choisissez de 2 à 19 amis. Seuls ceux qui acceptent d'être ajoutés à un groupe peuvent le rejoindre."
@@ -10183,13 +10178,13 @@ msgstr "Choisissez de 2 à 19 amis. Seuls ceux qui acceptent d'être ajoutés à
 msgid "Contact permissions saved."
 msgstr "Autorisations de contact enregistrées."
 
-#: lib/web_web/components/messages_components.ex:264
+#: lib/web_web/components/messages_components.ex:278
 #: lib/web_web/live/messages_live.ex:756
 #, elixir-autogen, elixir-format
 msgid "Conversation details"
 msgstr "Détails de la conversation"
 
-#: lib/web_web/components/messages_components.ex:495
+#: lib/web_web/components/messages_components.ex:519
 #, elixir-autogen, elixir-format
 msgid "Create the group"
 msgstr "Créer le groupe"
@@ -10214,8 +10209,8 @@ msgstr "Indiquez un motif d'au moins 10 caractères pour ouvrir la pièce jointe
 msgid "Group activity"
 msgstr "Activité du groupe"
 
-#: lib/web_web/components/messages_components.ex:377
-#: lib/web_web/components/messages_components.ex:460
+#: lib/web_web/components/messages_components.ex:391
+#: lib/web_web/components/messages_components.ex:479
 #, elixir-autogen, elixir-format
 msgid "Group name"
 msgstr "Nom du groupe"
@@ -10236,17 +10231,17 @@ msgstr "Description de l'image (texte alternatif)"
 msgid "Image shared by %{name}, without a description"
 msgstr "Image partagée par %{name}, sans description"
 
-#: lib/web_web/components/messages_components.ex:421
+#: lib/web_web/components/messages_components.ex:440
 #, elixir-autogen, elixir-format
 msgid "Leave the group"
 msgstr "Quitter le groupe"
 
-#: lib/web_web/components/messages_components.ex:414
+#: lib/web_web/components/messages_components.ex:433
 #, elixir-autogen, elixir-format
 msgid "Leave this group? The longest-standing member becomes its owner; the group is deleted if nobody is left."
 msgstr "Quitter ce groupe ? Le membre le plus ancien en devient propriétaire ; le groupe est supprimé s'il ne reste personne."
 
-#: lib/web_web/components/messages_components.ex:417
+#: lib/web_web/components/messages_components.ex:436
 #, elixir-autogen, elixir-format
 msgid "Leave this group? You won't see its messages anymore."
 msgstr "Quitter ce groupe ? Vous ne verrez plus ses messages."
@@ -10261,12 +10256,12 @@ msgstr "Les membres qui ont au moins un ami en commun avec vous."
 msgid "Messages are hidden between members who have blocked each other."
 msgstr "Les messages sont masqués entre deux membres quand l'un a bloqué l'autre."
 
-#: lib/web_web/components/messages_components.ex:301
+#: lib/web_web/components/messages_components.ex:315
 #, elixir-autogen, elixir-format
 msgid "Mute"
 msgstr "Mettre en sourdine"
 
-#: lib/web_web/components/messages_components.ex:292
+#: lib/web_web/components/messages_components.ex:306
 #, elixir-autogen, elixir-format
 msgid "Mute for"
 msgstr "Mettre en sourdine pendant"
@@ -10278,18 +10273,18 @@ msgstr "Mettre en sourdine pendant"
 msgid "Muted"
 msgstr "En sourdine"
 
-#: lib/web_web/components/messages_components.ex:272
+#: lib/web_web/components/messages_components.ex:286
 #, elixir-autogen, elixir-format
 msgid "Muted until %{time}: it stays out of your unread badge."
 msgstr "En sourdine jusqu'à %{time} : elle n'est pas comptée dans votre badge de non-lus."
 
-#: lib/web_web/components/messages_components.ex:276
+#: lib/web_web/components/messages_components.ex:290
 #, elixir-autogen, elixir-format
 msgid "Muted until you turn it back on: it stays out of your unread badge."
 msgstr "En sourdine jusqu'à ce que vous la réactiviez : elle n'est pas comptée dans votre badge de non-lus."
 
-#: lib/web_web/components/messages_components.ex:439
-#: lib/web_web/live/friends_live.ex:106
+#: lib/web_web/components/messages_components.ex:458
+#: lib/web_web/live/friends_live.ex:117
 #: lib/web_web/live/messages_live.ex:43
 #: lib/web_web/live/messages_live.ex:610
 #: lib/web_web/live/messages_live.ex:613
@@ -10309,7 +10304,7 @@ msgstr "Personne"
 msgid "Not scanned by an antivirus"
 msgstr "Non analysé par un antivirus"
 
-#: lib/web_web/components/messages_components.ex:270
+#: lib/web_web/components/messages_components.ex:284
 #, elixir-autogen, elixir-format
 msgid "Notifications on: this conversation counts in your unread badge."
 msgstr "Notifications activées : cette conversation compte dans votre badge de non-lus."
@@ -10350,7 +10345,7 @@ msgstr "PNG, JPEG ou WebP jusqu'à 5 Mo, ou PDF jusqu'à 10 Mo."
 msgid "Privacy"
 msgstr "Confidentialité"
 
-#: lib/web_web/components/messages_components.ex:322
+#: lib/web_web/components/messages_components.ex:336
 #: lib/web_web/help.ex:183
 #, elixir-autogen, elixir-format
 msgid "Privacy settings"
@@ -10361,7 +10356,7 @@ msgstr "Réglages de confidentialité"
 msgid "Read receipts"
 msgstr "Accusés de lecture"
 
-#: lib/web_web/components/messages_components.ex:363
+#: lib/web_web/components/messages_components.ex:377
 #, elixir-autogen, elixir-format
 msgid "Remove %{name} from the group? They won't see new messages anymore."
 msgstr "Retirer %{name} du groupe ? Ce membre ne verra plus les nouveaux messages."
@@ -10371,7 +10366,7 @@ msgstr "Retirer %{name} du groupe ? Ce membre ne verra plus les nouveaux messag
 msgid "Remove the attachment"
 msgstr "Retirer la pièce jointe"
 
-#: lib/web_web/components/messages_components.ex:382
+#: lib/web_web/components/messages_components.ex:396
 #, elixir-autogen, elixir-format
 msgid "Rename"
 msgstr "Renommer"
@@ -10454,12 +10449,12 @@ msgstr "Ce membre n'accepte pas vos demandes d'ami."
 msgid "This member is already in the group."
 msgstr "Ce membre fait déjà partie du groupe."
 
-#: lib/web_web/components/messages_components.ex:311
+#: lib/web_web/components/messages_components.ex:325
 #, elixir-autogen, elixir-format
 msgid "Unmute"
 msgstr "Désactiver la sourdine"
 
-#: lib/web_web/components/messages_components.ex:297
+#: lib/web_web/components/messages_components.ex:311
 #, elixir-autogen, elixir-format
 msgid "Until I turn it back on"
 msgstr "Jusqu'à nouvel ordre"
@@ -10514,7 +10509,7 @@ msgstr "Écrivez d'abord un message ou joignez un fichier."
 msgid "You left the group."
 msgstr "Vous avez quitté le groupe."
 
-#: lib/web_web/components/messages_components.ex:453
+#: lib/web_web/components/messages_components.ex:472
 #, elixir-autogen, elixir-format
 msgid "You need at least 2 friends to create a group."
 msgstr "Il vous faut au moins 2 amis pour créer un groupe."
@@ -10536,7 +10531,7 @@ msgstr "Vous : %{text}"
 msgid "Your privacy settings can't be loaded right now."
 msgstr "Vos réglages de confidentialité ne peuvent pas être chargés pour le moment."
 
-#: lib/web_web/components/messages_components.ex:321
+#: lib/web_web/components/messages_components.ex:335
 #, elixir-autogen, elixir-format
 msgid "Your read receipts are off, so you don't see anyone's either."
 msgstr "Vos accusés de lecture sont désactivés : vous ne voyez donc pas non plus ceux des autres."
@@ -10567,10 +10562,10 @@ msgid "%{name}: %{text}"
 msgstr "%{name} : %{text}"
 
 #: lib/web_web/components/layouts.ex:181
-#: lib/web_web/components/messages_components.ex:266
+#: lib/web_web/components/messages_components.ex:280
 #: lib/web_web/components/settings_components.ex:16
 #: lib/web_web/live/legal_live.ex:305
-#: lib/web_web/live/legal_live.ex:433
+#: lib/web_web/live/legal_live.ex:435
 #: lib/web_web/live/notifications_live.ex:12
 #: lib/web_web/live/notifications_live.ex:133
 #, elixir-autogen, elixir-format
@@ -10735,7 +10730,7 @@ msgstr "Tout marquer comme lu"
 
 #: lib/web_web/live/notifications_live.ex:254
 #: lib/web_web/live/notifications_live.ex:255
-#: lib/web_web/offline.ex:432
+#: lib/web_web/offline.ex:434
 #, elixir-autogen, elixir-format
 msgid "Mark as read"
 msgstr "Marquer comme lue"
@@ -11093,7 +11088,7 @@ msgstr "(textes provisoires)."
 msgid "1 year"
 msgstr "1 an"
 
-#: lib/web_web/live/legal_live.ex:494
+#: lib/web_web/live/legal_live.ex:496
 #, elixir-autogen, elixir-format
 msgid "1. What MysticLore is"
 msgstr "1. Ce qu'est MysticLore"
@@ -11113,12 +11108,12 @@ msgstr "De 10 à 4 000 caractères. N'écrivez jamais ici de mot de passe, de c
 msgid "2. What each part of MysticLore keeps, and for how long"
 msgstr "2. Ce que conserve chaque partie de MysticLore, et pendant combien de temps"
 
-#: lib/web_web/live/legal_live.ex:502
+#: lib/web_web/live/legal_live.ex:504
 #, elixir-autogen, elixir-format
 msgid "2. Your account"
 msgstr "2. Votre compte"
 
-#: lib/web_web/live/legal_live.ex:520
+#: lib/web_web/live/legal_live.ex:522
 #, elixir-autogen, elixir-format
 msgid "3. Conduct"
 msgstr "3. Conduite"
@@ -11133,7 +11128,7 @@ msgstr "3. Pourquoi les données sont utilisées"
 msgid "30 days at most; ends when you log out"
 msgstr "30 jours au plus ; prend fin à la déconnexion"
 
-#: lib/web_web/live/legal_live.ex:533
+#: lib/web_web/live/legal_live.ex:535
 #, elixir-autogen, elixir-format
 msgid "4. What you create"
 msgstr "4. Ce que vous créez"
@@ -11143,7 +11138,7 @@ msgstr "4. Ce que vous créez"
 msgid "4. Who else may receive data"
 msgstr "4. Qui d'autre peut recevoir des données"
 
-#: lib/web_web/live/legal_live.ex:551
+#: lib/web_web/live/legal_live.ex:553
 #, elixir-autogen, elixir-format
 msgid "5. Memberships and payments"
 msgstr "5. Abonnements et paiements"
@@ -11153,12 +11148,12 @@ msgstr "5. Abonnements et paiements"
 msgid "5. Your rights"
 msgstr "5. Vos droits"
 
-#: lib/web_web/live/legal_live.ex:570
+#: lib/web_web/live/legal_live.ex:572
 #, elixir-autogen, elixir-format
 msgid "6. Availability and liability"
 msgstr "6. Disponibilité et responsabilité"
 
-#: lib/web_web/live/legal_live.ex:325
+#: lib/web_web/live/legal_live.ex:327
 #, elixir-autogen, elixir-format
 msgid "6. How the data is protected"
 msgstr "6. Comment les données sont protégées"
@@ -11169,12 +11164,12 @@ msgstr "6. Comment les données sont protégées"
 msgid "60 seconds"
 msgstr "60 secondes"
 
-#: lib/web_web/live/legal_live.ex:581
+#: lib/web_web/live/legal_live.ex:583
 #, elixir-autogen, elixir-format
 msgid "7. Related documents"
 msgstr "7. Documents associés"
 
-#: lib/web_web/live/legal_live.ex:438
+#: lib/web_web/live/legal_live.ex:440
 #, elixir-autogen, elixir-format
 msgid "90 days, 500 per member at most; erased when the account is deleted."
 msgstr "90 jours, 500 par membre au plus ; effacées à la suppression du compte."
@@ -11199,7 +11194,7 @@ msgstr "Un export de données peut être téléchargé pendant 24 heures une foi
 msgid "A part of the page says « Temporarily unavailable »"
 msgstr "Une partie de la page indique « Temporairement indisponible »"
 
-#: lib/web_web/live/legal_live.ex:560
+#: lib/web_web/live/legal_live.ex:562
 #, elixir-autogen, elixir-format
 msgid "A plan changes only once the payment provider's signed confirmation is received. A cancellation takes effect at the end of the current period; AI credits are granted each month and don't carry over."
 msgstr "Une formule ne change qu'à réception de la confirmation signée du prestataire de paiement. Une résiliation prend effet à la fin de la période en cours ; les crédits IA sont attribués chaque mois et ne se reportent pas."
@@ -11260,7 +11255,7 @@ msgstr "Paramètres du compte"
 msgid "Account, lessons, membership, messages, personal data: searchable answers."
 msgstr "Compte, leçons, abonnement, messages, données personnelles : des réponses que vous pouvez rechercher."
 
-#: lib/web_web/live/legal_live.ex:413
+#: lib/web_web/live/legal_live.ex:415
 #, elixir-autogen, elixir-format
 msgid "Activities, chat messages, games, invitations; discussions, replies, votes, follows, reports."
 msgstr "Activités, messages de chat, parties, invitations ; discussions, réponses, votes, discussions suivies, signalements."
@@ -11286,7 +11281,7 @@ msgstr "Toutes les places sont prises pour l'instant. Une place peut se libérer
 msgid "All topics"
 msgstr "Tous les sujets"
 
-#: lib/web_web/live/legal_live.ex:505
+#: lib/web_web/live/legal_live.ex:507
 #, elixir-autogen, elixir-format
 msgid "An account needs a valid e-mail address, confirmed by a link, and a password of at least 12 characters. Keep it secret; two-factor authentication is available."
 msgstr "Un compte nécessite une adresse e-mail valide, confirmée par un lien, et un mot de passe d'au moins 12 caractères. Gardez-le secret ; l'authentification à deux facteurs est disponible."
@@ -11316,12 +11311,12 @@ msgstr "Répondre aux demandes envoyées avec le formulaire de contact."
 msgid "Answers about your account, lessons, membership, messages and personal data."
 msgstr "Des réponses sur votre compte, les leçons, l'abonnement, les messages et les données personnelles."
 
-#: lib/web_web/live/legal_live.ex:476
+#: lib/web_web/live/legal_live.ex:478
 #, elixir-autogen, elixir-format
 msgid "Anthropic is configured. You turned « Share my drafts with the AI » on: your drafts can be sent with your requests."
 msgstr "Anthropic est configuré. Vous avez activé « Partager mes brouillons avec le fournisseur d'IA » : vos brouillons peuvent être envoyés avec vos demandes."
 
-#: lib/web_web/live/legal_live.ex:480
+#: lib/web_web/live/legal_live.ex:482
 #, elixir-autogen, elixir-format
 msgid "Anthropic is configured. « Share my drafts with the AI » is off for you: only the brief you type is sent."
 msgstr "Anthropic est configuré. « Partager mes brouillons avec le fournisseur d'IA » est désactivé pour vous : seul le brief que vous saisissez est envoyé."
@@ -11376,12 +11371,12 @@ msgstr "Avant d'écrire"
 msgid "Billing: subscriptions, invoices and AI credits."
 msgstr "Facturation : abonnements, factures et crédits IA."
 
-#: lib/web_web/live/legal_live.ex:621
+#: lib/web_web/live/legal_live.ex:623
 #, elixir-autogen, elixir-format
 msgid "Browser storage"
 msgstr "Stockage du navigateur"
 
-#: lib/web_web/live/legal_live.ex:629
+#: lib/web_web/live/legal_live.ex:631
 #, elixir-autogen, elixir-format
 msgid "Browser storage entries"
 msgstr "Entrées du stockage du navigateur"
@@ -11446,25 +11441,25 @@ msgstr "Contacter l'équipe"
 #: lib/web_web/live/help_live.ex:148
 #: lib/web_web/live/home_live.ex:322
 #: lib/web_web/live/legal_live.ex:120
-#: lib/web_web/live/legal_live.ex:586
-#: lib/web_web/live/legal_live.ex:684
-#: lib/web_web/live/legal_live.ex:786
+#: lib/web_web/live/legal_live.ex:588
+#: lib/web_web/live/legal_live.ex:686
+#: lib/web_web/live/legal_live.ex:788
 #, elixir-autogen, elixir-format
 msgid "Contact us"
 msgstr "Nous contacter"
 
-#: lib/web_web/live/legal_live.ex:752
+#: lib/web_web/live/legal_live.ex:754
 #, elixir-autogen, elixir-format
 msgid "Contrast of the text computed for every theme (at least 4.5:1)."
 msgstr "Contraste du texte calculé pour chaque thème (au moins 4,5:1)."
 
-#: lib/web_web/live/legal_live.ex:709
+#: lib/web_web/live/legal_live.ex:711
 #, elixir-autogen, elixir-format
 msgid "Controls of at least 44 pixels, polite announcements of live changes (new messages, saves, notifications)."
 msgstr "Commandes d'au moins 44 pixels, annonces non intrusives des changements en direct (nouveaux messages, enregistrements, notifications)."
 
 #: lib/web_web/components/layouts.ex:550
-#: lib/web_web/live/legal_live.ex:608
+#: lib/web_web/live/legal_live.ex:610
 #, elixir-autogen, elixir-format
 msgid "Cookies"
 msgstr "Cookies"
@@ -11472,17 +11467,17 @@ msgstr "Cookies"
 #: lib/web_web/components/settings_components.ex:681
 #: lib/web_web/help.ex:255
 #: lib/web_web/legal.ex:26
-#: lib/web_web/live/legal_live.ex:585
+#: lib/web_web/live/legal_live.ex:587
 #, elixir-autogen, elixir-format
 msgid "Cookies and browser storage"
 msgstr "Cookies et stockage du navigateur"
 
-#: lib/web_web/live/legal_live.ex:611
+#: lib/web_web/live/legal_live.ex:613
 #, elixir-autogen, elixir-format
 msgid "Cookies set by this site"
 msgstr "Cookies déposés par ce site"
 
-#: lib/web_web/live/legal_live.ex:768
+#: lib/web_web/live/legal_live.ex:770
 #, elixir-autogen, elixir-format
 msgid "Cover illustrations stay dark in every theme; some small labels (mobile bar, 7-day chart) don't grow beyond 12 pixels."
 msgstr "Les illustrations de couverture restent sombres dans tous les thèmes ; quelques petits libellés (barre mobile, graphique sur 7 jours) ne dépassent pas 12 pixels."
@@ -11527,7 +11522,7 @@ msgstr "Vous n'avez pas trouvé votre réponse ?"
 msgid "Does the studio use a real AI?"
 msgstr "Le studio utilise-t-il une vraie IA ?"
 
-#: lib/web_web/live/legal_live.ex:372
+#: lib/web_web/live/legal_live.ex:374
 #, elixir-autogen, elixir-format
 msgid "E-mail address, username, display name, password hash, profile (bio, pronouns, interests, cover, avatar), preferences, two-factor settings, active sessions (shortened device, truncated IP), sanctions and appeals, support requests."
 msgstr "Adresse e-mail, nom d'utilisateur, nom affiché, empreinte du mot de passe, profil (bio, pronoms, centres d'intérêt, couverture, avatar), préférences, réglages de l'authentification à deux facteurs, sessions actives (appareil abrégé, IP tronquée), sanctions et appels, demandes de support."
@@ -11542,7 +11537,7 @@ msgstr "Envoi des e-mails"
 msgid "Each lesson gives its XP once, the first time you complete it; replaying never adds more. Your level, streak, daily goal and last 7 days are on your dashboard."
 msgstr "Chaque leçon rapporte son XP une seule fois, la première fois que vous la terminez ; la rejouer n'ajoute rien. Votre niveau, votre série, votre objectif quotidien et vos 7 derniers jours figurent sur votre tableau de bord."
 
-#: lib/web_web/live/legal_live.ex:632
+#: lib/web_web/live/legal_live.ex:634
 #, elixir-autogen, elixir-format
 msgid "Entry"
 msgstr "Entrée"
@@ -11628,13 +11623,13 @@ msgstr "Pour toute question sur ces documents ou sur vos données, utilisez le f
 msgid "For example: password, cancel, export"
 msgstr "Par exemple : mot de passe, résilier, export"
 
-#: lib/web_web/live/legal_live.ex:553
+#: lib/web_web/live/legal_live.ex:555
 #, elixir-autogen, elixir-format
 msgid "Free, Premium and VIP plans; the prices shown are demonstration values."
 msgstr "Formules Gratuit, Premium et VIP ; les prix affichés sont des valeurs de démonstration."
 
-#: lib/web_web/components/mystic_components.ex:364
-#: lib/web_web/live/legal_live.ex:400
+#: lib/web_web/components/mystic_components.ex:379
+#: lib/web_web/live/legal_live.ex:402
 #, elixir-autogen, elixir-format
 msgid "Friends and messages"
 msgstr "Amis et messages"
@@ -11644,7 +11639,7 @@ msgstr "Amis et messages"
 msgid "Friends, messages and community"
 msgstr "Amis, messages et communauté"
 
-#: lib/web_web/live/legal_live.ex:402
+#: lib/web_web/live/legal_live.ex:404
 #, elixir-autogen, elixir-format
 msgid "Friends, requests, blocks, privacy settings, conversations, messages, attachments, reports."
 msgstr "Amis, demandes, blocages, réglages de confidentialité, conversations, messages, pièces jointes, signalements."
@@ -11766,7 +11761,7 @@ msgstr "Comment activer l'authentification à deux facteurs ?"
 msgid "How is a studio adventure published?"
 msgstr "Comment une aventure du studio est-elle publiée ?"
 
-#: lib/web_web/live/legal_live.ex:673
+#: lib/web_web/live/legal_live.ex:675
 #, elixir-autogen, elixir-format
 msgid "How to remove them"
 msgstr "Comment les supprimer"
@@ -11781,7 +11776,7 @@ msgstr "Je n'ai pas reçu l'e-mail de confirmation"
 msgid "I forgot my password"
 msgstr "J'ai oublié mon mot de passe"
 
-#: lib/web_web/live/legal_live.ex:782
+#: lib/web_web/live/legal_live.ex:784
 #, elixir-autogen, elixir-format
 msgid "If something blocks you, tell us with the contact form (topic « Report a problem »)."
 msgstr "Si quelque chose vous bloque, dites-le-nous avec le formulaire de contact (sujet « Signaler un problème »)."
@@ -11791,7 +11786,7 @@ msgstr "Si quelque chose vous bloque, dites-le-nous avec le formulaire de contac
 msgid "If the operator configures a ClamAV daemon (clamd), each file attached to a message is sent to it before being stored. ClamAV is software run by the operator, not a company receiving your files (unless the operator chooses a hosted one). Without it, files are accepted and shown as « not scanned »."
 msgstr "Si l'exploitant configure un démon ClamAV (clamd), chaque fichier joint à un message lui est transmis avant d'être stocké. ClamAV est un logiciel exécuté par l'exploitant, pas une entreprise qui reçoit vos fichiers (sauf si l'exploitant choisit un service hébergé). Sans lui, les fichiers sont acceptés et affichés « Non analysé par un antivirus »."
 
-#: lib/web_web/live/legal_live.ex:603
+#: lib/web_web/live/legal_live.ex:605
 #, elixir-autogen, elixir-format
 msgid "If the operator ever adds non-essential cookies (for example audience measurement), a real consent choice must be added before they are set."
 msgstr "Si l'exploitant ajoute un jour des cookies non essentiels (par exemple de mesure d'audience), un vrai choix de consentement devra être ajouté avant qu'ils ne soient déposés."
@@ -11821,7 +11816,7 @@ msgstr "Dans Paramètres › Confidentialité et données, avec votre mot de pas
 msgid "In Settings › Security, scan the QR code with an authenticator app and enter a code. Keep the 10 recovery codes shown once: each one replaces a code if you lose your phone. If you lose both, the team can't restore the access."
 msgstr "Dans Paramètres › Sécurité, scannez le QR code avec une application d'authentification et saisissez un code. Gardez les 10 codes de récupération affichés une seule fois : chacun remplace un code si vous perdez votre téléphone. Si vous perdez les deux, l'équipe ne peut pas rétablir l'accès."
 
-#: lib/web_web/live/legal_live.ex:555
+#: lib/web_web/live/legal_live.ex:557
 #, elixir-autogen, elixir-format
 msgid "In demo payment mode, payment is simulated: no card is asked and no money moves. With Stripe test keys, only Stripe's test cards work."
 msgstr "En mode de paiement de démonstration, le paiement est simulé : aucune carte n'est demandée et aucun argent ne circule. Avec des clés de test Stripe, seules les cartes de test de Stripe fonctionnent."
@@ -11876,7 +11871,7 @@ msgstr "Il a été supprimé, ou il appartient à un autre compte. Demandez un n
 msgid "Kept for"
 msgstr "Durée de conservation"
 
-#: lib/web_web/live/legal_live.ex:760
+#: lib/web_web/live/legal_live.ex:762
 #, elixir-autogen, elixir-format
 msgid "Known limitations"
 msgstr "Limites connues"
@@ -11927,18 +11922,18 @@ msgstr "Leçons et progression"
 msgid "Let's set up your academy"
 msgstr "Préparons votre académie"
 
-#: lib/web_web/live/legal_live.ex:577
+#: lib/web_web/live/legal_live.ex:579
 #, elixir-autogen, elixir-format
 msgid "Liability, applicable law and competent courts:"
 msgstr "Responsabilité, droit applicable et juridictions compétentes :"
 
-#: lib/web_web/live/legal_live.ex:617
-#: lib/web_web/live/legal_live.ex:635
+#: lib/web_web/live/legal_live.ex:619
+#: lib/web_web/live/legal_live.ex:637
 #, elixir-autogen, elixir-format
 msgid "Lifetime"
 msgstr "Durée de vie"
 
-#: lib/web_web/live/legal_live.ex:471
+#: lib/web_web/live/legal_live.ex:473
 #, elixir-autogen, elixir-format
 msgid "Local demo generator: no AI provider receives anything."
 msgstr "Générateur de démonstration local : aucun fournisseur d'IA ne reçoit quoi que ce soit."
@@ -11948,12 +11943,12 @@ msgstr "Générateur de démonstration local : aucun fournisseur d'IA ne reçoi
 msgid "Members choose them in Settings › Preferences (automatic follows your browser). Visitors choose the language at the bottom of every page."
 msgstr "Les membres les choisissent dans Paramètres › Préférences (« Automatique » suit votre navigateur). Les visiteurs choisissent la langue en bas de chaque page."
 
-#: lib/web_web/live/legal_live.ex:343
+#: lib/web_web/live/legal_live.ex:345
 #, elixir-autogen, elixir-format
 msgid "Messages are private between their participants but NOT end-to-end encrypted: the operator can technically read them. Staff tools never open a conversation; only the snapshot of a reported message can be read, with a written reason that is audited."
 msgstr "Les messages sont privés entre leurs participants mais NE sont PAS chiffrés de bout en bout : l'exploitant peut techniquement les lire. Les outils du staff n'ouvrent jamais une conversation ; seul l'instantané d'un message signalé peut être lu, avec un motif écrit, consigné dans le journal d'audit."
 
-#: lib/web_web/live/legal_live.ex:515
+#: lib/web_web/live/legal_live.ex:517
 #, elixir-autogen, elixir-format
 msgid "Minimum age and parental consent:"
 msgstr "Âge minimum et consentement parental :"
@@ -11973,7 +11968,7 @@ msgstr "Module 1"
 msgid "More answers in the help center"
 msgstr "Plus de réponses dans le centre d'aide"
 
-#: lib/web_web/live/legal_live.ex:411
+#: lib/web_web/live/legal_live.ex:413
 #, elixir-autogen, elixir-format
 msgid "Multiplayer and forum"
 msgstr "Multijoueur et forum"
@@ -11993,7 +11988,7 @@ msgstr "Mon accès Premium a pris fin"
 msgid "My answer was refused, but I think it is right"
 msgstr "Ma réponse a été refusée, mais je pense qu'elle est juste"
 
-#: lib/web_web/live/legal_live.ex:496
+#: lib/web_web/live/legal_live.ex:498
 #, elixir-autogen, elixir-format
 msgid "MysticLore is a demonstration of an online academy: adventures, members, prices and payments shown here are fictional. These terms describe how the service works in this version; the operator must complete and validate them before any production use."
 msgstr "MysticLore est la démonstration d'une académie en ligne : les aventures, membres, prix et paiements présentés ici sont fictifs. Ces conditions décrivent le fonctionnement du service dans cette version ; l'exploitant doit les compléter et les valider avant toute mise en production."
@@ -12013,17 +12008,17 @@ msgstr "MysticLore est une démonstration : ses membres de démonstration, ses 
 msgid "MysticLore is made of separate services, each with its own database. This table lists, service by service, what is kept about a member and the retention coded in this version."
 msgstr "MysticLore est composé de services distincts, chacun avec sa propre base de données. Ce tableau indique, service par service, ce qui est conservé sur un membre et la durée de conservation programmée dans cette version."
 
-#: lib/web_web/live/legal_live.ex:598
+#: lib/web_web/live/legal_live.ex:600
 #, elixir-autogen, elixir-format
 msgid "MysticLore only uses the cookies and browser storage it needs to work (and the language cookie you set yourself). There is no analytics, advertising, social-network or third-party cookie, and fonts are served by this site. Strictly necessary storage doesn't need consent, so there is nothing to accept or refuse — and no fake banner."
 msgstr "MysticLore n'utilise que les cookies et le stockage du navigateur nécessaires à son fonctionnement (et le cookie de langue que vous déposez vous-même). Il n'y a aucun cookie de mesure d'audience, de publicité, de réseau social ni de tiers, et les polices sont servies par ce site. Un stockage strictement nécessaire ne demande pas de consentement : il n'y a donc rien à accepter ni à refuser, et pas de faux bandeau."
 
-#: lib/web_web/live/legal_live.ex:614
+#: lib/web_web/live/legal_live.ex:616
 #, elixir-autogen, elixir-format
 msgid "Name"
 msgstr "Nom"
 
-#: lib/web_web/live/legal_live.ex:486
+#: lib/web_web/live/legal_live.ex:488
 #, elixir-autogen, elixir-format
 msgid "No AI key is configured: AI generation is unavailable, nothing is sent."
 msgstr "Aucune clé d'IA n'est configurée : la génération par IA est indisponible, rien n'est envoyé."
@@ -12038,7 +12033,7 @@ msgstr "Aucune réponse ne correspond à votre recherche"
 msgid "No e-mail provider is configured in this version: in development, e-mails stay in a local mailbox on the server and are not sent. Before production, the operator must configure one and name it here:"
 msgstr "Aucun fournisseur d'e-mail n'est configuré dans cette version : en développement, les e-mails restent dans une boîte locale sur le serveur et ne sont pas envoyés. Avant la mise en production, l'exploitant doit en configurer un et le nommer ici :"
 
-#: lib/web_web/live/legal_live.ex:522
+#: lib/web_web/live/legal_live.ex:524
 #, elixir-autogen, elixir-format
 msgid "No harassment, spam or inappropriate content in messages, the forum, activity chats or studio projects. Any member can report a member or a message, and block a member."
 msgstr "Pas de harcèlement, de spam ni de contenu inapproprié dans les messages, le forum, les chats d'activité ou les projets du studio. Tout membre peut signaler un membre ou un message, et bloquer un membre."
@@ -12058,7 +12053,7 @@ msgstr "Non : les aventures gratuites sont ouvertes à tous les membres. Les av
 msgid "Nothing matches these filters."
 msgstr "Rien ne correspond à ces filtres."
 
-#: lib/web_web/live/legal_live.ex:435
+#: lib/web_web/live/legal_live.ex:437
 #, elixir-autogen, elixir-format
 msgid "Notifications received (identifiers and public titles only, never a message text), channel choices, quiet hours and their time zone."
 msgstr "Notifications reçues (identifiants et titres publics seulement, jamais le texte d'un message), choix des canaux, heures calmes et leur fuseau horaire."
@@ -12104,22 +12099,22 @@ msgstr "Exploitant (personne morale)"
 msgid "Optional e-mails and who may contact you: in your settings."
 msgstr "E-mails facultatifs et qui peut vous contacter : dans vos paramètres."
 
-#: lib/web_web/live/legal_live.ex:696
+#: lib/web_web/live/legal_live.ex:698
 #, elixir-autogen, elixir-format
 msgid "Our goal is the WCAG 2.2 level AA. MysticLore has NOT been audited by an external body: we don't claim any conformity level. This statement lists what was built and checked automatically, and what wasn't."
 msgstr "Notre objectif est le niveau AA des WCAG 2.2. MysticLore n'a PAS été audité par un organisme externe : nous ne revendiquons aucun niveau de conformité. Cette déclaration liste ce qui a été mis en place et vérifié automatiquement, et ce qui ne l'a pas été."
 
-#: lib/web_web/live/legal_live.ex:328
+#: lib/web_web/live/legal_live.ex:330
 #, elixir-autogen, elixir-format
 msgid "Passwords are stored hashed (bcrypt), never in clear; two-factor authentication is available, its secrets encrypted at rest."
 msgstr "Les mots de passe sont stockés hachés (bcrypt), jamais en clair ; l'authentification à deux facteurs est disponible et ses secrets sont chiffrés au repos."
 
-#: lib/web_web/live/legal_live.ex:464
+#: lib/web_web/live/legal_live.ex:466
 #, elixir-autogen, elixir-format
 msgid "Payments are disabled."
 msgstr "Les paiements sont désactivés."
 
-#: lib/web_web/live/legal_live.ex:460
+#: lib/web_web/live/legal_live.ex:462
 #, elixir-autogen, elixir-format
 msgid "Payments are simulated locally (demo mode): nothing is sent to Stripe, no money moves."
 msgstr "Les paiements sont simulés localement (mode démonstration) : rien n'est envoyé à Stripe, aucun argent ne circule."
@@ -12155,7 +12150,7 @@ msgstr "Phoenix LiveView active de lui-même ses messages de débogage quand le 
 msgid "Phoenix remembers, for this tab only, that live connections (WebSocket) don't work on your network, to use the slower but compatible mode directly."
 msgstr "Phoenix mémorise, pour cet onglet seulement, que les connexions en direct (WebSocket) ne fonctionnent pas sur votre réseau, afin d'utiliser directement le mode plus lent mais compatible."
 
-#: lib/web_web/live/legal_live.ex:391
+#: lib/web_web/live/legal_live.ex:393
 #, elixir-autogen, elixir-format
 msgid "Plan, subscription status, payment sessions, invoices (amount, period), AI credit ledger."
 msgstr "Formule, état de l'abonnement, sessions de paiement, factures (montant, période), registre des crédits IA."
@@ -12164,7 +12159,7 @@ msgstr "Formule, état de l'abonnement, sessions de paiement, factures (montant,
 #: lib/web_web/components/settings_components.ex:676
 #: lib/web_web/help.ex:201
 #: lib/web_web/legal.ex:24
-#: lib/web_web/live/legal_live.ex:583
+#: lib/web_web/live/legal_live.ex:585
 #, elixir-autogen, elixir-format
 msgid "Privacy notice"
 msgstr "Politique de confidentialité"
@@ -12174,7 +12169,7 @@ msgstr "Politique de confidentialité"
 msgid "Privacy, terms, cookies and accessibility (provisional texts)."
 msgstr "Confidentialité, conditions, cookies et accessibilité (textes provisoires)."
 
-#: lib/web_web/live/legal_live.ex:424
+#: lib/web_web/live/legal_live.ex:426
 #, elixir-autogen, elixir-format
 msgid "Projects, versions, images, collaborators, AI settings, AI requests and results."
 msgstr "Projets, versions, images, collaborateurs, réglages d'IA, demandes à l'IA et résultats."
@@ -12189,8 +12184,8 @@ msgstr "Texte provisoire, à faire valider par un juriste avant toute mise en pr
 msgid "Publication director"
 msgstr "Responsable de la publication"
 
-#: lib/web_web/live/legal_live.ex:616
-#: lib/web_web/live/legal_live.ex:634
+#: lib/web_web/live/legal_live.ex:618
+#: lib/web_web/live/legal_live.ex:636
 #, elixir-autogen, elixir-format
 msgid "Purpose"
 msgstr "Finalité"
@@ -12252,7 +12247,7 @@ msgstr "Immatriculation"
 msgid "Reloading…"
 msgstr "Rechargement…"
 
-#: lib/web_web/live/legal_live.ex:790
+#: lib/web_web/live/legal_live.ex:792
 #, elixir-autogen, elixir-format
 msgid "Remedies if you get no satisfactory answer:"
 msgstr "Recours si vous n'obtenez pas de réponse satisfaisante :"
@@ -12265,7 +12260,7 @@ msgstr "Renouveler VIP"
 
 #: lib/web_web/components/offline_components.ex:177
 #: lib/web_web/help.ex:165
-#: lib/web_web/live/learn_live.ex:407
+#: lib/web_web/live/learn_live.ex:408
 #, elixir-autogen, elixir-format
 msgid "Renew my membership"
 msgstr "Renouveler mon abonnement"
@@ -12326,7 +12321,7 @@ msgstr "Résultats"
 msgid "Retry now"
 msgstr "Réessayer maintenant"
 
-#: lib/web_web/live/legal_live.ex:540
+#: lib/web_web/live/legal_live.ex:542
 #, elixir-autogen, elixir-format
 msgid "Rights on published content:"
 msgstr "Droits sur les contenus publiés :"
@@ -12409,7 +12404,7 @@ msgstr "Service"
 msgid "Set at your request"
 msgstr "Déposé à votre demande"
 
-#: lib/web_web/live/legal_live.ex:615
+#: lib/web_web/live/legal_live.ex:617
 #, elixir-autogen, elixir-format
 msgid "Set by"
 msgstr "Déposé par"
@@ -12419,12 +12414,12 @@ msgstr "Déposé par"
 msgid "Set only when the server asks an open page to reload itself (for example after an update), so that the reload is not repeated in a loop."
 msgstr "Déposé seulement quand le serveur demande à une page ouverte de se recharger (par exemple après une mise à jour), pour que le rechargement ne se répète pas en boucle."
 
-#: lib/web_web/live/legal_live.ex:714
+#: lib/web_web/live/legal_live.ex:716
 #, elixir-autogen, elixir-format
 msgid "Settings applied on every page: reduced motion, high contrast, text up to 150 %, underlined links, captions on by default."
 msgstr "Réglages appliqués sur chaque page : animations réduites, contraste élevé, texte jusqu'à 150 %, liens soulignés, sous-titres activés par défaut."
 
-#: lib/web_web/live/legal_live.ex:468
+#: lib/web_web/live/legal_live.ex:470
 #, elixir-autogen, elixir-format
 msgid "Shown to signed-in members (with their own « share my drafts » choice)."
 msgstr "Affiché aux membres connectés (avec leur propre choix « Partager mes brouillons »)."
@@ -12454,7 +12449,7 @@ msgstr "Certaines informations ne sont pas valides. Vérifiez les champs signal�
 msgid "Something doesn't work"
 msgstr "Quelque chose ne fonctionne pas"
 
-#: lib/web_web/live/legal_live.ex:348
+#: lib/web_web/live/legal_live.ex:350
 #, elixir-autogen, elixir-format
 msgid "Staff actions (moderation, roles, support) are written in an append-only audit log."
 msgstr "Les actions du staff (modération, rôles, support) sont inscrites dans un journal d'audit en ajout seul."
@@ -12485,7 +12480,7 @@ msgstr "Étape %{n} sur %{total}"
 msgid "Still stuck?"
 msgstr "Toujours pas de solution ?"
 
-#: lib/web_web/live/legal_live.ex:633
+#: lib/web_web/live/legal_live.ex:635
 #, elixir-autogen, elixir-format
 msgid "Storage"
 msgstr "Stockage"
@@ -12507,12 +12502,12 @@ msgstr "Récit · Pourquoi les planètes errent-elles ?"
 msgid "Strictly necessary"
 msgstr "Strictement nécessaire"
 
-#: lib/web_web/live/legal_live.ex:456
+#: lib/web_web/live/legal_live.ex:458
 #, elixir-autogen, elixir-format
 msgid "Stripe keys are configured: checkout goes through Stripe."
 msgstr "Des clés Stripe sont configurées : le paiement passe par Stripe."
 
-#: lib/web_web/live/legal_live.ex:704
+#: lib/web_web/live/legal_live.ex:706
 #, elixir-autogen, elixir-format
 msgid "Structured headings, labelled fields with their errors next to them, a « skip to content » link, a visible focus ring."
 msgstr "Titres structurés, champs étiquetés avec leurs erreurs juste à côté, un lien « Aller au contenu », un contour de focus visible."
@@ -12533,7 +12528,7 @@ msgstr "Demandes de support"
 msgid "Support requests can't be loaded right now."
 msgstr "Les demandes de support ne peuvent pas être chargées pour le moment."
 
-#: lib/web_web/live/legal_live.ex:780
+#: lib/web_web/live/legal_live.ex:782
 #, elixir-autogen, elixir-format
 msgid "Tell us about a barrier"
 msgstr "Signalez-nous un obstacle"
@@ -12545,12 +12540,12 @@ msgstr "Signalez-nous un obstacle"
 msgid "Terms of use"
 msgstr "Conditions d'utilisation"
 
-#: lib/web_web/live/legal_live.ex:777
+#: lib/web_web/live/legal_live.ex:779
 #, elixir-autogen, elixir-format
 msgid "The French translation has not been reviewed by a native speaker."
 msgstr "La traduction française n'a pas été relue par une personne de langue maternelle française."
 
-#: lib/web_web/live/legal_live.ex:333
+#: lib/web_web/live/legal_live.ex:335
 #, elixir-autogen, elixir-format
 msgid "The IP address of a session is stored truncated (the last part removed) and the device description is shortened."
 msgstr "L'adresse IP d'une session est stockée tronquée (sans sa dernière partie) et la description de l'appareil est abrégée."
@@ -12575,7 +12570,7 @@ msgstr "Le code exclut des journaux les mots de passe, codes, jetons, textes de 
 msgid "The confirmation link is invalid, was already used, or has expired (links last 7 days). Ask for a new one below; if your account is already confirmed, just log in."
 msgstr "Le lien de confirmation n'est pas valide, a déjà servi ou a expiré (les liens sont valables 7 jours). Demandez-en un nouveau ci-dessous ; si votre compte est déjà confirmé, connectez-vous simplement."
 
-#: lib/web_web/live/legal_live.ex:763
+#: lib/web_web/live/legal_live.ex:765
 #, elixir-autogen, elixir-format
 msgid "The contrast of non-text elements (field borders) is only guaranteed in high contrast mode."
 msgstr "Le contraste des éléments non textuels (bordures des champs) n'est garanti qu'en mode contraste élevé."
@@ -12590,7 +12585,7 @@ msgstr "Le retour sous la réponse explique ce qui était attendu. Si vous pense
 msgid "The language you chose with the selector at the bottom of the page, as a visitor. Only set when you choose one. HttpOnly, SameSite=Lax."
 msgstr "La langue que vous avez choisie avec le sélecteur en bas de page, en tant que visiteur. Déposé seulement quand vous en choisissez une. HttpOnly, SameSite=Lax."
 
-#: lib/web_web/live/legal_live.ex:527
+#: lib/web_web/live/legal_live.ex:529
 #, elixir-autogen, elixir-format
 msgid "The moderation team can remove content, send a warning or restrict an account for a limited time (no messages, forum posts or chat during it). Each decision states its reason and can be appealed once; the appeal is decided by another staff member."
 msgstr "L'équipe de modération peut retirer un contenu, adresser un avertissement ou restreindre un compte pour une durée limitée (ni messages, ni publications sur le forum, ni chat pendant ce temps). Chaque décision indique son motif et peut faire l'objet d'un appel, une seule fois ; l'appel est tranché par un autre membre du staff."
@@ -12600,7 +12595,7 @@ msgstr "L'équipe de modération peut retirer un contenu, adresser un avertissem
 msgid "The operator of this site is responsible for the data described here (the « controller »). This version does not name it:"
 msgstr "L'exploitant de ce site est responsable des données décrites ici (le « responsable du traitement »). Cette version ne le nomme pas :"
 
-#: lib/web_web/live/legal_live.ex:682
+#: lib/web_web/live/legal_live.ex:684
 #, elixir-autogen, elixir-format
 msgid "The operator of this site:"
 msgstr "L'exploitant de ce site :"
@@ -12640,7 +12635,7 @@ msgstr "L'équipe a répondu à votre demande de support (la réponse vous a aus
 msgid "There is no advertising, no tracking for marketing and no sale of data. Legal bases:"
 msgstr "Il n'y a ni publicité, ni pistage à des fins marketing, ni vente de données. Bases légales :"
 
-#: lib/web_web/live/legal_live.ex:359
+#: lib/web_web/live/legal_live.ex:361
 #, elixir-autogen, elixir-format
 msgid "These measures are tested automatically; they are not certified, and automated tests don't replace a security audit."
 msgstr "Ces mesures sont testées automatiquement ; elles ne sont pas certifiées, et des tests automatisés ne remplacent pas un audit de sécurité."
@@ -12665,7 +12660,7 @@ msgstr "Cette session de paiement a expiré"
 msgid "This checkout is already paid"
 msgstr "Cette session de paiement est déjà réglée"
 
-#: lib/web_web/live/legal_live.ex:572
+#: lib/web_web/live/legal_live.ex:574
 #, elixir-autogen, elixir-format
 msgid "This demonstration is provided without any guarantee of availability. When a service doesn't answer, the page says so instead of showing made-up data."
 msgstr "Cette démonstration est fournie sans aucune garantie de disponibilité. Quand un service ne répond pas, la page l'indique au lieu d'afficher des données inventées."
@@ -12690,7 +12685,7 @@ msgstr "Cet export n'existe pas"
 msgid "This export isn't ready yet"
 msgstr "Cet export n'est pas encore prêt"
 
-#: lib/web_web/live/learn_live.ex:402
+#: lib/web_web/live/learn_live.ex:403
 #, elixir-autogen, elixir-format
 msgid "This lesson belongs to a Premium adventure. Your progress is kept: renew your membership to continue where you stopped."
 msgstr "Cette leçon fait partie d'une aventure Premium. Votre progression est conservée : renouvelez votre abonnement pour reprendre là où vous en étiez."
@@ -12760,42 +12755,42 @@ msgstr "Sujet"
 msgid "Try other words, browse the topics, or ask the team."
 msgstr "Essayez d'autres mots, parcourez les thèmes ou posez la question à l'équipe."
 
-#: lib/web_web/live/legal_live.ex:465
+#: lib/web_web/live/legal_live.ex:467
 #, elixir-autogen, elixir-format
 msgid "Unknown right now (the billing service doesn't answer)."
 msgstr "Inconnu pour le moment (le service de facturation ne répond pas)."
 
-#: lib/web_web/live/legal_live.ex:488
+#: lib/web_web/live/legal_live.ex:490
 #, elixir-autogen, elixir-format
 msgid "Unknown right now (the studio service doesn't answer)."
 msgstr "Inconnu pour le moment (le service du studio ne répond pas)."
 
-#: lib/web_web/live/legal_live.ex:386
+#: lib/web_web/live/legal_live.ex:388
 #, elixir-autogen, elixir-format
 msgid "Until the account is deleted."
 msgstr "Jusqu'à la suppression du compte."
 
-#: lib/web_web/live/legal_live.ex:376
+#: lib/web_web/live/legal_live.ex:378
 #, elixir-autogen, elixir-format
 msgid "Until the account is deleted. Sessions: 30 days without use. Links sent by e-mail: 7 days (confirmation), 1 hour (password), 24 hours (new e-mail). Data exports: 24 hours. Support requests: 180 days after they are closed (365 days at most without activity)."
 msgstr "Jusqu'à la suppression du compte. Sessions : 30 jours sans utilisation. Liens envoyés par e-mail : 7 jours (confirmation), 1 heure (mot de passe), 24 heures (nouvel e-mail). Exports de données : 24 heures. Demandes de support : 180 jours après leur clôture (365 jours au plus sans activité)."
 
-#: lib/web_web/live/legal_live.ex:417
+#: lib/web_web/live/legal_live.ex:419
 #, elixir-autogen, elixir-format
 msgid "Until the account is deleted; contributions seen by others then stay as « Deleted member »."
 msgstr "Jusqu'à la suppression du compte ; les contributions vues par d'autres restent ensuite sous le nom « Membre supprimé »."
 
-#: lib/web_web/live/legal_live.ex:395
+#: lib/web_web/live/legal_live.ex:397
 #, elixir-autogen, elixir-format
 msgid "Until the account is deleted; invoices and the credit ledger are then kept without personal data."
 msgstr "Jusqu'à la suppression du compte ; les factures et le registre des crédits sont ensuite conservés sans données personnelles."
 
-#: lib/web_web/live/legal_live.ex:428
+#: lib/web_web/live/legal_live.ex:430
 #, elixir-autogen, elixir-format
 msgid "Until the account is deleted; shared or published projects are kept without their owner."
 msgstr "Jusqu'à la suppression du compte ; les projets partagés ou publiés sont conservés sans leur propriétaire."
 
-#: lib/web_web/live/legal_live.ex:406
+#: lib/web_web/live/legal_live.ex:408
 #, elixir-autogen, elixir-format
 msgid "Until the account is deleted; your messages then stay visible to the other participants as « Deleted member », your attachments' files are erased."
 msgstr "Jusqu'à la suppression du compte ; vos messages restent ensuite visibles des autres participants sous le nom « Membre supprimé », et les fichiers de vos pièces jointes sont effacés."
@@ -12805,7 +12800,7 @@ msgstr "Jusqu'à la suppression du compte ; vos messages restent ensuite visibl
 msgid "Up to 6. They order the adventures we recommend to you."
 msgstr "Jusqu'à 6. Ils ordonnent les aventures que nous vous recommandons."
 
-#: lib/web_web/live/legal_live.ex:338
+#: lib/web_web/live/legal_live.ex:340
 #, elixir-autogen, elixir-format
 msgid "Uploaded images are cleaned of their metadata (location, camera) before being stored."
 msgstr "Les images téléversées sont débarrassées de leurs métadonnées (lieu, appareil photo) avant d'être stockées."
@@ -12826,7 +12821,7 @@ msgstr "Utilisé seulement si l'exploitant configure des clés Stripe (des clés
 msgid "Version %{version} · last updated %{date}"
 msgstr "Version %{version} · mise à jour le %{date}"
 
-#: lib/web_web/live/legal_live.ex:719
+#: lib/web_web/live/legal_live.ex:721
 #, elixir-autogen, elixir-format
 msgid "Video lessons with captions (English and French) and a transcript; simulations described in a table; mini-games playable with the keyboard; charts doubled by a table."
 msgstr "Leçons vidéo avec sous-titres (anglais et français) et transcription ; simulations décrites dans un tableau ; mini-jeux jouables au clavier ; graphiques doublés d'un tableau."
@@ -12840,11 +12835,6 @@ msgstr "Visiteur"
 #, elixir-autogen, elixir-format
 msgid "We aim for WCAG 2.2 AA and check the layout, the targets and the contrast automatically, but there has been no external audit: the accessibility statement lists what was checked and the known limitations."
 msgstr "Nous visons le niveau AA des WCAG 2.2 et vérifions automatiquement la mise en page, la taille des cibles et le contraste, mais aucun audit externe n'a eu lieu : la déclaration d'accessibilité liste ce qui a été vérifié et les limites connues."
-
-#: lib/web_web/live/legal_live.ex:321
-#, elixir-autogen, elixir-format
-msgid "We don't promise a response time for requests sent with the contact form."
-msgstr "Nous ne promettons aucun délai de réponse aux demandes envoyées avec le formulaire de contact."
 
 #: lib/web_web/live/contact_live.ex:221
 #, elixir-autogen, elixir-format
@@ -12901,7 +12891,7 @@ msgstr "Ce que chaque partie de MysticLore conserve à votre sujet et pendant co
 msgid "What each part of MysticLore keeps about you, for how long, who else may receive it, and your rights."
 msgstr "Ce que chaque partie de MysticLore conserve à votre sujet, pendant combien de temps, qui d'autre peut le recevoir, et vos droits."
 
-#: lib/web_web/live/legal_live.ex:701
+#: lib/web_web/live/legal_live.ex:703
 #, elixir-autogen, elixir-format
 msgid "What is in place"
 msgstr "Ce qui est en place"
@@ -12911,7 +12901,7 @@ msgstr "Ce qui est en place"
 msgid "What kinds of lessons are there?"
 msgstr "Quels types de leçons y a-t-il ?"
 
-#: lib/web_web/live/legal_live.ex:735
+#: lib/web_web/live/legal_live.ex:737
 #, elixir-autogen, elixir-format
 msgid "What was checked, and how"
 msgstr "Ce qui a été vérifié, et comment"
@@ -12946,7 +12936,7 @@ msgstr "Qui peut voir mon profil ?"
 msgid "Who can send me messages?"
 msgstr "Qui peut m'envoyer des messages ?"
 
-#: lib/web_web/live/legal_live.ex:680
+#: lib/web_web/live/legal_live.ex:682
 #, elixir-autogen, elixir-format
 msgid "Who is responsible"
 msgstr "Qui est responsable"
@@ -12956,7 +12946,7 @@ msgstr "Qui est responsable"
 msgid "Who runs MysticLore"
 msgstr "Qui exploite MysticLore"
 
-#: lib/web_web/live/legal_live.ex:596
+#: lib/web_web/live/legal_live.ex:598
 #, elixir-autogen, elixir-format
 msgid "Why there is no consent banner"
 msgstr "Pourquoi il n'y a pas de bandeau de consentement"
@@ -12966,7 +12956,7 @@ msgstr "Pourquoi il n'y a pas de bandeau de consentement"
 msgid "Why was I sent back to the login page?"
 msgstr "Pourquoi la page de connexion s'affiche-t-elle de nouveau ?"
 
-#: lib/web_web/live/legal_live.ex:565
+#: lib/web_web/live/legal_live.ex:567
 #, elixir-autogen, elixir-format
 msgid "Withdrawal, refunds and prices including taxes:"
 msgstr "Rétractation, remboursements et prix toutes taxes comprises :"
@@ -12986,7 +12976,7 @@ msgstr "Créer sa propre aventure"
 msgid "Yes, in Settings › Accessibility: text up to 150 %, high contrast, reduced motion, underlined links and captions by default, applied on every page and every device you use."
 msgstr "Oui, dans Paramètres › Accessibilité : texte jusqu'à 150 %, contraste élevé, animations réduites, liens soulignés et sous-titres par défaut, appliqués sur chaque page et sur chacun de vos appareils."
 
-#: lib/web_web/live/legal_live.ex:510
+#: lib/web_web/live/legal_live.ex:512
 #, elixir-autogen, elixir-format
 msgid "You can export your data or delete your account at any time from your settings; a deletion happens after 30 days and can be cancelled until then."
 msgstr "Vous pouvez exporter vos données ou supprimer votre compte à tout moment depuis vos paramètres ; une suppression a lieu après 30 jours et peut être annulée d'ici là."
@@ -13023,15 +13013,15 @@ msgstr "Vous reviendrez à la page où vous étiez."
 
 #: lib/web_web/live/welcome_live.ex:166
 #, elixir-autogen, elixir-format
-msgid "You're all set. Enjoy your first chapter!"
-msgstr "Tout est prêt. Bon premier chapitre !"
+msgid "You're all set. Your first chapter is ready."
+msgstr "Tout est prêt. Votre premier chapitre vous attend."
 
-#: lib/web_web/live/learn_live.ex:398
+#: lib/web_web/live/learn_live.ex:399
 #, elixir-autogen, elixir-format
 msgid "Your Premium access ended on %{date}"
 msgstr "Votre accès Premium a pris fin le %{date}"
 
-#: lib/web_web/live/learn_live.ex:399
+#: lib/web_web/live/learn_live.ex:400
 #, elixir-autogen, elixir-format
 msgid "Your Premium access has ended"
 msgstr "Votre accès Premium a pris fin"
@@ -13067,7 +13057,7 @@ msgstr "Votre thème VIP est en pause"
 msgid "Your VIP theme is paused and the device setting is used instead. It comes back as soon as your VIP membership is active again."
 msgstr "Votre thème VIP est en pause et le réglage de l'appareil est utilisé à la place. Il reviendra dès que votre abonnement VIP sera de nouveau actif."
 
-#: lib/web_web/live/legal_live.ex:638
+#: lib/web_web/live/legal_live.ex:640
 #, elixir-autogen, elixir-format
 msgid "Your browser's time zone is sent when a live page connects, to show dates in your time; it is not stored (except as the time zone of your quiet hours, when you save them)."
 msgstr "Le fuseau horaire de votre navigateur est transmis quand une page en direct se connecte, pour afficher les dates à votre heure ; il n'est pas conservé (sauf comme fuseau de vos heures calmes, quand vous les enregistrez)."
@@ -13107,7 +13097,7 @@ msgstr "Votre message"
 msgid "Your message is kept as described in the"
 msgstr "Votre message est conservé comme le décrit la"
 
-#: lib/web_web/live/legal_live.ex:535
+#: lib/web_web/live/legal_live.ex:537
 #, elixir-autogen, elixir-format
 msgid "Your messages, forum posts and studio projects remain visible to the people they were shared with, also after your account is deleted (as « Deleted member »). A studio adventure is published in the catalogue only after automatic checks, your declarations and a review by the staff."
 msgstr "Vos messages, publications du forum et projets du studio restent visibles des personnes avec qui ils ont été partagés, y compris après la suppression de votre compte (sous le nom « Membre supprimé »). Une aventure du studio n'est publiée dans le catalogue qu'après des contrôles automatiques, vos déclarations et un examen par le staff."
@@ -13182,7 +13172,7 @@ msgstr "registre et numéro d'immatriculation, numéro de TVA le cas échéant"
 msgid "competent authority"
 msgstr "autorité compétente"
 
-#: lib/web_web/live/legal_live.ex:792
+#: lib/web_web/live/legal_live.ex:794
 #, elixir-autogen, elixir-format
 msgid "competent authority or ombudsman"
 msgstr "autorité compétente ou médiateur"
@@ -13222,7 +13212,7 @@ msgstr "hébergeur et lieu de stockage des données"
 msgid "legal basis of each purpose, to be determined with a lawyer"
 msgstr "base légale de chaque finalité, à déterminer avec un juriste"
 
-#: lib/web_web/live/legal_live.ex:542
+#: lib/web_web/live/legal_live.ex:544
 #, elixir-autogen, elixir-format
 msgid "licence granted to the operator and to other members"
 msgstr "licence accordée à l'exploitant et aux autres membres"
@@ -13247,7 +13237,7 @@ msgstr "nom"
 msgid "name and legal form"
 msgstr "dénomination et forme juridique"
 
-#: lib/web_web/live/legal_live.ex:683
+#: lib/web_web/live/legal_live.ex:685
 #, elixir-autogen, elixir-format
 msgid "name of the operator"
 msgstr "nom de l'exploitant"
@@ -13278,8 +13268,8 @@ msgstr "politique de confidentialité"
 msgid "retention period of the audit log"
 msgstr "durée de conservation du journal d'audit"
 
-#: lib/web_web/live/legal_live.ex:516
-#: lib/web_web/live/legal_live.ex:566
+#: lib/web_web/live/legal_live.ex:518
+#: lib/web_web/live/legal_live.ex:568
 #, elixir-autogen, elixir-format
 msgid "rules to be set by the operator"
 msgstr "règles à fixer par l'exploitant"
@@ -13289,12 +13279,12 @@ msgstr "règles à fixer par l'exploitant"
 msgid "terms of use"
 msgstr "conditions d'utilisation"
 
-#: lib/web_web/live/legal_live.ex:578
+#: lib/web_web/live/legal_live.ex:580
 #, elixir-autogen, elixir-format
 msgid "to be written with a lawyer"
 msgstr "à rédiger avec un juriste"
 
-#: lib/web_web/components/mystic_components.ex:254
+#: lib/web_web/components/mystic_components.ex:269
 #, elixir-autogen, elixir-format
 msgid "Deleted member"
 msgstr "Membre supprimé"
@@ -13314,7 +13304,7 @@ msgstr "Seulement si l'exploitant a configuré une clé d'IA. Sans clé, la gén
 msgid "Only if the operator configures them. « On this server » says what THIS server is set to do right now."
 msgstr "Seulement si l'exploitant les configure. La mention « Sur ce serveur » indique ce que CE serveur est réglé pour faire en ce moment."
 
-#: lib/web_web/live/legal_live.ex:546
+#: lib/web_web/live/legal_live.ex:548
 #, elixir-autogen, elixir-format
 msgid "Texts proposed by the AI in the studio are suggestions to review: you decide what you keep. Without an AI key, AI generation is unavailable in production; outside production, a demo generator labelled « DEMO MODE » is used."
 msgstr "Les textes proposés par l'IA dans le studio sont des suggestions à relire : vous décidez de ce que vous gardez. Sans clé d'IA, la génération par IA est indisponible en production ; hors production, un générateur de démonstration marqué « MODE DÉMO » est utilisé."
@@ -13342,22 +13332,22 @@ msgctxt "support request status"
 msgid "Received"
 msgstr "Reçue"
 
-#: lib/web_web/live/legal_live.ex:656
+#: lib/web_web/live/legal_live.ex:658
 #, elixir-autogen, elixir-format
 msgid "A device that never connects again keeps its copies until they expire (%{days} days at most after the download, never after the end of the paid period); an expired copy is no longer shown and is deleted as soon as a MysticLore page opens on that device."
 msgstr "Un appareil qui ne se reconnecte jamais garde ses copies jusqu'à leur expiration (%{days} jours au plus après le téléchargement, jamais après la fin de la période payée) ; une copie expirée n'est plus affichée et elle est supprimée dès qu'une page MysticLore s'ouvre sur cet appareil."
 
-#: lib/web_web/offline.ex:344
+#: lib/web_web/offline.ex:346
 #, elixir-autogen, elixir-format
 msgid "A synchronization is already running in another tab."
 msgstr "Une synchronisation est déjà en cours dans un autre onglet."
 
-#: lib/web_web/live/legal_live.ex:383
+#: lib/web_web/live/legal_live.ex:385
 #, elixir-autogen, elixir-format
 msgid "Adventures followed, lesson progress, notes, drafts, XP, badges, and the receipt of each answer synchronized from an offline lesson (its result, so that it is never counted twice)."
 msgstr "Aventures suivies, progression dans les leçons, notes, brouillons, XP, badges, et le reçu de chaque réponse synchronisée depuis une leçon hors ligne (son résultat, pour qu'elle ne soit jamais comptée deux fois)."
 
-#: lib/web_web/offline.ex:413
+#: lib/web_web/offline.ex:415
 #, elixir-autogen, elixir-format
 msgid "All offline lessons"
 msgstr "Toutes les leçons hors ligne"
@@ -13367,12 +13357,12 @@ msgstr "Toutes les leçons hors ligne"
 msgid "Already synchronized earlier: nothing was counted twice."
 msgstr "Déjà synchronisé auparavant : rien n'a été compté deux fois."
 
-#: lib/web_web/offline.ex:423
+#: lib/web_web/offline.ex:425
 #, elixir-autogen, elixir-format
 msgid "Answer saved on this device, waiting for synchronization. It is NOT checked yet: the server checks it when you're back online, and it counts on the day it is synchronized."
 msgstr "Réponse enregistrée sur cet appareil, en attente de synchronisation. Elle n'est PAS encore corrigée : le serveur la corrige quand vous êtes de nouveau en ligne, et elle compte pour le jour de sa synchronisation."
 
-#: lib/web_web/live/legal_live.ex:662
+#: lib/web_web/live/legal_live.ex:664
 #, elixir-autogen, elixir-format
 msgid "Answers given offline stay on the device until they are synchronized: they are sent only for the member who gave them, and checked by the server."
 msgstr "Les réponses données hors ligne restent sur l'appareil jusqu'à leur synchronisation : elles ne sont envoyées que pour le membre qui les a données, et corrigées par le serveur."
@@ -13387,12 +13377,12 @@ msgstr "Les réponses données hors ligne attendent sur cet appareil : le serve
 msgid "Anyone using this device can read the copy: it isn't protected against copying. Logging out deletes it."
 msgstr "Toute personne qui utilise cet appareil peut lire la copie : elle n'est pas protégée contre la copie. La déconnexion la supprime."
 
-#: lib/web_web/offline.ex:320
+#: lib/web_web/offline.ex:322
 #, elixir-autogen, elixir-format
 msgid "Available offline until %{date}"
 msgstr "Disponible hors ligne jusqu'au %{date}"
 
-#: lib/web_web/offline.ex:363
+#: lib/web_web/offline.ex:365
 #, elixir-autogen, elixir-format
 msgid "Available offline until %{date}: open it from the offline page, even without a connection."
 msgstr "Disponible hors ligne jusqu'au %{date} : ouvrez-la depuis la page hors ligne, même sans connexion."
@@ -13402,48 +13392,48 @@ msgstr "Disponible hors ligne jusqu'au %{date} : ouvrez-la depuis la page hors 
 msgid "Can I read lessons without a connection?"
 msgstr "Puis-je lire des leçons sans connexion ?"
 
-#: lib/web_web/offline.ex:351
+#: lib/web_web/offline.ex:353
 #, elixir-autogen, elixir-format
 msgid "Checked on %{date}"
 msgstr "Résultat du %{date}"
 
-#: lib/web_web/offline.ex:358
+#: lib/web_web/offline.ex:360
 #, elixir-autogen, elixir-format
 msgid "Checking this device…"
 msgstr "Vérification de cet appareil…"
 
 #: lib/web_web/components/offline_components.ex:150
-#: lib/web_web/offline.ex:382
+#: lib/web_web/offline.ex:384
 #, elixir-autogen, elixir-format
 msgid "Clear offline data"
 msgstr "Effacer les données hors ligne"
 
-#: lib/web_web/offline.ex:383
+#: lib/web_web/offline.ex:385
 #, elixir-autogen, elixir-format
 msgid "Clearing…"
 msgstr "Effacement…"
 
-#: lib/web_web/offline.ex:385
+#: lib/web_web/offline.ex:387
 #, elixir-autogen, elixir-format
 msgid "Delete every offline lesson, every answer waiting for synchronization and the offline page from this device?"
 msgstr "Supprimer de cet appareil toutes les leçons hors ligne, toutes les réponses en attente de synchronisation et la page hors ligne ?"
 
-#: lib/web_web/offline.ex:360
+#: lib/web_web/offline.ex:362
 #, elixir-autogen, elixir-format
 msgid "Download again"
 msgstr "Télécharger de nouveau"
 
-#: lib/web_web/offline.ex:321
+#: lib/web_web/offline.ex:323
 #, elixir-autogen, elixir-format
 msgid "Downloaded on %{date}"
 msgstr "Téléchargée le %{date}"
 
-#: lib/web_web/offline.ex:371
+#: lib/web_web/offline.ex:373
 #, elixir-autogen, elixir-format
 msgid "Downloading needs a connection."
 msgstr "Le téléchargement nécessite une connexion."
 
-#: lib/web_web/offline.ex:361
+#: lib/web_web/offline.ex:363
 #, elixir-autogen, elixir-format
 msgid "Downloading…"
 msgstr "Téléchargement…"
@@ -13460,7 +13450,7 @@ msgstr "Gardez cette leçon sur cet appareil pour la lire et y répondre sans co
 
 #: lib/web_web/components/offline_components.ex:141
 #: lib/web_web/controllers/offline_html/shell.html.heex:100
-#: lib/web_web/offline.ex:350
+#: lib/web_web/offline.ex:352
 #, elixir-autogen, elixir-format
 msgid "Last synchronization"
 msgstr "Dernière synchronisation"
@@ -13470,19 +13460,19 @@ msgstr "Dernière synchronisation"
 msgid "Lessons on this device"
 msgstr "Leçons sur cet appareil"
 
-#: lib/web_web/offline.ex:380
+#: lib/web_web/offline.ex:382
 #, elixir-autogen, elixir-format
 msgid "Lessons on this device: %{count}"
 msgstr "Leçons sur cet appareil : %{count}"
 
 #: lib/web_web/controllers/offline_controller.ex:165
-#: lib/web_web/offline.ex:337
+#: lib/web_web/offline.ex:339
 #, elixir-autogen, elixir-format
 msgid "Log in to synchronize: your answers stay on this device until then (they are only sent for the member who gave them)."
 msgstr "Connectez-vous pour synchroniser : vos réponses restent sur cet appareil d'ici là (elles ne sont envoyées que pour le membre qui les a données)."
 
 #: lib/web_web/components/offline_components.ex:64
-#: lib/web_web/offline.ex:359
+#: lib/web_web/offline.ex:361
 #, elixir-autogen, elixir-format
 msgid "Make available offline"
 msgstr "Rendre disponible hors ligne"
@@ -13492,12 +13482,12 @@ msgstr "Rendre disponible hors ligne"
 msgid "Marked as read"
 msgstr "Marquée comme lue"
 
-#: lib/web_web/offline.ex:434
+#: lib/web_web/offline.ex:436
 #, elixir-autogen, elixir-format
 msgid "Marked as read on this device, waiting for synchronization. It counts on the day it is synchronized."
 msgstr "Marquée comme lue sur cet appareil, en attente de synchronisation. Cela compte pour le jour de la synchronisation."
 
-#: lib/web_web/offline.ex:437
+#: lib/web_web/offline.ex:439
 #, elixir-autogen, elixir-format
 msgid "Marked as read: waiting for synchronization."
 msgstr "Marquée comme lue : en attente de synchronisation."
@@ -13507,39 +13497,39 @@ msgstr "Marquée comme lue : en attente de synchronisation."
 msgid "MysticLore"
 msgstr "MysticLore"
 
-#: lib/web_web/offline.ex:415
+#: lib/web_web/offline.ex:417
 #, elixir-autogen, elixir-format
 msgid "Needs a connection"
 msgstr "Connexion nécessaire"
 
-#: lib/web_web/offline.ex:401
+#: lib/web_web/offline.ex:403
 #, elixir-autogen, elixir-format
 msgid "No lesson is available offline on this device. When you're online, open a premium story or quiz and choose « Make available offline »."
 msgstr "Aucune leçon n'est disponible hors ligne sur cet appareil. Quand vous êtes en ligne, ouvrez un récit ou un quiz premium et choisissez « Rendre disponible hors ligne »."
 
-#: lib/web_web/offline.ex:379
+#: lib/web_web/offline.ex:381
 #, elixir-autogen, elixir-format
 msgid "No lesson is kept on this device for offline reading."
 msgstr "Aucune leçon n'est gardée sur cet appareil pour la lecture hors ligne."
 
 #: lib/web_web/offline.ex:178
-#: lib/web_web/offline.ex:266
-#: lib/web_web/offline.ex:271
+#: lib/web_web/offline.ex:268
+#: lib/web_web/offline.ex:273
 #, elixir-autogen, elixir-format
 msgid "Not checked"
 msgstr "Non prise en compte"
 
-#: lib/web_web/offline.ex:255
+#: lib/web_web/offline.ex:257
 #, elixir-autogen, elixir-format
 msgid "Not checked: the lesson changed"
 msgstr "Non prise en compte : la leçon a changé"
 
-#: lib/web_web/offline.ex:305
+#: lib/web_web/offline.ex:307
 #, elixir-autogen, elixir-format
 msgid "Not checked: your Premium access ended"
 msgstr "Non prise en compte : votre accès Premium a pris fin"
 
-#: lib/web_web/offline.ex:335
+#: lib/web_web/offline.ex:337
 #, elixir-autogen, elixir-format
 msgid "Nothing is waiting for synchronization."
 msgstr "Rien n'est en attente de synchronisation."
@@ -13565,17 +13555,17 @@ msgstr "Les copies hors ligne nécessitent une période payée en cours, et la v
 msgid "Offline copy"
 msgstr "Copie hors ligne"
 
-#: lib/web_web/offline.ex:417
+#: lib/web_web/offline.ex:419
 #, elixir-autogen, elixir-format
 msgid "Offline copy: it stays on this device until %{date}. Anyone using this device can read it."
 msgstr "Copie hors ligne : elle reste sur cet appareil jusqu'au %{date}. Toute personne qui utilise cet appareil peut la lire."
 
-#: lib/web_web/offline.ex:393
+#: lib/web_web/offline.ex:395
 #, elixir-autogen, elixir-format
 msgid "Offline data deleted from this device."
 msgstr "Données hors ligne supprimées de cet appareil."
 
-#: lib/web_web/live/legal_live.ex:353
+#: lib/web_web/live/legal_live.ex:355
 #, elixir-autogen, elixir-format
 msgid "Offline lesson copies are kept by your browser on your device as they are: they are not encrypted there and not protected against copying."
 msgstr "Les copies des leçons hors ligne sont gardées telles quelles par votre navigateur sur votre appareil : elles n'y sont ni chiffrées ni protégées contre la copie."
@@ -13596,8 +13586,8 @@ msgstr "Leçons hors ligne"
 msgid "Offline lessons are kept by this browser's scripts: turn JavaScript on to read them."
 msgstr "Les leçons hors ligne sont gérées par les scripts du site dans ce navigateur : activez JavaScript pour les lire."
 
-#: lib/web_web/live/legal_live.ex:643
-#: lib/web_web/live/legal_live.ex:669
+#: lib/web_web/live/legal_live.ex:645
+#: lib/web_web/live/legal_live.ex:671
 #, elixir-autogen, elixir-format
 msgid "Offline lessons on this device"
 msgstr "Leçons hors ligne sur cet appareil"
@@ -13622,7 +13612,7 @@ msgstr "Sur cet appareil"
 msgid "Only if you choose « Make available offline »: the copies of premium lessons (their text and questions, never the answers), your member identifier, the version and the download and expiry dates of each copy, the answers and finished stories waiting for synchronization, and the results of the last synchronization."
 msgstr "Seulement si vous choisissez « Rendre disponible hors ligne » : les copies de leçons premium (leur texte et leurs questions, jamais les réponses), votre identifiant de membre, la version et les dates de téléchargement et d'expiration de chaque copie, les réponses et les récits terminés en attente de synchronisation, et les résultats de la dernière synchronisation."
 
-#: lib/web_web/live/legal_live.ex:443
+#: lib/web_web/live/legal_live.ex:445
 #, elixir-autogen, elixir-format
 msgid "Only if you download lessons: copies of premium lessons (text and questions, never the answers), your member identifier, download and expiry dates, answers waiting for synchronization. Kept by your browser, not by our servers."
 msgstr "Seulement si vous téléchargez des leçons : copies de leçons premium (texte et questions, jamais les réponses), votre identifiant de membre, dates de téléchargement et d'expiration, réponses en attente de synchronisation. Gardées par votre navigateur, pas par nos serveurs."
@@ -13638,18 +13628,18 @@ msgid "Open the offline copy"
 msgstr "Ouvrir la copie hors ligne"
 
 #: lib/web_web/components/offline_components.ex:147
-#: lib/web_web/offline.ex:394
+#: lib/web_web/offline.ex:396
 #, elixir-autogen, elixir-format
 msgid "Open the offline page"
 msgstr "Ouvrir la page hors ligne"
 
-#: lib/web_web/offline.ex:414
+#: lib/web_web/offline.ex:416
 #, elixir-autogen, elixir-format
 msgid "Open the online lesson"
 msgstr "Ouvrir la leçon en ligne"
 
 #: lib/web_web/components/offline_components.ex:70
-#: lib/web_web/offline.ex:345
+#: lib/web_web/offline.ex:347
 #, elixir-autogen, elixir-format
 msgid "Remove from this device"
 msgstr "Retirer de cet appareil"
@@ -13659,7 +13649,7 @@ msgstr "Retirer de cet appareil"
 msgid "Removed as soon as the page connects"
 msgstr "Supprimée dès que la page se connecte"
 
-#: lib/web_web/offline.ex:421
+#: lib/web_web/offline.ex:423
 #, elixir-autogen, elixir-format
 msgid "Save my answer"
 msgstr "Enregistrer ma réponse"
@@ -13669,17 +13659,17 @@ msgstr "Enregistrer ma réponse"
 msgid "Service worker"
 msgstr "Service worker"
 
-#: lib/web_web/offline.ex:322
+#: lib/web_web/offline.ex:324
 #, elixir-autogen, elixir-format
 msgid "Size on this device: %{size}"
 msgstr "Taille sur cet appareil : %{size}"
 
-#: lib/web_web/offline.ex:381
+#: lib/web_web/offline.ex:383
 #, elixir-autogen, elixir-format
 msgid "Space used on this device: %{size}"
 msgstr "Espace utilisé sur cet appareil : %{size}"
 
-#: lib/web_web/offline.ex:279
+#: lib/web_web/offline.ex:281
 #, elixir-autogen, elixir-format
 msgid "Still waiting"
 msgstr "Toujours en attente"
@@ -13689,44 +13679,44 @@ msgstr "Toujours en attente"
 msgid "Synchronization"
 msgstr "Synchronisation"
 
-#: lib/web_web/offline.ex:334
+#: lib/web_web/offline.ex:336
 #, elixir-autogen, elixir-format
 msgid "Synchronization finished."
 msgstr "Synchronisation terminée."
 
-#: lib/web_web/offline.ex:331
+#: lib/web_web/offline.ex:333
 #, elixir-autogen, elixir-format
 msgid "Synchronization needs a connection: it starts by itself when the connection is back."
 msgstr "La synchronisation nécessite une connexion : elle démarre d'elle-même au retour de la connexion."
 
 #: lib/web_web/components/offline_components.ex:136
 #: lib/web_web/controllers/offline_html/shell.html.heex:90
-#: lib/web_web/offline.ex:328
+#: lib/web_web/offline.ex:330
 #, elixir-autogen, elixir-format
 msgid "Synchronize now"
 msgstr "Synchroniser maintenant"
 
-#: lib/web_web/offline.ex:329
+#: lib/web_web/offline.ex:331
 #, elixir-autogen, elixir-format
 msgid "Synchronizing…"
 msgstr "Synchronisation…"
 
-#: lib/web_web/offline.ex:281
+#: lib/web_web/offline.ex:283
 #, elixir-autogen, elixir-format
 msgid "The academy can't check answers right now (%{reason}). Your answer stays waiting on this device and will be sent again."
 msgstr "L'académie ne peut pas corriger les réponses pour le moment (%{reason}). Votre réponse reste en attente sur cet appareil et sera renvoyée."
 
-#: lib/web_web/live/legal_live.ex:651
+#: lib/web_web/live/legal_live.ex:653
 #, elixir-autogen, elixir-format
 msgid "The copy is not protected against copying: anyone using this device, or able to read its storage, can read it."
 msgstr "La copie n'est pas protégée contre la copie : toute personne qui utilise cet appareil, ou qui peut lire son stockage, peut la lire."
 
-#: lib/web_web/offline.ex:373
+#: lib/web_web/offline.ex:375
 #, elixir-autogen, elixir-format
 msgid "The download didn't finish, nothing was kept. Please try again in a moment."
 msgstr "Le téléchargement n'a pas abouti, rien n'a été gardé. Réessayez dans un instant."
 
-#: lib/web_web/offline.ex:439
+#: lib/web_web/offline.ex:441
 #, elixir-autogen, elixir-format
 msgid "The offline data of the previous member was deleted from this device: another member is signed in."
 msgstr "Les données hors ligne du membre précédent ont été supprimées de cet appareil : un autre membre est connecté."
@@ -13736,43 +13726,43 @@ msgstr "Les données hors ligne du membre précédent ont été supprimées de c
 msgid "The premium stories and quizzes you made available offline, readable without a connection. Answers given here wait on this device until the server checks them."
 msgstr "Les récits et quiz premium que vous avez rendus disponibles hors ligne, lisibles sans connexion. Les réponses données ici attendent sur cet appareil que le serveur les corrige."
 
-#: lib/web_web/offline.ex:341
+#: lib/web_web/offline.ex:343
 #, elixir-autogen, elixir-format
 msgid "The synchronization didn't finish: your answers stay waiting on this device and will be sent again."
 msgstr "La synchronisation n'a pas abouti : vos réponses restent en attente sur cet appareil et seront renvoyées."
 
-#: lib/web_web/offline.ex:349
+#: lib/web_web/offline.ex:351
 #, elixir-autogen, elixir-format
 msgid "This browser can't keep lessons for offline reading."
 msgstr "Ce navigateur ne peut pas garder de leçons pour la lecture hors ligne."
 
-#: lib/web_web/offline.ex:368
+#: lib/web_web/offline.ex:370
 #, elixir-autogen, elixir-format
 msgid "This lesson changed since you downloaded it: download it again to read its current version offline."
 msgstr "Cette leçon a changé depuis son téléchargement : téléchargez-la de nouveau pour lire sa version actuelle hors ligne."
 
 #: lib/web_web/offline.ex:133
-#: lib/web_web/offline.ex:267
+#: lib/web_web/offline.ex:269
 #, elixir-autogen, elixir-format
 msgid "This lesson doesn't exist anymore."
 msgstr "Cette leçon n'existe plus."
 
-#: lib/web_web/offline.ex:410
+#: lib/web_web/offline.ex:412
 #, elixir-autogen, elixir-format
 msgid "This lesson isn't available offline on this device: it was removed, it expired, or it was never downloaded."
 msgstr "Cette leçon n'est pas disponible hors ligne sur cet appareil : elle a été retirée, elle a expiré, ou elle n'a jamais été téléchargée."
 
-#: lib/web_web/offline.ex:256
+#: lib/web_web/offline.ex:258
 #, elixir-autogen, elixir-format
 msgid "This lesson was updated after you downloaded it. Your answer wasn't checked against a different statement: open the lesson again to answer its current version."
 msgstr "Cette leçon a été mise à jour après son téléchargement. Votre réponse n'a pas été corrigée sur un autre énoncé : ouvrez de nouveau la leçon pour répondre à sa version actuelle."
 
-#: lib/web_web/offline.ex:405
+#: lib/web_web/offline.ex:407
 #, elixir-autogen, elixir-format
 msgid "This page needs a connection: « %{path} » can't be shown offline. Your downloaded lessons are below."
 msgstr "Cette page nécessite une connexion : « %{path} » ne peut pas s'afficher hors ligne. Vos leçons téléchargées sont ci-dessous."
 
-#: lib/web_web/offline.ex:308
+#: lib/web_web/offline.ex:310
 #, elixir-autogen, elixir-format
 msgid "This saved answer is incomplete or damaged, so it can't be checked."
 msgstr "Cette réponse enregistrée est incomplète ou endommagée : elle ne peut pas être corrigée."
@@ -13789,23 +13779,23 @@ msgstr "Jusqu'à la prochaine mise à jour du site, votre déconnexion, « Effa
 msgid "Until the tab is closed"
 msgstr "Jusqu'à la fermeture de l'onglet"
 
-#: lib/web_web/offline.ex:323
+#: lib/web_web/offline.ex:325
 #, elixir-autogen, elixir-format
 msgid "Version %{revision} of the lesson"
 msgstr "Version %{revision} de la leçon"
 
-#: lib/web_web/offline.ex:324
+#: lib/web_web/offline.ex:326
 #, elixir-autogen, elixir-format
 msgid "Waiting for synchronization"
 msgstr "En attente de synchronisation"
 
 #: lib/web_web/components/layouts.ex:618
-#: lib/web_web/offline.ex:325
+#: lib/web_web/offline.ex:327
 #, elixir-autogen, elixir-format
 msgid "Waiting for synchronization: %{count}"
 msgstr "En attente de synchronisation : %{count}"
 
-#: lib/web_web/offline.ex:389
+#: lib/web_web/offline.ex:391
 #, elixir-autogen, elixir-format
 msgid "Waiting for synchronization: %{count}. These answers were never checked and will be lost. Delete everything anyway?"
 msgstr "En attente de synchronisation : %{count}. Ces réponses n'ont jamais été corrigées et seront perdues. Tout supprimer quand même ?"
@@ -13820,12 +13810,12 @@ msgstr "Avec un abonnement Premium ou VIP, les récits et quiz des aventures pre
 msgid "You seem to be offline. Live pages can't save anything until the connection is back, but your offline lessons still work."
 msgstr "Vous semblez hors ligne. Les pages en direct ne peuvent rien enregistrer tant que la connexion n'est pas rétablie, mais vos leçons hors ligne fonctionnent toujours."
 
-#: lib/web_web/offline.ex:326
+#: lib/web_web/offline.ex:328
 #, elixir-autogen, elixir-format
 msgid "You're offline."
 msgstr "Vous êtes hors ligne."
 
-#: lib/web_web/offline.ex:327
+#: lib/web_web/offline.ex:329
 #, elixir-autogen, elixir-format
 msgid "You're online."
 msgstr "Vous êtes en ligne."
@@ -13840,7 +13830,7 @@ msgstr "Votre accès Premium a pris fin le %{date} : les leçons premium gardé
 msgid "Your Premium access has ended: the premium lessons kept on this device for offline reading were deleted."
 msgstr "Votre accès Premium a pris fin : les leçons premium gardées sur cet appareil pour la lecture hors ligne ont été supprimées."
 
-#: lib/web_web/offline.ex:427
+#: lib/web_web/offline.ex:429
 #, elixir-autogen, elixir-format
 msgid "Your answer « %{answer} » is waiting for synchronization: you can answer again once it has been checked."
 msgstr "Votre réponse « %{answer} » est en attente de synchronisation : vous pourrez répondre de nouveau une fois qu'elle aura été corrigée."
@@ -13850,27 +13840,27 @@ msgstr "Votre réponse « %{answer} » est en attente de synchronisation : vo
 msgid "Your connection or the live connection to MysticLore was lost: until it is back, the buttons that save something are disabled, so nothing looks saved when it isn't. « Retry now » reconnects at once. Lessons you made available offline still work from the offline page: their answers wait on the device and are sent when the connection is back."
 msgstr "Votre connexion, ou la connexion en direct à MysticLore, a été perdue : tant qu'elle n'est pas rétablie, les boutons qui enregistrent quelque chose sont désactivés, pour que rien ne paraisse enregistré à tort. « Réessayer maintenant » reconnecte immédiatement. Les leçons que vous avez rendues disponibles hors ligne fonctionnent toujours depuis la page hors ligne : leurs réponses attendent sur l'appareil et sont envoyées au retour de la connexion."
 
-#: lib/web_web/live/legal_live.ex:441
+#: lib/web_web/live/legal_live.ex:443
 #, elixir-autogen, elixir-format
 msgid "Your device (offline lessons)"
 msgstr "Votre appareil (leçons hors ligne)"
 
-#: lib/web_web/offline.ex:348
+#: lib/web_web/offline.ex:350
 #, elixir-autogen, elixir-format
 msgid "“%{title}” expired and was removed from this device."
 msgstr "La copie de « %{title} » a expiré et a été retirée de cet appareil."
 
-#: lib/web_web/offline.ex:346
+#: lib/web_web/offline.ex:348
 #, elixir-autogen, elixir-format
 msgid "“%{title}” was removed from this device."
 msgstr "La copie de « %{title} » a été retirée de cet appareil."
 
-#: lib/web_web/live/legal_live.ex:447
+#: lib/web_web/live/legal_live.ex:449
 #, elixir-autogen, elixir-format
 msgid "%{days} days at most per copy and never after the end of your paid period. Everything is deleted at logout, when another member logs in on the device, or from your settings; when your Premium access ends, the copies are deleted (answers still waiting stay, and are refused with the reason if the access is still over when they are synchronized). A device that never reconnects keeps its copies until they expire."
 msgstr "%{days} jours au plus par copie, et jamais après la fin de votre période payée. Tout est supprimé à la déconnexion, quand un autre membre se connecte sur l'appareil, ou depuis vos paramètres ; à la fin de votre accès Premium, les copies sont supprimées (les réponses encore en attente restent, et sont refusées avec la raison si l'accès est toujours terminé lors de leur synchronisation). Un appareil qui ne se reconnecte jamais garde ses copies jusqu'à leur expiration."
 
-#: lib/web_web/live/legal_live.ex:645
+#: lib/web_web/live/legal_live.ex:647
 #, elixir-autogen, elixir-format
 msgid "A lesson made available offline is a copy kept by your browser on this device. The copy, the service worker and its cache are created only when you choose « Make available offline », because they are needed for what you asked (reading without a connection): like the other entries, they are treated as necessary, without a consent banner — to be confirmed by a lawyer, like the rest of this provisional text."
 msgstr "Une leçon rendue disponible hors ligne est une copie gardée par votre navigateur sur cet appareil. La copie, le service worker et son cache ne sont créés que lorsque vous choisissez « Rendre disponible hors ligne », car ils sont nécessaires à ce que vous avez demandé (lire sans connexion) : comme les autres entrées, ils sont considérés comme nécessaires, sans bandeau de consentement. Ce point reste à faire confirmer par un juriste, comme le reste de ce texte provisoire."
@@ -13880,12 +13870,12 @@ msgstr "Une leçon rendue disponible hors ligne est une copie gardée par votre 
 msgid "Each copy expires after %{days} days at most and never after the end of your paid period; an expired copy is deleted. When your Premium access ends, the copies are deleted (answers still waiting stay, and are refused with the reason if the access is still over when they are synchronized). Everything is deleted when you log out, when another member logs in on this device and with « Clear offline data » in your settings."
 msgstr "Chaque copie expire au bout de %{days} jours au plus, et jamais après la fin de votre période payée ; une copie expirée est supprimée. À la fin de votre accès Premium, les copies sont supprimées (les réponses encore en attente restent, et sont refusées avec la raison si l'accès est toujours terminé lors de leur synchronisation). Tout est supprimé à la déconnexion, quand un autre membre se connecte sur cet appareil et avec « Effacer les données hors ligne » dans vos paramètres."
 
-#: lib/web_web/live/legal_live.ex:623
+#: lib/web_web/live/legal_live.ex:625
 #, elixir-autogen, elixir-format
 msgid "For visitors, MysticLore's own scripts store nothing in the browser. The framework that runs the live pages (Phoenix LiveView) uses the first entries below; the last three serve the offline lessons and exist only on a device where a member chose « Make available offline »."
 msgstr "Pour les visiteurs, les scripts propres à MysticLore ne stockent rien dans le navigateur. Le framework qui fait fonctionner les pages en direct (Phoenix LiveView) utilise les premières entrées ci-dessous ; les trois dernières servent aux leçons hors ligne et n'existent que sur un appareil où un membre a choisi « Rendre disponible hors ligne »."
 
-#: lib/web_web/live/legal_live.ex:675
+#: lib/web_web/live/legal_live.ex:677
 #, elixir-autogen, elixir-format
 msgid "Logging out ends your session and asks the browser to delete this site's storage (offline lessons, answers waiting for synchronization, the service worker and its files); your browser's settings delete cookies and site data at any time (you'll then need to log in again). « Clear offline data » in the settings deletes all of it (offline lessons, answers waiting for synchronization, the service worker and its files) without logging out."
 msgstr "La déconnexion met fin à votre session et demande au navigateur de supprimer le stockage de ce site (leçons hors ligne, réponses en attente de synchronisation, le service worker et ses fichiers) ; les réglages de votre navigateur suppriment à tout moment les cookies et les données du site (il faudra alors vous reconnecter). « Effacer les données hors ligne », dans les paramètres, supprime tout cela (leçons hors ligne, réponses en attente de synchronisation, le service worker et ses fichiers) sans vous déconnecter."
@@ -13910,42 +13900,42 @@ msgstr "Jusqu'à votre déconnexion (le serveur demande alors au navigateur de l
 msgid "With a Premium or VIP membership, the stories and quizzes of Premium adventures can be kept on your device: choose « Make available offline » on the lesson page, then open them from the offline page, even without a connection. A copy stays %{days} days at most and never after the end of your paid period. Offline, your quiz answers and the stories you finish wait on the device — they are never marked right or wrong there: the server checks them when you're back online, they count on the day they are synchronized, and the same answer is never counted twice. If a lesson changed in the meantime, or your Premium access ended, the waiting answer is refused with the reason. A downloaded copy sits on the device unprotected: anyone using the device can read it, and a device that never reconnects keeps it until it expires. Logging out, another member logging in on the device and « Clear offline data » delete everything; the end of your Premium access deletes the copies."
 msgstr "Avec un abonnement Premium ou VIP, les récits et quiz des aventures premium peuvent être gardés sur votre appareil : choisissez « Rendre disponible hors ligne » sur la page de la leçon, puis ouvrez-les depuis la page hors ligne, même sans connexion. Une copie reste %{days} jours au plus, et jamais après la fin de votre période payée. Hors ligne, vos réponses aux quiz et les récits que vous terminez attendent sur l'appareil, sans y être déclarés justes ou faux : le serveur les vérifie quand vous êtes de nouveau en ligne, ils comptent pour le jour de leur synchronisation, et une même réponse n'est jamais comptée deux fois. Si une leçon a changé entre-temps, ou si votre accès Premium a pris fin, la réponse en attente est refusée avec la raison. Une copie téléchargée reste sur l'appareil sans protection : toute personne qui utilise l'appareil peut la lire, et un appareil qui ne se reconnecte jamais la garde jusqu'à son expiration. La déconnexion, la connexion d'un autre membre sur l'appareil et « Effacer les données hors ligne » suppriment tout ; la fin de votre accès Premium supprime les copies."
 
-#: lib/web_web/components/mystic_components.ex:362
+#: lib/web_web/components/mystic_components.ex:377
 #, elixir-autogen, elixir-format
 msgid "All free adventures"
 msgstr "Toutes les aventures gratuites"
 
-#: lib/web_web/components/mystic_components.ex:366
+#: lib/web_web/components/mystic_components.ex:381
 #, elixir-autogen, elixir-format
 msgid "All premium adventures"
 msgstr "Toutes les aventures premium"
 
-#: lib/web_web/live/legal_live.ex:738
+#: lib/web_web/live/legal_live.ex:740
 #, elixir-autogen, elixir-format
 msgid "Automatically, in Chrome, with the axe-core tool (rules of WCAG 2.0, 2.1 and 2.2, levels A and AA): the pages and their main states (forms with errors, dialogs, menus, offline banner, lesson player of each format), in the dark and light themes, with high contrast, in English and in French. The contrast of text on gradients is measured on the displayed page."
 msgstr "Automatiquement, dans Chrome, avec l'outil axe-core (règles WCAG 2.0, 2.1 et 2.2, niveaux A et AA) : les pages et leurs principaux états (formulaires en erreur, dialogues, menus, bandeau hors ligne, lecteur de leçon de chaque format), dans les thèmes sombre et clair, en contraste élevé, en anglais et en français. Le contraste du texte posé sur un dégradé est mesuré sur la page affichée."
 
-#: lib/web_web/live/legal_live.ex:743
+#: lib/web_web/live/legal_live.ex:745
 #, elixir-autogen, elixir-format
 msgid "By scripts, in Chrome: keyboard-only paths (log in, lesson, message, forum topic, settings, offline page), visible focus never fully hidden, target size, reduced motion, text spacing, zoom at 200 %, pasting allowed when logging in, help link at the same place, status messages announced."
 msgstr "Par des scripts, dans Chrome : parcours au clavier seul (connexion, leçon, message, sujet du forum, paramètres, page hors ligne), focus visible et jamais entièrement masqué, taille des cibles, animations réduites, espacement du texte, zoom à 200 %, collage autorisé à la connexion, lien d'aide toujours au même endroit, messages de statut annoncés."
 
-#: lib/web_web/components/mystic_components.ex:365
+#: lib/web_web/components/mystic_components.ex:380
 #, elixir-autogen, elixir-format
 msgid "Everything in Free"
 msgstr "Tout ce qu'inclut la formule Gratuit"
 
-#: lib/web_web/components/mystic_components.ex:367
+#: lib/web_web/components/mystic_components.ex:382
 #, elixir-autogen, elixir-format
 msgid "Everything in Premium"
 msgstr "Tout ce qu'inclut la formule Premium"
 
-#: lib/web_web/live/legal_live.ex:729
+#: lib/web_web/live/legal_live.ex:731
 #, elixir-autogen, elixir-format
 msgid "Keyboard use, checked on the main pages: every control can be reached with Tab in the order of the page, dialogs close with Escape and give the focus back, and no action needs dragging."
 msgstr "Utilisation au clavier, vérifiée sur les pages principales : chaque contrôle s'atteint avec Tab dans l'ordre de la page, les dialogues se ferment avec Échap et rendent le focus, et aucune action n'exige de glisser-déposer."
 
-#: lib/web_web/live/legal_live.ex:748
+#: lib/web_web/live/legal_live.ex:750
 #, elixir-autogen, elixir-format
 msgid "No horizontal scrolling and no control smaller than 44 pixels on the main pages at 320, 390, 768, 1024 and 1440 pixels; pages at 390 pixels with the text at 150 %."
 msgstr "Aucun défilement horizontal et aucun contrôle de moins de 44 pixels sur les pages principales à 320, 390, 768, 1 024 et 1 440 pixels ; pages à 390 pixels avec le texte à 150 %."
@@ -13955,27 +13945,27 @@ msgstr "Aucun défilement horizontal et aucun contrôle de moins de 44 pixels su
 msgid "Simulated (local)"
 msgstr "Simulé (local)"
 
-#: lib/web_web/components/mystic_components.ex:368
+#: lib/web_web/components/mystic_components.ex:383
 #, elixir-autogen, elixir-format
 msgid "Supports new adventure development"
 msgstr "Soutient la création de nouvelles aventures"
 
-#: lib/web_web/live/legal_live.ex:724
+#: lib/web_web/live/legal_live.ex:726
 #, elixir-autogen, elixir-format
 msgid "The pages are laid out from 320 pixels wide without horizontal scrolling, in English and in French (checked automatically, see below)."
 msgstr "Les pages s'affichent dès 320 pixels de large sans défilement horizontal, en anglais et en français (vérifié automatiquement, voir ci-dessous)."
 
-#: lib/web_web/live/legal_live.ex:755
+#: lib/web_web/live/legal_live.ex:757
 #, elixir-autogen, elixir-format
 msgid "These automated checks don't prove conformity. Not done: tests with screen readers (NVDA, JAWS, VoiceOver) and other assistive technologies, an external audit, tests in other browsers than Chrome."
 msgstr "Ces vérifications automatiques ne prouvent pas la conformité. Non réalisés : des tests avec des lecteurs d'écran (NVDA, JAWS, VoiceOver) et d'autres technologies d'assistance, un audit externe, des tests dans d'autres navigateurs que Chrome."
 
-#: lib/web_web/live/legal_live.ex:773
+#: lib/web_web/live/legal_live.ex:775
 #, elixir-autogen, elixir-format
 msgid "With the text alone enlarged to 200 % (without zooming the page), a few lessons with wide content need horizontal scrolling."
 msgstr "Avec le texte seul agrandi à 200 % (sans zoomer la page), quelques leçons au contenu large demandent un défilement horizontal."
 
-#: lib/web_web/components/mystic_components.ex:363
+#: lib/web_web/components/mystic_components.ex:378
 #, elixir-autogen, elixir-format
 msgid "XP, levels and streaks"
 msgstr "XP, niveaux et séries"
@@ -14011,7 +14001,7 @@ msgstr "%{period} ans"
 msgid "(one turn every %{period} years)"
 msgstr "(un tour tous les %{period} ans)"
 
-#: lib/web_web/components/lesson_formats.ex:455
+#: lib/web_web/components/lesson_formats.ex:563
 #, elixir-autogen, elixir-format
 msgid "A stable, nearly circular orbit: eccentricity %{eccentricity}, one turn every %{period} years."
 msgstr "Une orbite stable, presque circulaire : excentricité %{eccentricity}, un tour tous les %{period} ans."
@@ -14036,7 +14026,7 @@ msgstr "Les atomes ne sont pas conservés : les totaux changent d'un passage à
 msgid "Distance"
 msgstr "Distance"
 
-#: lib/web_web/components/lesson_formats.ex:417
+#: lib/web_web/components/lesson_formats.ex:525
 #, elixir-autogen, elixir-format
 msgid "Every atom is conserved, but the coefficients share a common factor: use the smallest whole numbers."
 msgstr "Tous les atomes sont conservés, mais les coefficients ont un facteur commun : prenez les plus petits nombres entiers."
@@ -14046,7 +14036,7 @@ msgstr "Tous les atomes sont conservés, mais les coefficients ont un facteur co
 msgid "Every atom is conserved."
 msgstr "Tous les atomes sont conservés."
 
-#: lib/web_web/components/lesson_formats.ex:413
+#: lib/web_web/components/lesson_formats.ex:521
 #, elixir-autogen, elixir-format
 msgid "Every atom is conserved: the equation is balanced."
 msgstr "Tous les atomes sont conservés : l'équation est équilibrée."
@@ -14068,7 +14058,7 @@ msgstr "En %{t} ans, la planète n'a pas fait de tour complet"
 msgid "Its distance from the star stayed between %{closest} and %{farthest} AU: eccentricity %{eccentricity} (0 is a perfect circle)."
 msgstr "Sa distance à l'étoile est restée entre %{closest} et %{farthest} UA : excentricité %{eccentricity} (0 correspond à un cercle parfait)."
 
-#: lib/web_web/components/lesson_formats.ex:427
+#: lib/web_web/components/lesson_formats.ex:535
 #, elixir-autogen, elixir-format
 msgid "Not balanced yet: %{element} has %{count} atom on the left and %{right} on the right. Atoms are never created or destroyed."
 msgid_plural "Not balanced yet: %{element} has %{count} atoms on the left and %{right} on the right. Atoms are never created or destroyed."
@@ -14080,12 +14070,12 @@ msgstr[1] "Pas encore équilibrée : %{count} atomes %{element} à gauche, %{ri
 msgid "Pass"
 msgstr "Passage"
 
-#: lib/web_web/components/lesson_formats.ex:447
+#: lib/web_web/components/lesson_formats.ex:555
 #, elixir-autogen, elixir-format
 msgid "The orbit closes, but it is too elongated (eccentricity %{eccentricity}): adjust the speed to make it rounder."
 msgstr "L'orbite se referme, mais elle est trop allongée (excentricité %{eccentricity}) : ajustez la vitesse pour l'arrondir."
 
-#: lib/web_web/components/lesson_formats.ex:443
+#: lib/web_web/components/lesson_formats.ex:551
 #, elixir-autogen, elixir-format
 msgid "The planet did not complete enough full orbits in the simulated time."
 msgstr "La planète n'a pas fait assez de tours complets pendant la durée simulée."
@@ -14095,7 +14085,7 @@ msgstr "La planète n'a pas fait assez de tours complets pendant la durée simul
 msgid "The planet escaped beyond 100 AU after %{t} years: the star's gravity could not hold it."
 msgstr "La planète s'est échappée au-delà de 100 UA au bout de %{t} ans : la gravité de l'étoile n'a pas pu la retenir."
 
-#: lib/web_web/components/lesson_formats.ex:440
+#: lib/web_web/components/lesson_formats.ex:548
 #, elixir-autogen, elixir-format
 msgid "The planet escaped: it was too fast for the star's gravity to hold it."
 msgstr "La planète s'est échappée : elle allait trop vite pour que la gravité de l'étoile la retienne."
@@ -14105,7 +14095,7 @@ msgstr "La planète s'est échappée : elle allait trop vite pour que la gravit
 msgid "The planet fell into its star after %{t} years. Closest distance %{distance} AU."
 msgstr "La planète est tombée sur son étoile au bout de %{t} ans. Distance minimale : %{distance} UA."
 
-#: lib/web_web/components/lesson_formats.ex:437
+#: lib/web_web/components/lesson_formats.ex:545
 #, elixir-autogen, elixir-format
 msgid "The planet fell into its star: it was too slow for its orbit."
 msgstr "La planète est tombée sur son étoile : elle allait trop lentement pour son orbite."
@@ -14171,3 +14161,154 @@ msgid "%{count} of %{total} earned"
 msgid_plural "%{count} of %{total} earned"
 msgstr[0] "%{count} obtenu sur %{total}"
 msgstr[1] "%{count} obtenus sur %{total}"
+
+#: lib/web_web/components/lesson_formats.ex:452
+#, elixir-autogen, elixir-format
+msgid "%{count} of %{total} items is in the right place. Keep going."
+msgid_plural "%{count} of %{total} items are in the right place. Keep going."
+msgstr[0] "%{count} élément sur %{total} est à la bonne place. Continuez."
+msgstr[1] "%{count} éléments sur %{total} sont à la bonne place. Continuez."
+
+#: lib/web_web/components/lesson_formats.ex:467
+#, elixir-autogen, elixir-format
+msgid "%{count} of %{total} stars is in the right place in your path."
+msgid_plural "%{count} of %{total} stars are in the right place in your path."
+msgstr[0] "%{count} étoile sur %{total} est à la bonne place dans votre tracé."
+msgstr[1] "%{count} étoiles sur %{total} sont à la bonne place dans votre tracé."
+
+#: lib/web_web/components/lesson_formats.ex:513
+#, elixir-autogen, elixir-format
+msgid "%{list} and %{last}"
+msgstr "%{list} et %{last}"
+
+#: lib/web_web/components/lesson_formats.ex:495
+#, elixir-autogen, elixir-format
+msgid "A loop needs an indented body."
+msgstr "Une boucle a besoin d'un corps indenté."
+
+#: lib/web_web/components/lesson_formats.ex:474
+#, elixir-autogen, elixir-format
+msgid "Correct."
+msgstr "Bonne réponse."
+
+#: lib/web_web/components/lesson_formats.ex:420
+#, elixir-autogen, elixir-format
+msgid "Every sapling got water, but by hand. Let a for loop over range(%{n}) do the watering."
+msgstr "Chaque pousse a été arrosée, mais à la main. Laissez une boucle for sur range(%{n}) faire l'arrosage."
+
+#: lib/web_web/components/lesson_formats.ex:443
+#, elixir-autogen, elixir-format
+msgid "Everything is in the right order, in %{count} move (fewest possible: %{fewest})."
+msgid_plural "Everything is in the right order, in %{count} moves (fewest possible: %{fewest})."
+msgstr[0] "Tout est dans le bon ordre, en %{count} déplacement (minimum possible : %{fewest})."
+msgstr[1] "Tout est dans le bon ordre, en %{count} déplacements (minimum possible : %{fewest})."
+
+#: lib/web_web/components/lesson_formats.ex:490
+#, elixir-autogen, elixir-format
+msgid "Loop syntax: for plant in range(3): then an indented water(plant) line."
+msgstr "Syntaxe de la boucle : for plant in range(3): puis une ligne water(plant) indentée."
+
+#: lib/web_web/components/lesson_formats.ex:496
+#, elixir-autogen, elixir-format
+msgid "Nested loops are not supported."
+msgstr "Les boucles imbriquées ne sont pas prises en charge."
+
+#: lib/web_web/components/lesson_formats.ex:475
+#, elixir-autogen, elixir-format
+msgid "Not quite. Try again."
+msgstr "Pas tout à fait. Réessayez."
+
+#: lib/web_web/components/lesson_formats.ex:437
+#, elixir-autogen, elixir-format
+msgid "Script error: %{message}"
+msgstr "Erreur dans le script : %{message}"
+
+#: lib/web_web/components/lesson_formats.ex:479
+#, elixir-autogen, elixir-format
+msgid "Script too long (%{max} bytes at most)."
+msgstr "Script trop long (%{max} octets au plus)."
+
+#: lib/web_web/components/lesson_formats.ex:463
+#, elixir-autogen, elixir-format
+msgid "Select the stars in order to draw the constellation."
+msgstr "Sélectionnez les étoiles dans l'ordre pour tracer la constellation."
+
+#: lib/web_web/components/lesson_formats.ex:460
+#, elixir-autogen, elixir-format
+msgid "The constellation shines: every star is linked in the right order."
+msgstr "La constellation brille : chaque étoile est reliée dans le bon ordre."
+
+#: lib/web_web/components/lesson_formats.ex:414
+#, elixir-autogen, elixir-format
+msgid "The grove drinks: plants %{plants} were each watered exactly once by your loop."
+msgstr "Le bosquet boit : les plants %{plants} ont chacun été arrosés une seule fois par votre boucle."
+
+#: lib/web_web/components/lesson_formats.ex:484
+#, elixir-autogen, elixir-format
+msgid "Too many lines (%{max} at most)."
+msgstr "Trop de lignes (%{max} au plus)."
+
+#: lib/web_web/components/lesson_formats.ex:506
+#, elixir-autogen, elixir-format
+msgid "Too many steps (%{max} at most)."
+msgstr "Trop d'étapes (%{max} au plus)."
+
+#: lib/web_web/components/lesson_formats.ex:487
+#, elixir-autogen, elixir-format
+msgid "Unexpected indentation: %{line}"
+msgstr "Indentation inattendue : %{line}"
+
+#: lib/web_web/components/lesson_formats.ex:503
+#, elixir-autogen, elixir-format
+msgid "Unknown instruction: %{line}"
+msgstr "Instruction inconnue : %{line}"
+
+#: lib/web_web/components/lesson_formats.ex:500
+#, elixir-autogen, elixir-format
+msgid "Unknown name: %{name}. Only the loop variable can be watered by name."
+msgstr "Nom inconnu : %{name}. Seule la variable de la boucle peut être arrosée par son nom."
+
+#: lib/web_web/components/lesson_formats.ex:481
+#, elixir-autogen, elixir-format
+msgid "Write at least one instruction."
+msgstr "Écrivez au moins une instruction."
+
+#: lib/web_web/components/lesson_formats.ex:428
+#, elixir-autogen, elixir-format
+msgid "You watered plants [%{watered}]. Water plants %{plants}, each exactly once, with a loop."
+msgstr "Vous avez arrosé les plants [%{watered}]. Arrosez les plants %{plants}, chacun une seule fois, avec une boucle."
+
+#: lib/web_web/components/lesson_formats.ex:493
+#, elixir-autogen, elixir-format
+msgid "range is limited to %{max} iterations."
+msgstr "range est limité à %{max} itérations."
+
+#: lib/web_web/components/layouts/root.html.heex:18
+#, elixir-autogen, elixir-format
+msgid "Short lessons that begin with a story, followed by a quiz or a little code exercise. Learn alone or with friends."
+msgstr "Des leçons courtes qui commencent par une histoire, suivies d'un quiz ou d'un petit exercice de code. On apprend seul ou entre amis."
+
+#: lib/web_web/live/legal_live.ex:321
+#, elixir-autogen, elixir-format
+msgid "For your personal data, the law sets a response within one month of the request (Article 12 of the GDPR), which can be extended by two months for a complex request: you are then told why."
+msgstr "Pour vos données personnelles, la loi impose une réponse dans un délai d'un mois après la demande (article 12 du RGPD), prolongeable de deux mois pour une demande complexe : on vous en indique alors la raison."
+
+#: lib/web_web/live/multiplayer/lobby_live.ex:1028
+#, elixir-autogen, elixir-format
+msgid "Doesn't accept activity invitations"
+msgstr "N'accepte pas les invitations aux activités"
+
+#: lib/web_web/components/messages_components.ex:507
+#, elixir-autogen, elixir-format
+msgid "Doesn't accept being added to groups"
+msgstr "N'accepte pas d'être ajouté à un groupe"
+
+#: lib/web_web/social.ex:177
+#, elixir-autogen, elixir-format
+msgid "Doesn't accept friend requests from you"
+msgstr "N'accepte pas les demandes d'ami de votre part"
+
+#: lib/web_web/components/messages_components.ex:401
+#, elixir-autogen, elixir-format
+msgid "Don't accept being added to groups: %{names}"
+msgstr "N'acceptent pas d'être ajoutés à un groupe : %{names}"
