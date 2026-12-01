@@ -118,4 +118,33 @@ defmodule MlLearning.GroveScriptTest do
           do: assert({:error, "Write at least one instruction."} = G.run(source))
     end
   end
+
+  describe "feedback codes, composed by web in the member's language" do
+    test "a correct loop, a loop done by hand, a wrong set of plants" do
+      assert %{feedback_code: "grove_watered", feedback_params: %{"plants" => 3}} =
+               G.grade("for p in range(3):\n    water(p)")
+
+      assert %{feedback_code: "grove_by_hand", feedback_params: %{"plants" => 3}} =
+               G.grade("water(0)\nwater(1)\nwater(2)")
+
+      assert %{
+               feedback_code: "grove_wrong",
+               feedback_params: %{"plants" => 3, "watered" => [0, 1]}
+             } =
+               G.grade("for p in range(2):\n    water(p)")
+    end
+
+    test "a script error carries its code and parameters; the English message is unchanged" do
+      assert %{
+               correct: false,
+               feedback_code: "script_unknown_name",
+               feedback_params: %{"name" => "tree"},
+               feedback:
+                 "Script error: Unknown name: tree. Only the loop variable can be watered by name."
+             } = G.grade("for p in range(3):\n    water(tree)")
+
+      assert %{feedback_code: "script_empty"} = G.grade("   ")
+      assert {:error, "Write at least one instruction."} = G.run("")
+    end
+  end
 end

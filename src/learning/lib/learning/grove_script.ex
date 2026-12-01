@@ -10,10 +10,18 @@ defmodule MlLearning.GroveScript do
   @default_plants 3
 
   @doc "Analyse et exécute : `{:ok, [{plant, :loop | :literal}]}` dans l'ordre d'arrosage, ou `{:error, message}`."
-  def run(source) when byte_size(source) > @max_bytes,
-    do: {:error, "Script too long (max #{@max_bytes} bytes)."}
+  def run(source) do
+    case run_coded(source) do
+      {:ok, events} -> {:ok, events}
+      {:error, {code, params}} -> {:error, message(code, params)}
+    end
+  end
 
-  def run(source) when is_binary(source) do
+  # Même analyse, l'erreur sous forme de code et de paramètres, que web traduit dans la langue du membre.
+  defp run_coded(source) when byte_size(source) > @max_bytes,
+    do: {:error, {"script_too_long", %{"max" => @max_bytes}}}
+
+  defp run_coded(source) when is_binary(source) do
     lines =
       source
       |> String.split(["\r\n", "\n", "\r"])
@@ -21,47 +29,85 @@ defmodule MlLearning.GroveScript do
       |> Enum.reject(&(&1 == ""))
 
     cond do
-      lines == [] -> {:error, "Write at least one instruction."}
-      length(lines) > @max_lines -> {:error, "Too many lines (max #{@max_lines})."}
+      lines == [] -> {:error, {"script_empty", %{}}}
+      length(lines) > @max_lines -> {:error, {"script_too_many_lines", %{"max" => @max_lines}}}
       true -> with {:ok, program} <- parse(lines, []), do: execute(program)
     end
   end
 
   @doc """
-  Corrige un script pour `plants` plants (2..10, défaut 3) : `%{correct, feedback, trace}`
-  (`trace` = plants arrosés, `nil` si erreur).
+  Corrige un script pour `plants` plants (2..10, défaut 3) : `%{correct, feedback, feedback_code, feedback_params,
+  trace}` (`feedback` en anglais ; `trace` = plants arrosés, `nil` si erreur).
   """
   def grade(source, plants \\ @default_plants)
 
   def grade(source, plants) when is_integer(plants) and plants in 2..10 do
-    case run(source) do
+    case run_coded(source) do
       {:ok, events} ->
         trace = Enum.map(events, &elem(&1, 0))
         exact? = Enum.sort(trace) == Enum.to_list(0..(plants - 1))
         by_loop? = Enum.all?(events, &match?({_, :loop}, &1))
+        {code, params} = outcome(exact?, by_loop?, trace, plants)
 
         %{
           correct: exact? and by_loop?,
-          feedback: feedback(exact?, by_loop?, trace, plants),
+          feedback: message(code, params),
+          feedback_code: code,
+          feedback_params: params,
           trace: trace
         }
 
-      {:error, message} ->
-        %{correct: false, feedback: "Script error: #{message}", trace: nil}
+      {:error, {code, params}} ->
+        %{
+          correct: false,
+          feedback: "Script error: " <> message(code, params),
+          feedback_code: code,
+          feedback_params: params,
+          trace: nil
+        }
     end
   end
 
   def grade(source, _invalid), do: grade(source, @default_plants)
 
-  defp feedback(true, true, _, n),
+  defp outcome(true, true, _, n), do: {"grove_watered", %{"plants" => n}}
+  defp outcome(true, false, _, n), do: {"grove_by_hand", %{"plants" => n}}
+  defp outcome(false, _, trace, n), do: {"grove_wrong", %{"plants" => n, "watered" => trace}}
+
+  @doc "Le message anglais d'un code de retour (les autres langues sont composées par web)."
+  def message("grove_watered", %{"plants" => n}),
     do: "The grove drinks: plants #{plant_list(n)} were each watered exactly once by your loop."
 
-  defp feedback(true, false, _, n),
+  def message("grove_by_hand", %{"plants" => n}),
     do: "Every sapling got water, but by hand. Let a for loop over range(#{n}) do the watering."
 
-  defp feedback(false, _, trace, n),
+  def message("grove_wrong", %{"plants" => n, "watered" => trace}),
     do:
       "You watered plants [#{Enum.join(trace, ", ")}]. Water plants #{plant_list(n)}, each exactly once, with a loop."
+
+  def message("script_too_long", %{"max" => max}), do: "Script too long (max #{max} bytes)."
+  def message("script_empty", _), do: "Write at least one instruction."
+  def message("script_too_many_lines", %{"max" => max}), do: "Too many lines (max #{max})."
+
+  def message("script_unexpected_indent", %{"line" => line}),
+    do: "Unexpected indentation: #{line}"
+
+  def message("script_loop_syntax", _),
+    do: "Loop syntax: for plant in range(3): then an indented water(plant) line."
+
+  def message("script_range_limit", %{"max" => max}),
+    do: "range is limited to #{max} iterations."
+
+  def message("script_loop_body", _), do: "A loop needs an indented body."
+  def message("script_nested_loop", _), do: "Nested loops are not supported."
+
+  def message("script_unknown_name", %{"name" => name}),
+    do: "Unknown name: #{name}. Only the loop variable can be watered by name."
+
+  def message("script_unknown_instruction", %{"line" => line}),
+    do: "Unknown instruction: #{line}"
+
+  def message("script_too_many_steps", %{"max" => max}), do: "Too many steps (max #{max})."
 
   # 3 → "0, 1 and 2" ; 4 → "0, 1, 2 and 3"
   defp plant_list(n) do
@@ -76,7 +122,7 @@ defmodule MlLearning.GroveScript do
   defp parse([line | rest], acc) do
     cond do
       indented?(line) ->
-        {:error, "Unexpected indentation: #{excerpt(line)}"}
+        {:error, {"script_unexpected_indent", %{"line" => excerpt(line)}}}
 
       captures = Regex.run(loop_regex(), line, capture: :all_but_first) ->
         {body, rest} = Enum.split_while(rest, &indented?/1)
@@ -87,7 +133,7 @@ defmodule MlLearning.GroveScript do
         end
 
       loop?(line) ->
-        {:error, "Loop syntax: for plant in range(3): then an indented water(plant) line."}
+        {:error, {"script_loop_syntax", %{}}}
 
       true ->
         with {:ok, statement} <- parse_water(line, nil), do: parse(rest, [statement | acc])
@@ -100,18 +146,18 @@ defmodule MlLearning.GroveScript do
     {first, last} = {String.to_integer(a), String.to_integer(b)}
 
     if last - first > @max_iterations,
-      do: {:error, "range is limited to #{@max_iterations} iterations."},
+      do: {:error, {"script_range_limit", %{"max" => @max_iterations}}},
       else: {:ok, var, first, last}
   end
 
-  defp parse_body([], _var, []), do: {:error, "A loop needs an indented body."}
+  defp parse_body([], _var, []), do: {:error, {"script_loop_body", %{}}}
   defp parse_body([], _var, acc), do: {:ok, Enum.reverse(acc)}
 
   defp parse_body([line | rest], var, acc) do
     line = String.trim_leading(line)
 
     if loop?(line),
-      do: {:error, "Nested loops are not supported."},
+      do: {:error, {"script_nested_loop", %{}}},
       else: with({:ok, s} <- parse_water(line, var), do: parse_body(rest, var, [s | acc]))
   end
 
@@ -124,10 +170,10 @@ defmodule MlLearning.GroveScript do
         {:ok, {:water, :loop}}
 
       ["", name] ->
-        {:error, "Unknown name: #{name}. Only the loop variable can be watered by name."}
+        {:error, {"script_unknown_name", %{"name" => name}}}
 
       nil ->
-        {:error, "Unknown instruction: #{excerpt(line)}"}
+        {:error, {"script_unknown_instruction", %{"line" => excerpt(line)}}}
     end
   end
 
@@ -150,7 +196,7 @@ defmodule MlLearning.GroveScript do
       end)
 
     if length(events) > @max_steps,
-      do: {:error, "Too many steps (max #{@max_steps})."},
+      do: {:error, {"script_too_many_steps", %{"max" => @max_steps}}},
       else: {:ok, events}
   end
 

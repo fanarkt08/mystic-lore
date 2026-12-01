@@ -147,13 +147,16 @@ defmodule MlLearning.Minigame do
       placed = Enum.count(Enum.zip(final, order), fn {a, b} -> a == b end)
       n = length(order)
 
-      feedback =
+      {feedback, code, params} =
         if placed == n,
           do:
-            "Everything is in the right order, in #{length(moves)} move(s) (fewest possible: #{inversions(start, order)}).",
-          else: "#{placed} of #{n} items are in the right place. Keep going!"
+            {"Everything is in the right order, in #{length(moves)} move(s) (fewest possible: #{inversions(start, order)}).",
+             "sequence_solved", %{"moves" => length(moves), "fewest" => inversions(start, order)}},
+          else:
+            {"#{placed} of #{n} items are in the right place. Keep going.", "sequence_partial",
+             %{"placed" => placed, "total" => n}}
 
-      {:ok, result(placed == n, round(placed * 100 / n), feedback)}
+      {:ok, result(placed == n, round(placed * 100 / n), feedback, code, params)}
     end
   end
 
@@ -165,14 +168,21 @@ defmodule MlLearning.Minigame do
       matching = Enum.count(Enum.zip(path, expected), fn {a, b} -> a == b end)
       n = max(length(expected), length(path))
 
-      feedback =
+      {feedback, code, params} =
         cond do
-          path == expected -> "The constellation shines: every star is linked in the right order."
-          path == [] -> "Select the stars in order to draw the constellation."
-          true -> "#{matching} of #{length(expected)} stars are in the right place in your path."
+          path == expected ->
+            {"The constellation shines: every star is linked in the right order.",
+             "constellation_solved", %{}}
+
+          path == [] ->
+            {"Select the stars in order to draw the constellation.", "constellation_empty", %{}}
+
+          true ->
+            {"#{matching} of #{length(expected)} stars are in the right place in your path.",
+             "constellation_partial", %{"matching" => matching, "total" => length(expected)}}
         end
 
-      {:ok, result(path == expected, round(matching * 100 / n), feedback)}
+      {:ok, result(path == expected, round(matching * 100 / n), feedback, code, params)}
     else
       invalid("moves must be star ids of this map")
     end
@@ -207,8 +217,15 @@ defmodule MlLearning.Minigame do
         do: (n -> n + 1)
   end
 
-  defp result(correct, score, feedback),
-    do: %{correct: correct, score: score, feedback: feedback, trace: nil}
+  defp result(correct, score, feedback, code, params),
+    do: %{
+      correct: correct,
+      score: score,
+      feedback: feedback,
+      feedback_code: code,
+      feedback_params: params,
+      trace: nil
+    }
 
   defp invalid(message), do: {:error, {:invalid, %{answer: [message]}}}
 end

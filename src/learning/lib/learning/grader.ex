@@ -17,12 +17,17 @@ defmodule MlLearning.Grader do
     correct =
       is_binary(expected) and chosen(content["choices"] || [], String.trim(answer)) == expected
 
-    feedback =
-      if correct,
-        do: solution["explanation"] || "Correct!",
-        else: solution["hint"] || "Not quite. Try again."
+    # l'explication et l'indice viennent de la leçon ; à défaut, un message générique que web traduit
+    {feedback, code} =
+      case {correct, solution["explanation"], solution["hint"]} do
+        {true, nil, _} -> {"Correct.", "quiz_correct"}
+        {true, explanation, _} -> {explanation, nil}
+        {false, _, nil} -> {"Not quite. Try again.", "quiz_retry"}
+        {false, _, hint} -> {hint, nil}
+      end
 
-    {:ok, %{correct: correct, feedback: feedback, trace: nil}}
+    coded = if code, do: %{feedback_code: code, feedback_params: %{}}, else: %{}
+    {:ok, Map.merge(%{correct: correct, feedback: feedback, trace: nil}, coded)}
   end
 
   def grade(%Lesson{kind: "simulation", content: content, solution: solution}, answer, _user_id) do
