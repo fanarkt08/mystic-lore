@@ -291,7 +291,11 @@ defmodule MlSocialWeb.ConversationControllerTest do
 
       assert Enum.all?(
                listed,
-               &(&1 == Map.put(fake_user(&1["id"]), "online_visible", true))
+               &(&1 ==
+                   Map.merge(fake_user(&1["id"]), %{
+                     "online_visible" => true,
+                     "accepts" => %{"lobby_invites" => true, "group_adds" => true}
+                   }))
              )
 
       assert_received {:accounts, "GET", "/api/users", ids}
@@ -316,7 +320,12 @@ defmodule MlSocialWeb.ConversationControllerTest do
       missing = %{"id" => b, "username" => nil, "display_name" => nil, "avatar" => nil}
 
       assert %{"friends" => [friend]} = api(:get, "/api/me/friends", a) |> json_response(200)
-      assert friend == Map.put(missing, "online_visible", true)
+
+      assert friend ==
+               Map.merge(missing, %{
+                 "online_visible" => true,
+                 "accepts" => %{"lobby_invites" => true, "group_adds" => true}
+               })
 
       assert %{"conversations" => [%{"other" => ^missing}]} =
                api(:get, "/api/me/conversations", a) |> json_response(200)
@@ -337,7 +346,13 @@ defmodule MlSocialWeb.ConversationControllerTest do
 
       Req.Test.stub(MlShared.Client, &Req.Test.json(&1, %{"users" => [fake_user(b)]}))
       %{"friends" => listed} = api(:get, "/api/me/friends", a) |> json_response(200)
-      assert Enum.find(listed, &(&1["id"] == b)) == Map.put(fake_user(b), "online_visible", true)
+
+      assert Enum.find(listed, &(&1["id"] == b)) ==
+               Map.merge(fake_user(b), %{
+                 "online_visible" => true,
+                 "accepts" => %{"lobby_invites" => true, "group_adds" => true}
+               })
+
       assert %{"username" => nil, "display_name" => nil} = Enum.find(listed, &(&1["id"] == c))
 
       Req.Test.stub(MlShared.Client, fn conn ->

@@ -31,6 +31,7 @@ defmodule MlSocialWeb.Router do
     pipe_through :api
 
     get "/me/friends", FriendController, :index
+    get "/me/contact-permissions", FriendController, :contact_permissions
     get "/me/friend-requests", FriendController, :requests
     post "/friend-requests", FriendController, :create_request
     post "/friend-requests/:id/accept", FriendController, :accept

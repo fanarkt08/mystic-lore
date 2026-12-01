@@ -128,7 +128,8 @@ Conversation : `{"id","kind":"direct|group","name","owner_id","other":user publi
 
 | Méthode & chemin | Jeton | Entrée | Sortie |
 |---|---|---|---|
-| `GET /api/me/friends` | utilisateur | | `200 {"friends":[user public]}` |
+| `GET /api/me/friends` | utilisateur | | `200 {"friends":[user public + {"online_visible":bool,"accepts":{"lobby_invites":bool,"group_adds":bool}}]}` : ce que chaque ami accepte, pour ne pas proposer d'action refusée |
+| `GET /api/me/contact-permissions?ids=a,b` | utilisateur | ≤ 50 UUID | `200 {"permissions":{id: "ok" \| "friend_requests_closed" \| "blocked" \| "self"}}` : demande d'ami possible ou non, avant le clic |
 | `GET /api/me/friend-requests` | utilisateur | | `200 {"incoming":[{"id","from":user}],"outgoing":[{"id","to":user}]}` |
 | `POST /api/friend-requests` | utilisateur | `{"user_id"}` | `201 {"id","status":"pending"}` · `200 {"status":"accepted"}` si une demande inverse existait (acceptation mutuelle) · `409 already_friends|already_requested` · `403 blocked|friend_requests_closed` · `422 self` |
 | `POST /api/friend-requests/:id/accept` | utilisateur (destinataire seulement) | | `200` · 404 |

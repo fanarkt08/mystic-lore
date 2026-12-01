@@ -178,4 +178,30 @@ defmodule MlSocialWeb.FriendControllerTest do
                api(:post, "/api/blocks", a, %{user_id: "x"}) |> json_response(422)
     end
   end
+
+  describe "ce que chacun accepte, connu avant le clic" do
+    test "la liste d'amis dit qui accepte les invitations aux activités et les ajouts aux groupes",
+         %{a: a, b: b} do
+      befriend(a, b)
+
+      assert %{"friends" => [%{"accepts" => %{"lobby_invites" => true, "group_adds" => true}}]} =
+               friends_of(a)
+
+      {:ok, _} =
+        MlSocial.Settings.update(b, %{"lobby_invites" => "nobody", "group_adds" => "nobody"})
+
+      assert %{"friends" => [%{"accepts" => %{"lobby_invites" => false, "group_adds" => false}}]} =
+               friends_of(a)
+    end
+
+    test "permissions de demande d'ami pour une liste de membres", %{a: a, b: b, c: c} do
+      {:ok, _} = MlSocial.Settings.update(c, %{"friend_requests" => "nobody"})
+
+      assert %{"permissions" => permissions} =
+               api(:get, "/api/me/contact-permissions?ids=#{b},#{c},#{a},pas-un-uuid", a)
+               |> json_response(200)
+
+      assert permissions == %{b => "ok", c => "friend_requests_closed", a => "self"}
+    end
+  end
 end
